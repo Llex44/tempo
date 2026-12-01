@@ -1,0 +1,90 @@
+{
+  "id": "Yunara",
+  "roles": [
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "MARKSMAN"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 3,
+    "late": 4
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 1,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 6 (Transcend One's Self)",
+    "First item (crit)",
+    "Two items"
+  ],
+  "playstyle": "Attack-speed marksman whose crits add magic damage and who enters a Transcendent State to upgrade her abilities into a laser and a dash.",
+  "strengths": [
+    "Cultivation of Spirit spreads her attacks to nearby enemies",
+    "Kanmei's Steps gives speed and Ghosting to reposition",
+    "Transcendent State adds a dash and longer-range slow"
+  ],
+  "weaknesses": [
+    "No dash outside her ultimate",
+    "Relies on items and crit scaling",
+    "Vulnerable to hard engage when ultimate is down"
+  ],
+  "laning": {
+    "goal": "Farm safely and trade with autos and Arc of Judgment until items, then scale into a strong teamfighter.",
+    "tradePattern": "Uses Cultivation of Spirit for attack speed and on-hit damage, Arc of Judgment to slow, and Kanmei's Steps to reposition while auto attacking."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Transcend One's Self",
+      "why": "Upgrades her basic abilities, including a dash on E. Dive her after it ends."
+    },
+    {
+      "slot": "W",
+      "name": "Arc of Judgment | Arc of Ruin",
+      "why": "Skillshot slow. Dodge it to keep your engage."
+    },
+    {
+      "slot": "Q",
+      "name": "Cultivation of Spirit",
+      "why": "Gives attack speed and spreads her attacks. Do not group near her when it is active."
+    }
+  ],
+  "tips": [
+    "Use Kanmei's Steps to reposition while auto attacking.",
+    "Save Transcend One's Self for the start of a fight so you have a dash and the laser.",
+    "Activate Cultivation of Spirit when several enemies are close to spread attacks.",
+    "Land Arc of Judgment before an all-in for the slow."
+  ],
+  "counterTips": [
+    "Engage when her ultimate is down; she has no dash without it.",
+    "Dodge Arc of Judgment so she cannot kite you.",
+    "Spread out against Cultivation of Spirit spread attacks.",
+    "Bully her early before her crit items."
+  ],
+  "teamfight": "Backline marksman who spreads her attacks to grouped enemies and repositions with her Transcendent dash.",
+  "vulnerableTo": [
+    "DIVE",
+    "EARLY_PRESSURE",
+    "HARD_CC",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

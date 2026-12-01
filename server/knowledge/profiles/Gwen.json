@@ -1,0 +1,37 @@
+{
+  "id": "Gwen",
+  "roles": ["TOP", "JUNGLE"],
+  "archetypes": ["SKIRMISHER"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 2, "mid": 4, "late": 5 },
+  "traits": { "burst": 2, "dps": 3, "poke": 0, "waveclear": 2, "mobility": 2, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 1, "sustain": 2, "splitpush": 3, "allIn": 2, "roam": 0, "antiTank": 3, "objective": 2 },
+  "spikes": ["Level 6 (Needlework)", "First item", "Two items"],
+  "playstyle": "Scaling AP skirmisher who shreds health with snips, dodges ranged damage in Hallowed Mist and dominates side lanes late.",
+  "strengths": ["True and percent health damage shreds tanks", "Hallowed Mist blocks ranged damage", "Excellent split pusher late"],
+  "weaknesses": ["Weak early before items", "Short dash, needs to stick to targets", "Hard crowd control punishes her"],
+  "laning": {
+    "goal": "Survive early, farm safely and spike at level 6 and first item before taking over a side lane.",
+    "tradePattern": "Stacks Snip Snip! with autos, then casts it at full stacks for true damage in the center. Skip 'n Slash extends her reach and Hallowed Mist dodges burst."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Hallowed Mist", "why": "Enemies outside the mist cannot target her. Step inside to hit her or wait it out instead of wasting spells." },
+    { "slot": "Q", "name": "Snip Snip!", "why": "Hits hardest at full stacks from her autos. Back off when she is about to cast it at four stacks." },
+    { "slot": "R", "name": "Needlework", "why": "Three casts of slowing needles. After the first one lands, expect two more." }
+  ],
+  "tips": [
+    "Keep Hallowed Mist for the enemy burst or crowd control. It is your only defensive tool.",
+    "Stack Snip Snip! to full with autos before casting, and keep targets in the center for true damage.",
+    "Land an auto during Skip 'n Slash to refund part of its cooldown and stay in range.",
+    "Split push late. Few tanks or bruisers beat you in a side lane."
+  ],
+  "counterTips": [
+    "Pressure her early; she is weak before her first item.",
+    "Lock her down with hard crowd control, she lacks a reliable escape.",
+    "Walk into her mist to target her rather than waiting outside it.",
+    "Trade back while Snip Snip! is on cooldown, not when she has full stacks."
+  ],
+  "teamfight": "Flanks to shred tanks and carries alike, using Hallowed Mist to deny ranged damage at the key moment.",
+  "vulnerableTo": ["EARLY_PRESSURE", "HARD_CC", "BURST", "KITING"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "Lissandra",
+  "roles": [
+    "MIDDLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "CONTROL_MAGE",
+    "BURST_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 3,
+    "tankiness": 1,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 2,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Frozen Tomb)",
+    "First item"
+  ],
+  "playstyle": "Crowd control mage who dives in with Glacial Path, roots the enemy team with Ring of Frost and Frozen Tomb, then survives in stasis.",
+  "strengths": [
+    "Layered crowd control from multiple angles",
+    "Strong engage and peel from Frozen Tomb",
+    "Good burst on a single target"
+  ],
+  "weaknesses": [
+    "Short range for a mage, struggles against long range poke",
+    "Falls off late against tanks",
+    "Very cooldown dependent"
+  ],
+  "laning": {
+    "goal": "Push with Ice Shard, look for level 6 all-ins or roam to set up kills with crowd control.",
+    "tradePattern": "Pokes with Ice Shard through minions. Commits with Glacial Path, teleports in, roots with Ring of Frost and adds Frozen Tomb on the target or herself to finish."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Glacial Path",
+      "why": "A claw she can teleport to at any point. Watch where it is traveling; if she recasts, she lands near you with Ring of Frost ready."
+    },
+    {
+      "slot": "R",
+      "name": "Frozen Tomb",
+      "why": "Point-click stun on an enemy, or stasis on herself to survive. Expect her to self-cast when low, so do not blow your cooldowns into it."
+    },
+    {
+      "slot": "W",
+      "name": "Ring of Frost",
+      "why": "Short range root around her. Keep distance and she cannot hold you in place."
+    }
+  ],
+  "tips": [
+    "Use Glacial Path to start fights from fog, then W immediately on arrival.",
+    "Self-cast Frozen Tomb when you are the dive target; it zones enemies and stops their combo.",
+    "Ice Shard pierces through a minion to hit the champion behind it.",
+    "Your role in fights is lockdown first, damage second."
+  ],
+  "counterTips": [
+    "Pick a long range mage and poke her; her range is short and she has little sustain.",
+    "Trade when her Glacial Path is on cooldown, around 20 seconds early.",
+    "Do not commit damage into her Frozen Tomb stasis; wait it out and then focus her.",
+    "Late game, a tanky frontline absorbs her crowd control and she runs out of damage."
+  ],
+  "teamfight": "Dives onto the enemy carry or the largest group with Glacial Path, chains roots and Frozen Tomb, then stalls in stasis.",
+  "vulnerableTo": [
+    "LONG_RANGE",
+    "POKE",
+    "TANKS",
+    "SCALING"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "Nidalee",
+  "roles": [
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "ASSASSIN",
+    "ARTILLERY_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 1,
+    "poke": 3,
+    "waveclear": 2,
+    "mobility": 3,
+    "hardCC": 0,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 2,
+    "splitpush": 1,
+    "allIn": 2,
+    "roam": 2,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (full clear)",
+    "Level 6 (Aspect of the Cougar)",
+    "First item"
+  ],
+  "playstyle": "Early game jungler who pokes with long range spears and dives in cougar form for burst.",
+  "strengths": [
+    "Long range spear poke",
+    "Fast jungle clear with cougar form",
+    "Strong early invades"
+  ],
+  "weaknesses": [
+    "Falls off late",
+    "Low damage if spears miss",
+    "Squishy"
+  ],
+  "laning": {
+    "goal": "Invade, take enemy camps and gank lanes before her opponents scale.",
+    "tradePattern": "Hits Javelin Toss from range, then switches to cougar and pounces onto the hunted target for Takedown and Swipe."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Javelin Toss / Takedown",
+      "why": "Long range spear that deals more damage the farther it travels. It marks you as hunted; dodge it to deny her engage."
+    },
+    {
+      "slot": "W",
+      "name": "Bushwhack / Pounce",
+      "why": "Pounce range increases on hunted targets. She cannot reach you without a mark."
+    }
+  ],
+  "tips": [
+    "Throw spears from long range for maximum damage.",
+    "Pounce only on hunted targets for extra range.",
+    "Use Primal Surge to heal and gain attack speed between fights.",
+    "Invade early and take enemy camps to snowball."
+  ],
+  "counterTips": [
+    "Dodge Javelin Toss; it marks you and sets up her engage.",
+    "Ward your jungle; she invades early.",
+    "Group up later; she falls off as games go long.",
+    "Use hard crowd control on her when she pounces in."
+  ],
+  "teamfight": "Long range poke and assassin who throws spears and dives onto marked targets.",
+  "vulnerableTo": [
+    "SCALING",
+    "HARD_CC",
+    "TANKS",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

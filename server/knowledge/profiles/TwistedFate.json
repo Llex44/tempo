@@ -1,0 +1,87 @@
+{
+  "id": "TwistedFate",
+  "roles": [
+    "MIDDLE",
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "CONTROL_MAGE",
+    "CATCHER"
+  ],
+  "damageType": "MIXED",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 1,
+    "waveclear": 3,
+    "mobility": 1,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 1,
+    "allIn": 1,
+    "roam": 3,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Destiny roams)",
+    "First item",
+    "Level 11 (shorter Destiny cooldown)"
+  ],
+  "playstyle": "Global roamer who shoves the wave with Wild Cards and teleports with Destiny to stun targets with Gold Card.",
+  "strengths": [
+    "Global map pressure after level 6",
+    "Point-and-click stun with Gold Card",
+    "Strong waveclear with Wild Cards and Red Card"
+  ],
+  "weaknesses": [
+    "Weak in early 1v1 trades",
+    "Squishy and easy to gank without Gold Card",
+    "Low teamfight damage if behind"
+  ],
+  "laning": {
+    "goal": "Shove the wave safely, then use Destiny to win fights in other lanes.",
+    "tradePattern": "Pokes with Wild Cards and Blue Card in lane. Real trades start with Gold Card stun and Stacked Deck empowered attacks."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Pick a Card",
+      "why": "Gold Card is a targeted stun. Back off when he walks up with a gold card glowing."
+    },
+    {
+      "slot": "R",
+      "name": "Destiny",
+      "why": "Reveals enemies across the map, then he teleports. Warn your team when the reveal goes out."
+    }
+  ],
+  "tips": [
+    "Push the wave with Wild Cards and Red Card before you use Destiny so you lose little.",
+    "Gold Card the target first on a gank, then use Wild Cards on the stunned enemy.",
+    "Use Destiny to join side lane fights the moment your teammates commit.",
+    "Pick Blue Card when you need mana and Red Card for clearing waves."
+  ],
+  "counterTips": [
+    "Trade early when he does not have a Gold Card ready. His early duel is weak.",
+    "Ping and warn your side lanes when he hits level 6 or leaves lane.",
+    "Push the wave hard when he roams so he loses plates and gold.",
+    "Gank him early. He has no dash and dies quickly without Gold Card."
+  ],
+  "teamfight": "Pick and roam mage who stuns one target with Gold Card and flanks with Destiny.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "DIVE",
+    "BURST",
+    "ALL_IN"
+  ],
+  "reviewedPatch": "16.23"
+}

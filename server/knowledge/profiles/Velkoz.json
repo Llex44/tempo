@@ -1,0 +1,91 @@
+{
+  "id": "Velkoz",
+  "roles": [
+    "UTILITY",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "ARTILLERY_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 3,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 2,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (Q, W, E)",
+    "Level 6 (Life Form Disintegration Ray)",
+    "First item"
+  ],
+  "playstyle": "Long-range artillery mage who pokes with geometric skillshots and stacks Organic Deconstruction for bursts of true damage.",
+  "strengths": [
+    "Very long poke range",
+    "Passive true damage after three hits",
+    "Ultimate melts anyone who stays in the beam"
+  ],
+  "weaknesses": [
+    "No mobility",
+    "Slow skillshots are dodgeable",
+    "Dies quickly once dived"
+  ],
+  "laning": {
+    "goal": "Poke from max range, keep the enemy off the wave, and land Tectonic Disruption into a full combo.",
+    "tradePattern": "Pokes with split Plasma Fission and Void Rift. Tectonic Disruption knocks up, then Q and W land on the stunned target to pop the passive true damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Tectonic Disruption",
+      "why": "Delayed knockup that sets up his whole combo. Step out of the circle as soon as you see it."
+    },
+    {
+      "slot": "Q",
+      "name": "Plasma Fission",
+      "why": "Splits at a right angle on recast, so standing behind minions is not always safe. Watch the angle he aims from."
+    },
+    {
+      "slot": "R",
+      "name": "Life Form Disintegration Ray",
+      "why": "Channeled laser that turns to true damage on targets he has hit. Interrupt it with CC or leave the beam."
+    }
+  ],
+  "tips": [
+    "Fire Plasma Fission past the minions and split it sideways to hit enemies hiding behind them.",
+    "Open with Tectonic Disruption, then land Q and W so the passive procs for true damage.",
+    "Use your ultimate from behind your frontline or on a target already stunned by your team.",
+    "As support, poke at max range between waves rather than walking up to trade."
+  ],
+  "counterTips": [
+    "Dive him. With no dash, any engage that reaches him is usually a kill.",
+    "Hold your CC for his ultimate. Interrupting the channel cancels the damage.",
+    "Move sideways when he raises his arms for Tectonic Disruption; it has a long delay.",
+    "Avoid long poke fights. Engage fast before his skillshots wear you down."
+  ],
+  "teamfight": "Backline artillery mage who pokes before fights and melts grouped or stunned targets with his true damage ray.",
+  "vulnerableTo": [
+    "DIVE",
+    "MOBILITY",
+    "ALL_IN",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

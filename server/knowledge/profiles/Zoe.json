@@ -1,0 +1,86 @@
+{
+  "id": "Zoe",
+  "roles": [
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "BURST_MAGE",
+    "ARTILLERY_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 0,
+    "poke": 3,
+    "waveclear": 1,
+    "mobility": 1,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (E into Q combo)",
+    "Level 6 (Portal Jump)",
+    "First item"
+  ],
+  "playstyle": "Long-range pick mage who puts enemies to sleep with Sleepy Trouble Bubble and one-shots them with a long-distance Paddle Star.",
+  "strengths": [
+    "Paddle Star deals huge damage at long range",
+    "Sleepy Trouble Bubble goes through walls",
+    "Spell Thief steals summoner spells"
+  ],
+  "weaknesses": [
+    "Damage depends on landing skillshots",
+    "No real escape besides Portal Jump",
+    "Weak when dove"
+  ],
+  "laning": {
+    "goal": "Poke from long range, set up a bubble pick, and use Paddle Star to burst the target.",
+    "tradePattern": "Lands Sleepy Trouble Bubble, uses Portal Jump to extend Paddle Star distance, then bursts the sleeping target."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Sleepy Trouble Bubble",
+      "why": "Puts you to sleep. Stay behind minions and watch for it through walls."
+    },
+    {
+      "slot": "Q",
+      "name": "Paddle Star!",
+      "why": "More damage the further it travels. Move unpredictably when she redirects it."
+    }
+  ],
+  "tips": [
+    "Fire Paddle Star away from the enemy and redirect it for maximum distance.",
+    "Bubble through walls for surprise picks.",
+    "Use Portal Jump to extend Paddle Star range.",
+    "Grab the summoner spell drops from Spell Thief before fights; a stolen ignite or exhaust adds kill pressure."
+  ],
+  "counterTips": [
+    "Stand behind minions to block Sleepy Trouble Bubble.",
+    "Dive her once Portal Jump is used.",
+    "Move unpredictably when she redirects Paddle Star.",
+    "Track Sleepy Trouble Bubble. It is long cooldown early, and without it she cannot set up a kill."
+  ],
+  "teamfight": "Backline pick mage who bubbles one target and bursts them with Paddle Star.",
+  "vulnerableTo": [
+    "DIVE",
+    "MOBILITY",
+    "ALL_IN",
+    "TANKS"
+  ],
+  "reviewedPatch": "16.23"
+}

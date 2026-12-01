@@ -1,0 +1,85 @@
+{
+  "id": "Yuumi",
+  "roles": [
+    "UTILITY"
+  ],
+  "archetypes": [
+    "ENCHANTER"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 3,
+    "late": 4
+  },
+  "traits": {
+    "burst": 0,
+    "dps": 0,
+    "poke": 2,
+    "waveclear": 0,
+    "mobility": 2,
+    "hardCC": 1,
+    "engage": 0,
+    "peel": 3,
+    "tankiness": 0,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 0,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Final Chapter)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Attached enchanter who rides an ally with You and Me! to heal and speed them up, while poking with Prowling Projectile.",
+  "strengths": [
+    "Untargetable while attached",
+    "Zoomies heals and speeds her ally",
+    "Final Chapter roots after repeated hits"
+  ],
+  "weaknesses": [
+    "Weak early 2v2",
+    "Anti-heal cuts her value",
+    "Vulnerable when detached"
+  ],
+  "laning": {
+    "goal": "Stay attached, poke with Prowling Projectile, and heal or speed up her carry.",
+    "tradePattern": "Pokes with Prowling Projectile while attached, then heals her ally with Zoomies. Detaches to auto attack for her passive shield."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "You and Me!",
+      "why": "Attaches her to an ally and makes her untargetable. Kill the champion she is on or catch her detached."
+    },
+    {
+      "slot": "R",
+      "name": "Final Chapter",
+      "why": "Waves that root after three hits. Avoid the long line in front of her."
+    }
+  ],
+  "tips": [
+    "Hop off to auto the enemy for your passive shield, then reattach.",
+    "Use Zoomies on your ally when they take burst damage.",
+    "Use Final Chapter to root enemies your ally is chasing.",
+    "Attach to divers in teamfights so you can follow them in."
+  ],
+  "counterTips": [
+    "All-in her ally early. She heals poorly before items.",
+    "Build anti-heal to cut her Zoomies heal.",
+    "Catch her when she detaches to auto attack.",
+    "Avoid the line of Final Chapter waves."
+  ],
+  "teamfight": "Attached healer who keeps her carry alive and roots enemies with Final Chapter.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "ANTI_HEAL",
+    "ALL_IN",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

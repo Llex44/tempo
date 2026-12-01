@@ -1,0 +1,37 @@
+{
+  "id": "Smolder",
+  "roles": ["BOTTOM", "MIDDLE", "TOP"],
+  "archetypes": ["MARKSMAN", "BATTLE_MAGE"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 3, "late": 5 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 2, "mobility": 1, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 1, "roam": 0, "antiTank": 2, "objective": 1 },
+  "spikes": ["First item", "Around 125 stacks (burning Q)", "Around 225 stacks (Q execute)"],
+  "playstyle": "Stacking marksman who farms Dragon Practice with Super Scorcher Breath and grows into a late-game monster that executes low-health targets.",
+  "strengths": ["Scales into one of the strongest late games", "Flap, Flap, Flap flies over terrain to escape", "Long-range ultimate poke and slow"],
+  "weaknesses": ["Weak early lane and all-ins", "Must keep stacking or falls behind", "No hard CC and easy to dive"],
+  "laning": {
+    "goal": "Farm safely, last hit with Q for Dragon Practice stacks and avoid early fights until stacks and items come online.",
+    "tradePattern": "Pokes with Super Scorcher Breath and Achooo!, using stacks to scale damage. Flies away with E when threatened rather than trading back."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Super Scorcher Breath", "why": "His main damage, growing with every stack. Deny him early by forcing fights before he gains stacks." },
+    { "slot": "E", "name": "Flap, Flap, Flap", "why": "Flies over terrain and bombards the lowest health enemy. When it is down, he has no escape." },
+    { "slot": "R", "name": "MMOOOMMMM!", "why": "Very long-range fire breath that damages and slows, with a stronger slow in the center. Sidestep the center when it is cast." }
+  ],
+  "tips": [
+    "Last hit with Q whenever possible. Every kill adds a stack.",
+    "Hit champions with abilities to stack faster, but do not risk death for stacks early.",
+    "Save Flap, Flap, Flap for escaping. It is your only real defense.",
+    "Use your ultimate from long range to poke before fights or finish fleeing enemies."
+  ],
+  "counterTips": [
+    "All-in him early. He is weak before stacks and items.",
+    "Dive him after he uses E. He has no other escape.",
+    "Pressure his lane and deny last hits to slow his stacking.",
+    "End the game before he reaches 225 stacks and can execute your team."
+  ],
+  "teamfight": "Backline damage dealer who scales into executes and burns the enemy team from range while staying away from divers.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DIVE", "ALL_IN", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

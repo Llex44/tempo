@@ -1,0 +1,86 @@
+{
+  "id": "XinZhao",
+  "roles": [
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "DIVER",
+    "SKIRMISHER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 1,
+    "tankiness": 1,
+    "sustain": 1,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 2,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 3 (full combo)",
+    "Level 6 (Crescent Guard)",
+    "First item"
+  ],
+  "playstyle": "Early-game diver who dashes in with Audacious Charge, knocks up with Three Talon Strike, and blocks ranged damage with Crescent Guard.",
+  "strengths": [
+    "Strong early ganks and duels",
+    "Point-and-click dash",
+    "Crescent Guard blocks ranged damage from outside"
+  ],
+  "weaknesses": [
+    "Falls off late",
+    "Kited after his dash is down",
+    "Limited escape after diving"
+  ],
+  "laning": {
+    "goal": "Gank early and often, win early skirmishes, and snowball before the enemy carries scale.",
+    "tradePattern": "Dashes in with Audacious Charge, knocks up with the third hit of Three Talon Strike, and uses Wind Becomes Lightning for slow and poke."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Audacious Charge",
+      "why": "Targeted dash that slows. Stay far from him so he has to walk up."
+    },
+    {
+      "slot": "R",
+      "name": "Crescent Guard",
+      "why": "Knocks back nearby enemies and blocks damage from outside the circle. Fight him from inside the circle if you can."
+    }
+  ],
+  "tips": [
+    "Dash to the furthest target, not the closest.",
+    "Use the knockup from Three Talon Strike before your team CC for a chain.",
+    "Pop Crescent Guard when ranged damage is coming in.",
+    "Clear toward the side of the map where your laners have CC, and gank before the enemy carries hit their item spikes."
+  ],
+  "counterTips": [
+    "Kite him after Audacious Charge is used.",
+    "Fight inside his Crescent Guard circle so you can still damage him.",
+    "Drag the game out; he falls off.",
+    "Track his early clear path. He wants to gank around level 3, so play safe in the lane he is likely to visit."
+  ],
+  "teamfight": "Diver who dashes to a target and uses Crescent Guard to block ranged damage from the backline.",
+  "vulnerableTo": [
+    "KITING",
+    "SCALING",
+    "DISENGAGE",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

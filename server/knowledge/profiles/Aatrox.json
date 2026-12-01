@@ -1,0 +1,37 @@
+{
+  "id": "Aatrox",
+  "roles": ["TOP"],
+  "archetypes": ["JUGGERNAUT", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 2, "poke": 1, "waveclear": 2, "mobility": 2, "hardCC": 2, "engage": 2, "peel": 0, "tankiness": 2, "sustain": 3, "splitpush": 2, "allIn": 3, "roam": 1, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (full Q combo)", "Level 6 (World Ender)", "First item"],
+  "playstyle": "Drain-tank fighter who zones with the sweet spots of his three-part Q and heals through extended fights with his ultimate.",
+  "strengths": ["Huge healing in drawn-out fights", "Q sweet spots knock up and hit very hard", "Strong teamfight presence with ultimate"],
+  "weaknesses": ["Damage drops sharply if Q sweet spots miss", "Hard countered by anti-heal", "Short dashes, kitable when E is down"],
+  "laning": {
+    "goal": "Win trades with Q sweet spots, keep health high with passive and E, then take over the side lane at 6.",
+    "tradePattern": "Uses the three Q casts with E to adjust the angle so the edge lands, pulls with W to force the follow-up. Passive empowered auto adds a heal and %health damage on short trades."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "The Darkin Blade", "why": "Each of the three casts has a sweet spot at its edge that knocks up and deals bonus damage. Move toward him or sideways out of the edge, not straight back." },
+    { "slot": "W", "name": "Infernal Chains", "why": "Chain pulls you back to the center if you stay inside it. Walk out of the chain zone immediately to avoid the follow-up Q." },
+    { "slot": "R", "name": "World Ender", "why": "Big bonus AD, movement speed and amplified healing for over 10 seconds, with a revive-like reset on takedowns. Kite it out or bring anti-heal before fighting." }
+  ],
+  "tips": [
+    "Aim every Q for the edge and use E mid-cast to correct the angle, the center deals far less damage.",
+    "Hold W until Q is ready so the chain forces the enemy into your sweet spot.",
+    "Buy anti-heal awareness: if the enemy rushes it, play shorter fights and lean on Q damage instead of draining.",
+    "In teamfights, ult early and stay on the frontline, the healing scales with how much damage you deal."
+  ],
+  "counterTips": [
+    "Walk into him or to the side during Q casts. The sweet spot is at the edge, so retreating straight back gets you hit.",
+    "Leave the W chain zone right away or you get yanked into the next Q.",
+    "Build anti-heal early. Without it his ultimate heals through almost anything.",
+    "Trade when Q is on cooldown (long at early ranks): he has very little damage without it."
+  ],
+  "teamfight": "Frontline drain tank who ults into the fight, zones a large area with Q knock-ups and heals through focus.",
+  "vulnerableTo": ["ANTI_HEAL", "KITING", "HARD_CC", "MOBILITY"],
+  "reviewedPatch": "16.23"
+}

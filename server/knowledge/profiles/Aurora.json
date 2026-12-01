@@ -1,0 +1,37 @@
+{
+  "id": "Aurora",
+  "roles": ["MIDDLE", "TOP"],
+  "archetypes": ["BURST_MAGE", "SKIRMISHER"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 2, "waveclear": 2, "mobility": 3, "hardCC": 0, "engage": 1, "peel": 1, "tankiness": 0, "sustain": 1, "splitpush": 1, "allIn": 2, "roam": 2, "antiTank": 1, "objective": 0 },
+  "spikes": ["Level 3 (Q, W, E)", "Level 6 (Between Worlds)", "First item"],
+  "playstyle": "Mobile mage who pokes with Twofold Hex, hops in and out with invisibility, and traps enemies inside her ultimate zone.",
+  "strengths": ["Very mobile with W, E hop back and R", "Passive spirits heal her in trades", "Ultimate traps enemies in a slowing zone"],
+  "weaknesses": ["No hard CC", "Squishy if caught after using W", "Damage relies on landing Q and E"],
+  "laning": {
+    "goal": "Win short trades with Q recast and E, heal back with passive spirits and roam or split after shoving.",
+    "tradePattern": "Throws Q, recasts to pull the curses back through the target, then E to slow and hop away. W lets her reposition invisibly to dodge the reply."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Across the Veil", "why": "Leap into invisibility with bonus speed, around 20 seconds cooldown. When it is down she has no stealth escape, so that is your window to all in." },
+    { "slot": "R", "name": "Between Worlds", "why": "Leap and shockwave, then a slowing zone she can teleport across. Leave the zone quickly and do not chase her inside it." },
+    { "slot": "Q", "name": "Twofold Hex", "why": "Curses on hit and recast pulls them back for more damage. Stay behind minions and step out of the return path." }
+  ],
+  "tips": [
+    "Always recast Q through the target: the return damage is most of your trade.",
+    "Use E to trade then hop back, so the enemy cannot answer.",
+    "Save W to dodge key skillshots or to reset aggro rather than to engage.",
+    "Use R to trap enemies on the edge of fights, then teleport across the zone to stay out of reach."
+  ],
+  "counterTips": [
+    "Wait for W to be used before committing, she becomes invisible and hard to target with it.",
+    "Fight her with hard CC and burst, she has no hard crowd control to stop you.",
+    "Walk out of her ultimate zone early instead of fighting inside it.",
+    "Dodge sideways from Q's return path to deny most of her poke damage."
+  ],
+  "teamfight": "Skirmisher mage who traps clustered enemies in her ultimate zone and bursts while hopping around the edge.",
+  "vulnerableTo": ["HARD_CC", "BURST", "TANKS", "DIVE"],
+  "reviewedPatch": "16.23"
+}

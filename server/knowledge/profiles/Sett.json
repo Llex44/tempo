@@ -1,0 +1,37 @@
+{
+  "id": "Sett",
+  "roles": ["TOP", "UTILITY"],
+  "archetypes": ["JUGGERNAUT"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 2, "poke": 0, "waveclear": 1, "mobility": 1, "hardCC": 2, "engage": 2, "peel": 1, "tankiness": 2, "sustain": 1, "splitpush": 1, "allIn": 3, "roam": 1, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (E + W combo)", "Level 6 (The Show Stopper)", "First item"],
+  "playstyle": "Brawler who stores damage taken as Grit and releases it in a true damage Haymaker, pulling targets together with Facebreaker.",
+  "strengths": ["Wins most extended melee trades", "Haymaker deals true damage in the center", "Ultimate repositions the enemy carry"],
+  "weaknesses": ["Short range, easily kited", "No real escape", "Weak against long-range poke"],
+  "laning": {
+    "goal": "Force extended trades, build Grit and finish with Haymaker.",
+    "tradePattern": "Uses Knuckle Down for speed and damage, Facebreaker to pull and stun, then Haymaker for true damage in the center. He trades best when he has taken damage and has Grit stored."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Haymaker", "why": "True damage in the center line, scaling with Grit. Step to the side of the cone to take less damage." },
+    { "slot": "E", "name": "Facebreaker", "why": "Pulls targets on both sides of him together and stuns if it hits on both sides. Do not let him get between you and your minions or allies." },
+    { "slot": "R", "name": "The Show Stopper", "why": "Grabs and slams a champion, damaging everyone near the landing based on the grabbed target's bonus health. Keep distance from your tank so he cannot slam them onto you." }
+  ],
+  "tips": [
+    "Trade after taking damage. Grit makes your Haymaker hit harder.",
+    "Aim Haymaker so the target is in the center for true damage.",
+    "Use Facebreaker with enemies on both sides for a stun.",
+    "Use your ultimate on the enemy carry or tank to disrupt their position."
+  ],
+  "counterTips": [
+    "Trade short and early, before he stores Grit. The longer the trade, the bigger his Haymaker.",
+    "Step to the side of Haymaker to avoid the true damage.",
+    "Keep him from standing between you and your wave or allies, or Facebreaker stuns you.",
+    "Long-range champions can poke him without letting him get close."
+  ],
+  "teamfight": "Front-line brawler who absorbs damage, then uses his ultimate to slam a carry and Haymaker to finish.",
+  "vulnerableTo": ["KITING", "POKE", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

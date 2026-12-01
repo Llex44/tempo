@@ -1,0 +1,87 @@
+{
+  "id": "Lux",
+  "roles": [
+    "MIDDLE",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "ARTILLERY_MAGE",
+    "BURST_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 0,
+    "poke": 3,
+    "waveclear": 3,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Final Spark)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Long range mage who pokes and clears with Lucent Singularity, roots with Light Binding and finishes with Final Spark.",
+  "strengths": [
+    "Very long range poke and burst",
+    "Final Spark has a short cooldown and long range",
+    "Safe waveclear"
+  ],
+  "weaknesses": [
+    "Immobile and dies quickly when reached",
+    "All her damage comes from skillshots",
+    "Weak if Light Binding misses"
+  ],
+  "laning": {
+    "goal": "Clear the wave from range, poke with E and passive marks, and threaten kills with root into Final Spark.",
+    "tradePattern": "Pokes with Lucent Singularity, then auto attacks to trigger Illumination. All-ins start with Light Binding, then E and Final Spark on the rooted target."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Light Binding",
+      "why": "Her root and the start of her combo. It goes through one unit to hit a second, so moving sideways matters more than hiding behind a single minion."
+    },
+    {
+      "slot": "R",
+      "name": "Final Spark",
+      "why": "Long laser with a short cooldown. After any root or slow from her, expect it and move out of the line."
+    }
+  ],
+  "tips": [
+    "Auto attack after hitting a spell to trigger Illumination for extra damage.",
+    "Use E to clear waves and to zone enemies from objectives in fights.",
+    "Fire Final Spark at enemies who are rooted, slowed or locked down by allies.",
+    "Stay behind your frontline; you are the artillery, not the frontline."
+  ],
+  "counterTips": [
+    "Move unpredictably and avoid standing still; she needs to land Light Binding.",
+    "Dive her or gank her with a jungler; she has no dash or escape.",
+    "Move out of her R line after she lands crowd control.",
+    "Punish her when Light Binding is on cooldown, around 10 seconds."
+  ],
+  "teamfight": "Long range burst and poke who picks off anyone caught in Light Binding and finishes fights with Final Spark.",
+  "vulnerableTo": [
+    "DIVE",
+    "MOBILITY",
+    "BURST",
+    "ALL_IN"
+  ],
+  "reviewedPatch": "16.23"
+}

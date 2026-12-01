@@ -1,0 +1,37 @@
+{
+  "id": "Renekton",
+  "roles": ["TOP", "MIDDLE"],
+  "archetypes": ["JUGGERNAUT", "DIVER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 5, "mid": 3, "late": 2 },
+  "traits": { "burst": 2, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 2, "hardCC": 1, "engage": 1, "peel": 1, "tankiness": 2, "sustain": 2, "splitpush": 2, "allIn": 3, "roam": 1, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 3 (full combo)", "Level 6 (Dominus)", "First item"],
+  "playstyle": "Early lane bully who dashes in, stuns with an empowered W and heals off minions to win almost every early trade.",
+  "strengths": ["Dominates most lanes early", "Short, safe trades with two dashes", "Fury-empowered abilities hit hard"],
+  "weaknesses": ["Falls off badly if he does not snowball", "Fury resource needs constant fighting", "Struggles against tanks and scaling champions late"],
+  "laning": {
+    "goal": "Win lane hard, take plates and help the jungler with early objectives before he falls off.",
+    "tradePattern": "E in, W stun, Q heal on the enemy and minions, then E back out. Empowered abilities at 50 Fury deal much more damage, so he fights when Fury is high."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Ruthless Predator", "why": "Auto-attack stun that becomes much stronger at 50 Fury. Check his Fury bar and avoid trades when it is above half." },
+    { "slot": "E", "name": "Slice and Dice", "why": "Two-part dash. Without the second part he cannot escape, so trade back after he uses both." },
+    { "slot": "Q", "name": "Cull the Meek", "why": "Heals more off champions. Do not stand near your minions next to him or he heals off them too." }
+  ],
+  "tips": [
+    "Keep Fury high before trading. Empowered W and Q are where your damage comes from.",
+    "E through a minion to get in, then use the second E to get out once you have stunned and Q'd.",
+    "Use your early lead quickly, take plates and help with dragons or grubs before the enemy scales.",
+    "Use your ultimate early in fights to gain health and fury, not as a panic button."
+  ],
+  "counterTips": [
+    "Watch his Fury bar. Avoid trading when he has 50 or more.",
+    "Let him push and farm under your tower early. He wants to fight, not to farm.",
+    "After he uses both dashes, he is vulnerable. Trade back hard when E is down.",
+    "Scale into the mid and late game. His damage falls off much faster than most top laners."
+  ],
+  "teamfight": "Dives onto the enemy backline early in the fight, stuns a key target and absorbs damage with his ultimate.",
+  "vulnerableTo": ["SCALING", "KITING", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

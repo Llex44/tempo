@@ -1,0 +1,86 @@
+{
+  "id": "Nami",
+  "roles": [
+    "UTILITY"
+  ],
+  "archetypes": [
+    "ENCHANTER",
+    "CATCHER"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 0,
+    "poke": 2,
+    "waveclear": 0,
+    "mobility": 0,
+    "hardCC": 3,
+    "engage": 1,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 2 (E into trades)",
+    "Level 6 (Tidal Wave)",
+    "First item"
+  ],
+  "playstyle": "Aggressive enchanter who empowers her marksman's trades with Tidecaller's Blessing and starts fights with Aqua Prison and Tidal Wave.",
+  "strengths": [
+    "Strong lane trades with E and bouncing W",
+    "Aqua Prison bubble sets up kills",
+    "Tidal Wave engages or disengages a whole fight"
+  ],
+  "weaknesses": [
+    "Aqua Prison is slow and easy to dodge",
+    "Squishy with no escape",
+    "Weak into hard engage"
+  ],
+  "laning": {
+    "goal": "Win trades with her marksman, poke with Ebb and Flow and look for Aqua Prison into an all-in.",
+    "tradePattern": "Puts Tidecaller's Blessing on her marksman as they trade so each hit slows and deals bonus damage, and bounces Ebb and Flow between ally and enemy for damage and healing."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Aqua Prison",
+      "why": "Slow-landing bubble that suspends you. Keep moving and change direction; it lands where you were heading."
+    },
+    {
+      "slot": "R",
+      "name": "Tidal Wave",
+      "why": "Wide, slow wave that knocks up and slows. Move out of its path sideways or stay behind the edge."
+    }
+  ],
+  "tips": [
+    "Cast E on your marksman just before they trade; each empowered attack slows the enemy.",
+    "Aim Aqua Prison at the end of an enemy dash or after an ally's crowd control.",
+    "Bounce W off your ally first when they need the heal, or off the enemy first for damage.",
+    "Use Tidal Wave to stop a dive as often as to start one."
+  ],
+  "counterTips": [
+    "Keep moving sideways; Aqua Prison is slow and lands where you were going.",
+    "Punish her when Aqua Prison misses, it has a long cooldown early.",
+    "Avoid trading when her E is on the marksman, the slows win that trade.",
+    "Engage on her directly; she has no escape."
+  ],
+  "teamfight": "Starts or stops fights with Tidal Wave and Aqua Prison while buffing and healing her carries.",
+  "vulnerableTo": [
+    "DIVE",
+    "ALL_IN",
+    "HARD_CC",
+    "MOBILITY"
+  ],
+  "reviewedPatch": "16.23"
+}

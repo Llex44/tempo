@@ -1,0 +1,91 @@
+{
+  "id": "Vex",
+  "roles": [
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "BURST_MAGE",
+    "CONTROL_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 1,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 2,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (Q, W, E)",
+    "Level 6 (Shadow Surge)",
+    "First item"
+  ],
+  "playstyle": "Anti-dash burst mage who fears with Doom n Gloom, punishes dashers, and dives with Shadow Surge for resets.",
+  "strengths": [
+    "Hard counter to dash-heavy champions",
+    "Shadow Surge dives and resets on kills",
+    "Strong burst and roams with ultimate"
+  ],
+  "weaknesses": [
+    "Shortish range for a mage",
+    "Fragile once her shield and fear are down",
+    "Relies on landing Mistral Bolt"
+  ],
+  "laning": {
+    "goal": "Trade with Gloom marks, punish every dash with fear, and roam with Shadow Surge after six.",
+    "tradePattern": "Pokes with Mistral Bolt and Looming Darkness to mark enemies, then pops the mark with another ability. Personal Space with a charged passive fears anyone close."
+  },
+  "keyAbilities": [
+    {
+      "slot": "P",
+      "name": "Doom 'n Gloom",
+      "why": "When her passive is charged, her next ability fears. Dashes also mark you for her. Do not dash in while it is ready."
+    },
+    {
+      "slot": "W",
+      "name": "Personal Space",
+      "why": "Shield plus a short-range blast. If you are in melee range with her passive ready, this is the fear."
+    },
+    {
+      "slot": "R",
+      "name": "Shadow Surge",
+      "why": "Dashes to the target it hits and resets on takedowns. Stay healthy when she has it."
+    }
+  ],
+  "tips": [
+    "Hold the charged passive for when the enemy dashes or engages, then answer with Personal Space.",
+    "Land Shadow Surge first, then use Q and E so you arrive with full damage.",
+    "Mistral Bolt is faster after it reaches max range; aim it from the edge of your range.",
+    "Shove with Q and E and roam after six. The reset turns one kill into a skirmish win."
+  ],
+  "counterTips": [
+    "Never dash into her while her passive is glowing. Wait for her to spend it on a minion or a cast.",
+    "Long-range mages outrange her. Poke her while staying outside Mistral Bolt range.",
+    "Tanks and champions without dashes play well into her because the fear is her answer to mobility.",
+    "Engage after Personal Space is down; she has no escape without it."
+  ],
+  "teamfight": "Anti-dive mage who fears the engage and dives low-health targets with Shadow Surge for resets.",
+  "vulnerableTo": [
+    "LONG_RANGE",
+    "POKE",
+    "TANKS",
+    "SCALING"
+  ],
+  "reviewedPatch": "16.23"
+}

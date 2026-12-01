@@ -1,0 +1,37 @@
+{
+  "id": "Teemo",
+  "roles": ["TOP"],
+  "archetypes": ["SPECIALIST", "MARKSMAN"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 3, "mid": 3, "late": 3 },
+  "traits": { "burst": 1, "dps": 2, "poke": 2, "waveclear": 1, "mobility": 1, "hardCC": 0, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 2, "allIn": 1, "roam": 0, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 1 (poke melee laners)", "Level 6 (Noxious Trap)", "First item"],
+  "playstyle": "Annoying ranged top laner who pokes melee champions with Toxic Shot, blinds them with Blinding Dart and controls the map with mushroom traps.",
+  "strengths": ["Bullies melee champions in lane", "Blinding Dart shuts down auto-attackers", "Mushrooms control the map and slow chasers"],
+  "weaknesses": ["Squishy and weak to burst", "Low impact in team fights", "Weak against ranged champions with longer range"],
+  "laning": {
+    "goal": "Poke melee laners, push waves and spread mushrooms to control side lanes.",
+    "tradePattern": "Autos with Toxic Shot for poison damage, then Blinding Dart to stop melee trades. Move Quick lets him kite and escape."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Blinding Dart", "why": "Blinds you so your auto-attacks miss. Trade with abilities or wait it out." },
+    { "slot": "R", "name": "Noxious Trap", "why": "Invisible mushrooms that slow and poison. Use control wards or sweepers before walking through key areas." },
+    { "slot": "P", "name": "Guerrilla Warfare", "why": "Stealth when standing still or in brush. Check brushes and expect him to ambush you." }
+  ],
+  "tips": [
+    "Poke melee champions with autos and Toxic Shot to win lane.",
+    "Use Blinding Dart on auto-attackers when they commit to trades.",
+    "Place mushrooms in key paths like river, jungle entrances and objectives.",
+    "Activate Move Quick when caught. The sprint is not lost when you are hit, unlike the passive speed."
+  ],
+  "counterTips": [
+    "Buy a sweeper or control wards to clear his mushrooms.",
+    "All-in or burst him. He is squishy and has no escape besides speed.",
+    "Use abilities instead of autos while blinded.",
+    "His passive speed from Move Quick breaks when you hit him. Tag him with damage before chasing."
+  ],
+  "teamfight": "Side-lane and zone controller who kites with Move Quick and slows enemies with mushrooms in chokepoints.",
+  "vulnerableTo": ["BURST", "DIVE", "HARD_CC", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

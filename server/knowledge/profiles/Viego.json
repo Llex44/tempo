@@ -1,0 +1,91 @@
+{
+  "id": "Viego",
+  "roles": [
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "SKIRMISHER",
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 1,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 1,
+    "sustain": 2,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 2,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 3 (all abilities)",
+    "Level 6 (Heartbreaker)",
+    "First item"
+  ],
+  "playstyle": "Reset-based skirmisher who possesses fallen enemies with Sovereign's Domination and chains kills through messy fights.",
+  "strengths": [
+    "Possessions heal him and reset fights",
+    "Harrowed Path gives camouflage and attack speed",
+    "Snowballs fast through skirmishes"
+  ],
+  "weaknesses": [
+    "Needs takedowns to function in fights",
+    "Melee with limited gap close",
+    "Dies to burst and CC when possessions run out"
+  ],
+  "laning": {
+    "goal": "Clear camps efficiently, look for skirmishes where he can get the first kill, then chain possessions.",
+    "tradePattern": "Uses Spectral Maw to dash and stun, auto-attacks with Blade of the Ruined King procs, and finishes with Heartbreaker to start a possession."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Spectral Maw",
+      "why": "Charged skillshot dash and stun. It is his main CC and engage, so sidestep it."
+    },
+    {
+      "slot": "R",
+      "name": "Heartbreaker",
+      "why": "Executes low-health targets and lets him reposition. Do not stay low near him."
+    },
+    {
+      "slot": "P",
+      "name": "Sovereign's Domination",
+      "why": "He possesses dead enemies and heals. Burst him while he is in a possessed body, and do not hand him the first kill."
+    }
+  ],
+  "tips": [
+    "Wait for the first kill to happen before committing fully; the possession is your reset.",
+    "Fight inside Harrowed Path mist for camouflage and attack speed.",
+    "Possess a strong ranged carry or tank depending on what your fight needs.",
+    "Use Heartbreaker to dash to the backline after a possession."
+  ],
+  "counterTips": [
+    "Focus him first in fights. Once he possesses someone he snowballs.",
+    "Hold CC to stop his resets once he enters a possession.",
+    "Dodge Spectral Maw. Without it he has no reliable engage.",
+    "Stay out of his mist, where he gains camouflage and attack speed."
+  ],
+  "teamfight": "Reset skirmisher who joins after the first kill and chains possessions through the enemy team.",
+  "vulnerableTo": [
+    "BURST",
+    "HARD_CC",
+    "KITING",
+    "EARLY_PRESSURE"
+  ],
+  "reviewedPatch": "16.23"
+}

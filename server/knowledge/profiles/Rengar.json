@@ -1,0 +1,37 @@
+{
+  "id": "Rengar",
+  "roles": ["JUNGLE", "TOP"],
+  "archetypes": ["ASSASSIN", "DIVER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 0, "waveclear": 1, "mobility": 3, "hardCC": 1, "engage": 1, "peel": 0, "tankiness": 1, "sustain": 1, "splitpush": 2, "allIn": 3, "roam": 2, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 3 (bush leap combos)", "Level 6 (Thrill of the Hunt)", "First item"],
+  "playstyle": "Stealthy brush assassin who leaps on targets from unseen positions and one-shots them with empowered Savagery.",
+  "strengths": ["Huge burst from brush or ultimate", "Can delete squishies before they react", "Strong map pressure with long ultimate tracking"],
+  "weaknesses": ["All-in or nothing, can be locked down easily", "Needs brush or ultimate to close distance", "Struggles against tanks and grouped teams"],
+  "laning": {
+    "goal": "Snowball through ganks and picks, then hunt isolated carries with his ultimate.",
+    "tradePattern": "Jumps from brush or ultimate camouflage, empowered Q or E root on the target, then cleans up with W and remaining abilities."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Unseen Predator", "why": "Leaps at you from brush with his basic attack. Avoid walking near unwarded brush when he is missing." },
+    { "slot": "R", "name": "Thrill of the Hunt", "why": "He becomes camouflaged and tracks the nearest champion. When you see the warning, group with allies or move to safety." },
+    { "slot": "E", "name": "Bola Strike", "why": "Empowered Bola roots the first target hit. Dodge it or have quick escapes ready." }
+  ],
+  "tips": [
+    "Choose fights where you can start from brush or ultimate camouflage. Running in openly is risky.",
+    "Use Ferocity to empower the key ability, often Q for damage or E for a root.",
+    "Look for picks rather than full team fights. One caught target is often enough to win a game.",
+    "Use W to cleanse crowd control when you are about to be locked down."
+  ],
+  "counterTips": [
+    "Keep vision in the brushes around your lane. Without brush or ultimate he has no way to start a fight.",
+    "When his ultimate warning appears, group up or move to safety. Do not stand alone near fog.",
+    "Hold your dash or Flash until after he leaps. Using it first just lets him chase you down.",
+    "Tanks and grouped teams frustrate him. Stay together and wait for him to commit first."
+  ],
+  "teamfight": "Hunts isolated targets from the flank, waiting for key cooldowns to be used before leaping onto a carry.",
+  "vulnerableTo": ["HARD_CC", "TANKS", "EARLY_PRESSURE", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

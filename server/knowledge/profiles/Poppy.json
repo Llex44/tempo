@@ -1,0 +1,92 @@
+{
+  "id": "Poppy",
+  "roles": [
+    "TOP",
+    "JUNGLE",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "WARDEN",
+    "VANGUARD"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 3,
+    "engage": 2,
+    "peel": 3,
+    "tankiness": 3,
+    "sustain": 0,
+    "splitpush": 1,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (E stun into wall)",
+    "Level 6 (Keeper's Verdict)",
+    "First tank item"
+  ],
+  "playstyle": "Tank who pins enemies to walls with Heroic Charge, stops dashes with Steadfast Presence and launches threats away with Keeper's Verdict.",
+  "strengths": [
+    "Steadfast Presence stops dashes",
+    "Wall stun with Heroic Charge",
+    "Keeper's Verdict removes a threat from the fight"
+  ],
+  "weaknesses": [
+    "Needs walls for her stun",
+    "Low damage late",
+    "Weak into ranged poke"
+  ],
+  "laning": {
+    "goal": "Trade with short bursts, stun enemies into walls and deny dash champions with W.",
+    "tradePattern": "Uses Heroic Charge to carry enemies into walls for a stun, then Hammer Shock and her passive buckler for damage. Steadfast Presence stops enemy dashes."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Heroic Charge",
+      "why": "Carries you into walls for a stun. Stay away from walls when she is near."
+    },
+    {
+      "slot": "W",
+      "name": "Steadfast Presence",
+      "why": "Stops dashes and knocks you down. Do not dash near her while it is active."
+    },
+    {
+      "slot": "R",
+      "name": "Keeper's Verdict",
+      "why": "Knocks enemies far away when charged. Get out of the line or take the short version."
+    }
+  ],
+  "tips": [
+    "Trade near walls and the river edge so Heroic Charge always has terrain to stun against.",
+    "Hold Steadfast Presence for the enemy dash or engage instead of using it for speed.",
+    "Use a quick tap of Keeper's Verdict to knock up close targets, or charge it to send a diver out of the fight.",
+    "Walk over your thrown buckler after attacking with your passive to gain its shield."
+  ],
+  "counterTips": [
+    "Stay in the middle of the lane, away from walls, so Heroic Charge cannot stun you.",
+    "Do not dash while Steadfast Presence is active; it grounds you and cancels the dash.",
+    "Poke her from range and pick up or stand on her buckler to deny her shield.",
+    "When she charges Keeper's Verdict, step out of the line rather than dashing across it."
+  ],
+  "teamfight": "Peels dashes and divers with Steadfast Presence and knocks threats away with Keeper's Verdict.",
+  "vulnerableTo": [
+    "POKE",
+    "KITING",
+    "PERCENT_HP"
+  ],
+  "reviewedPatch": "16.23"
+}

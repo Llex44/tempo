@@ -1,0 +1,37 @@
+{
+  "id": "Garen",
+  "roles": ["TOP"],
+  "archetypes": ["JUGGERNAUT"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 2 },
+  "traits": { "burst": 2, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 1, "hardCC": 1, "engage": 0, "peel": 0, "tankiness": 2, "sustain": 2, "splitpush": 2, "allIn": 2, "roam": 0, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (Q+W+E)", "Level 6 (execute)", "First item"],
+  "playstyle": "Simple, durable bruiser who silences with Q, spins with E, regenerates out of combat and executes low-health targets.",
+  "strengths": ["Passive regen wins long laning phases", "W shield and tenacity make him hard to burst", "Execute ultimate finishes fleeing targets"],
+  "weaknesses": ["No ranged threat and no hard crowd control", "Kited by ranged champions and slows", "Falls off against scaling carries"],
+  "laning": {
+    "goal": "Take short trades, step back to let his passive regen heal him, and look for a full combo kill around level 6.",
+    "tradePattern": "Q to close the gap and silence, E spin for damage, then walk away and let passive regen undo the enemy's damage. All-ins end with R once the target is low."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Decisive Strike", "why": "Speed burst plus a silence on his next auto. Keep distance while it is up; when it is on cooldown he struggles to reach you." },
+    { "slot": "E", "name": "Judgment", "why": "His main damage over a few seconds. Walk out of the spin instead of trading inside it." },
+    { "slot": "R", "name": "Demacian Justice", "why": "Execute that scales with your missing health. Respect it once you are around a third of your health or lower." }
+  ],
+  "tips": [
+    "Trade, then stay out of combat for a few seconds so your passive regen restarts.",
+    "Save W for the enemy's burst or crowd control, not the first auto.",
+    "Q breaks free of slows, so hold it to chase kiting champions.",
+    "Ult the target who dies to it, including the enemy carry after your team's damage lands."
+  ],
+  "counterTips": [
+    "Poke him constantly so his passive regen never starts.",
+    "As a ranged laner, back off the moment he presses Q. The speed burst is short.",
+    "Do not stand next to him during E. Walk out and come back once the spin ends.",
+    "Track your health against his ultimate from level 6. Recall early rather than risk the execute."
+  ],
+  "teamfight": "Runs at the closest target with Q and E spins, absorbs damage, then executes whoever drops low.",
+  "vulnerableTo": ["KITING", "POKE", "LONG_RANGE", "SCALING"],
+  "reviewedPatch": "16.23"
+}

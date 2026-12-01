@@ -1,0 +1,37 @@
+{
+  "id": "Illaoi",
+  "roles": ["TOP"],
+  "archetypes": ["JUGGERNAUT"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 3, "poke": 1, "waveclear": 2, "mobility": 0, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 2, "sustain": 3, "splitpush": 3, "allIn": 3, "roam": 0, "antiTank": 2, "objective": 2 },
+  "spikes": ["Level 6 (Leap of Faith)", "First item"],
+  "playstyle": "Immobile juggernaut who rips out the enemy's spirit with Test of Spirit and turns fights near walls into tentacle massacres.",
+  "strengths": ["Wins long fights near terrain with heavy healing", "Ultimate wins fights against grouped enemies", "Strong split pusher and tower taker"],
+  "weaknesses": ["No dash, very easy to kite", "Relies on landing a slow skillshot", "Weak in open areas away from walls"],
+  "laning": {
+    "goal": "Land Test of Spirit, win the extended fight on the spirit, and split push once she has her first item.",
+    "tradePattern": "E pulls the spirit out, then she hits the spirit with Q and autos, which echoes damage to the champion. Harsh Lesson makes nearby tentacles slam the target and heal her."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Test of Spirit", "why": "Slow skillshot that pulls your spirit out. Dodge it or block it with a minion; if it lands, walk far enough from the spirit to break it, ideally away from walls." },
+    { "slot": "R", "name": "Leap of Faith", "why": "Spawns a tentacle per champion hit and empowers her healing. Do not fight inside it; walk away and come back when it ends." },
+    { "slot": "Q", "name": "Tentacle Smash", "why": "Telegraphed tentacle slam. Step out of the line, and stay away from walls where tentacles spawn." }
+  ],
+  "tips": [
+    "Throw E through a gap in the minions or right after the enemy uses their dash.",
+    "Fight near walls so passive tentacles spawn around you.",
+    "Use W to make every nearby tentacle swing at the target and heal you.",
+    "Ult once the enemy has committed. Against two or more champions it is your strongest tool."
+  ],
+  "counterTips": [
+    "Dodge her E. It is slow and her only reliable way to start a real trade.",
+    "Fight her in the open, away from walls where tentacles spawn.",
+    "When she ults, walk out of the tentacle zone instead of fighting inside it.",
+    "Kite her with slows and range; she has no gap close beyond a short W leap."
+  ],
+  "teamfight": "Ults into the middle of the enemy team and wins the extended fight through tentacle damage and healing.",
+  "vulnerableTo": ["KITING", "LONG_RANGE", "MOBILITY", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

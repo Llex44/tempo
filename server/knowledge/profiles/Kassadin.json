@@ -1,0 +1,37 @@
+{
+  "id": "Kassadin",
+  "roles": ["MIDDLE"],
+  "archetypes": ["ASSASSIN", "BURST_MAGE"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 1, "mid": 3, "late": 5 },
+  "traits": { "burst": 3, "dps": 2, "poke": 1, "waveclear": 2, "mobility": 3, "hardCC": 0, "engage": 1, "peel": 0, "tankiness": 1, "sustain": 0, "splitpush": 2, "allIn": 2, "roam": 2, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 6 (Riftwalk)", "Level 11 and 16 (Riftwalk ranks)", "First item"],
+  "playstyle": "Late-game hyper-scaling assassin who survives lane, then blinks across the map with stacking Riftwalk to delete targets.",
+  "strengths": ["Dominates late game with spammable blinks", "Resists magic damage and blocks it with Q shield", "Strong against AP mages after level 6"],
+  "weaknesses": ["Very weak early, especially against AD", "Low range and no hard crowd control", "Mana-hungry before items"],
+  "laning": {
+    "goal": "Survive the early game, farm safely and spike at level 6 and 11 before roaming and splitting.",
+    "tradePattern": "Q to poke and shield against magic damage, W empowered auto to restore mana, and E slow when charged. From level 6, Riftwalk in for burst and out."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Riftwalk", "why": "Short-cooldown blink that stacks damage and mana cost. Track his mana; once it runs low, he cannot blink back out." },
+    { "slot": "Q", "name": "Null Sphere", "why": "Shields against magic damage and interrupts channels. Bait it before trying to burst him." },
+    { "slot": "E", "name": "Force Pulse", "why": "Slow cone charged by nearby spell casts. Do not cast too many spells near him." }
+  ],
+  "tips": [
+    "Survive lane until 6 with Q shields and W last hits; trade only when the enemy wastes their key spells.",
+    "Use Null Sphere to interrupt channels such as Katarina's or Malzahar's ultimate.",
+    "Once Riftwalk has a second rank, push and roam or split. That is when you take over games.",
+    "Riftwalk in for damage but keep one blink to get out; stacking too long burns all your mana."
+  ],
+  "counterTips": [
+    "Pressure him early, especially as AD; he is very weak before level 6.",
+    "Take an early lead and push him under tower so he cannot farm.",
+    "Use hard crowd control to lock him down, he has none of his own.",
+    "End the game before his late-game spike."
+  ],
+  "teamfight": "Waits for key cooldowns, then blinks onto the backline with Riftwalk to burst carries.",
+  "vulnerableTo": ["EARLY_PRESSURE", "HARD_CC", "ROAMS", "POKE"],
+  "reviewedPatch": "16.23"
+}

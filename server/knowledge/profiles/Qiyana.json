@@ -1,0 +1,91 @@
+{
+  "id": "Qiyana",
+  "roles": [
+    "MIDDLE",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 1,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 3,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 3,
+    "roam": 3,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (full combo)",
+    "Level 6 (Supreme Display of Talent)",
+    "First item"
+  ],
+  "playstyle": "Elemental assassin who dashes in with Audacity, uses terrain for bonuses and stuns enemies with Supreme Display of Talent.",
+  "strengths": [
+    "Very high burst",
+    "Supreme Display of Talent stuns through terrain",
+    "Strong roams"
+  ],
+  "weaknesses": [
+    "Squishy",
+    "Needs terrain for her ultimate",
+    "Very difficult to play"
+  ],
+  "laning": {
+    "goal": "Poke with Elemental Wrath, look for all-ins and roam.",
+    "tradePattern": "Dashes in with Audacity, uses Elemental Wrath for bonus effects and Terrashape to gain elements. Royal Privilege adds bonus damage on first hit."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Supreme Display of Talent",
+      "why": "Shockwave that stuns when hitting terrain. Stay away from walls and rivers when she is near."
+    },
+    {
+      "slot": "E",
+      "name": "Audacity",
+      "why": "Her main dash. Track its cooldown."
+    },
+    {
+      "slot": "Q",
+      "name": "Elemental Wrath / Edge of Ixtal",
+      "why": "Changes effect based on element. Watch for the slow or stealth."
+    }
+  ],
+  "tips": [
+    "Choose your element for the job: water to root, grass to go invisible, terrain for extra damage on low targets.",
+    "Aim Supreme Display of Talent so the shockwave hits walls or the river behind the enemy team.",
+    "Start trades on new targets to use your Royal Privilege bonus damage each time.",
+    "Shove and roam; the river and jungle walls give your ultimate the most terrain."
+  ],
+  "counterTips": [
+    "In fights, stand away from walls and the river so her ultimate has nothing to detonate near you.",
+    "Punish her when Audacity is on cooldown; without it she cannot reach you.",
+    "Hard crowd control during her dash stops her full combo.",
+    "Track her element: water means a root, grass means she will vanish in a bush."
+  ],
+  "teamfight": "Dives in and stuns several enemies with Supreme Display of Talent near terrain.",
+  "vulnerableTo": [
+    "TANKS",
+    "HARD_CC",
+    "DISENGAGE",
+    "EARLY_PRESSURE"
+  ],
+  "reviewedPatch": "16.23"
+}

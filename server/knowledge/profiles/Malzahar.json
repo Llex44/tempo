@@ -1,0 +1,84 @@
+{
+  "id": "Malzahar",
+  "roles": [
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "CONTROL_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 2,
+    "poke": 1,
+    "waveclear": 3,
+    "mobility": 0,
+    "hardCC": 3,
+    "engage": 1,
+    "peel": 2,
+    "tankiness": 1,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Nether Grasp)",
+    "First item"
+  ],
+  "playstyle": "Pushing control mage who clears waves with spreading voidlings and locks a single target down with Nether Grasp.",
+  "strengths": [
+    "Excellent waveclear",
+    "Point-click suppression from Nether Grasp",
+    "Void Shift spell shield makes him safe"
+  ],
+  "weaknesses": [
+    "Immobile with no dash",
+    "Weak early before level 6",
+    "Easy to dive if Nether Grasp is used"
+  ],
+  "laning": {
+    "goal": "Push the wave, scale safely and use Nether Grasp to set up kills for his jungler after level 6.",
+    "tradePattern": "Spreads Malefic Visions through minions and summons voidlings with Void Swarm to clear and poke. All-ins use E, the Call of the Void silence, then Nether Grasp to lock down while his voidlings deal damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Nether Grasp",
+      "why": "Point-click suppression on a single target. Track it, since it is the start of his kill combo and has a long cooldown early."
+    },
+    {
+      "slot": "P",
+      "name": "Void Shift",
+      "why": "Spell shield that blocks the first spell. Pop it with a cheap ability before you commit your crowd control."
+    }
+  ],
+  "tips": [
+    "Clear waves with E and W, then use the time to roam or invade with your jungler.",
+    "Keep Void Shift up before trades so you can take the first hit for free.",
+    "Use Nether Grasp on the enemy carry to stop them while your team kills them.",
+    "Stay behind your team; you are a control mage, not a diver."
+  ],
+  "counterTips": [
+    "Pressure him early before level 6; he has little burst without his ultimate.",
+    "Pop Void Shift with a weak spell before committing your combo.",
+    "Dive him when Nether Grasp is down; he has no escape.",
+    "Roam or shove when he pushes, since his waveclear lets him leave lane safely."
+  ],
+  "teamfight": "Locks down one carry with Nether Grasp and floods the area with voidlings and damage over time.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "DIVE",
+    "ROAMS",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

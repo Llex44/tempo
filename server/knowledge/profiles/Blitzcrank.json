@@ -1,0 +1,36 @@
+{
+  "id": "Blitzcrank",
+  "roles": ["UTILITY"],
+  "archetypes": ["CATCHER"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 3, "late": 2 },
+  "traits": { "burst": 1, "dps": 0, "poke": 0, "waveclear": 1, "mobility": 1, "hardCC": 3, "engage": 3, "peel": 2, "tankiness": 2, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (Q plus E)", "Level 6 (Static Field silence)", "Mobility boots"],
+  "playstyle": "Hook support who catches one enemy with Rocket Grab and punishes any positioning mistake with knock-up and silence.",
+  "strengths": ["Each hook can decide a fight", "Strong lane kill pressure", "Fog-of-war hooks punish facechecks"],
+  "weaknesses": ["Useless when the hook misses", "Long Q cooldown early", "Weak once the enemy groups and plays safe"],
+  "laning": {
+    "goal": "Zone the enemy bot lane behind minions and land a hook for a kill.",
+    "tradePattern": "Hooks a target into his ADC, then E knock-up and R silence. Without hook, threatens W walk-ups into E."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Rocket Grab", "why": "Long-range hook that pulls you to him. Stay behind minions and punish him for around 20 seconds after it misses." },
+    { "slot": "E", "name": "Power Fist", "why": "Next auto knocks up. He can W in and E without the hook, so respect his speed boost." }
+  ],
+  "tips": [
+    "Stand in brush and fog to make your hook unpredictable.",
+    "Do not throw the hook at a target hiding behind minions: missing gives the enemy a free window.",
+    "Use R to break shields and silence key enemies, especially those with dashes.",
+    "Roam mid after landing a recall timing, his hooks are deadly in river fights."
+  ],
+  "counterTips": [
+    "Stay behind minions at all times. His hook stops on the first unit.",
+    "Play aggressively for around 20 seconds when Q misses, he has no threat left.",
+    "Do not walk into unwarded brush or fog near him.",
+    "Take an engage support if you can, he is weak in long fights once he cannot hook."
+  ],
+  "teamfight": "Pick specialist who pulls a careless target into his team before fights start.",
+  "vulnerableTo": ["DISENGAGE", "POKE", "LONG_RANGE", "SCALING"],
+  "reviewedPatch": "16.23"
+}

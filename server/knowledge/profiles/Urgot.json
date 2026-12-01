@@ -1,0 +1,86 @@
+{
+  "id": "Urgot",
+  "roles": [
+    "TOP"
+  ],
+  "archetypes": [
+    "JUGGERNAUT"
+  ],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 1,
+    "splitpush": 2,
+    "allIn": 3,
+    "roam": 0,
+    "antiTank": 2,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (Disdain flip)",
+    "Level 6 (Fear Beyond Death)",
+    "First item"
+  ],
+  "playstyle": "Short-range juggernaut who flips enemies with Disdain and shreds them with Purge and his shotgun legs.",
+  "strengths": [
+    "Long auto range on Purge",
+    "Disdain flip and stun",
+    "Ultimate executes and fears",
+    "Strong extended trades"
+  ],
+  "weaknesses": [
+    "Low mobility",
+    "Kited by long-range champions",
+    "Struggles when the wave is not in his favor"
+  ],
+  "laning": {
+    "goal": "Hold the wave near his side, trade with Purge, and flip opponents with Disdain into an all-in.",
+    "tradePattern": "Starts with Corrosive Charge, then Disdain flips or stuns the enemy. Purge auto attacks shred while each leg fires its shotgun passive."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Disdain",
+      "why": "Flips and stuns you. If he flips you, trade carefully and watch your health."
+    },
+    {
+      "slot": "R",
+      "name": "Fear Beyond Death",
+      "why": "Executes below a health threshold and fears nearby enemies. Avoid being low when he lands it."
+    }
+  ],
+  "tips": [
+    "Use Disdain to flip enemies into your tower or team.",
+    "Hit Corrosive Charge before Purge to start a trade.",
+    "Use Fear Beyond Death to execute or pull a target away from its team.",
+    "Rotate legs on targets so every shotgun blast hits."
+  ],
+  "counterTips": [
+    "Stay in range of your minions so his Disdain is less effective.",
+    "Do not fight him long when he has Purge active.",
+    "Watch your health. His ultimate executes you if you are low.",
+    "Use range and mobility to kite him. He is slow."
+  ],
+  "teamfight": "Frontline juggernaut who flips priority targets and executes with Fear Beyond Death.",
+  "vulnerableTo": [
+    "KITING",
+    "LONG_RANGE",
+    "POKE",
+    "PERCENT_HP"
+  ],
+  "reviewedPatch": "16.23"
+}

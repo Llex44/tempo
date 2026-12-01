@@ -1,0 +1,37 @@
+{
+  "id": "Graves",
+  "roles": ["JUNGLE", "TOP"],
+  "archetypes": ["MARKSMAN", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 2, "poke": 1, "waveclear": 3, "mobility": 2, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 2, "sustain": 0, "splitpush": 1, "allIn": 2, "roam": 1, "antiTank": 1, "objective": 3 },
+  "spikes": ["Level 3 (fast full clear)", "First item", "Two items"],
+  "playstyle": "Short-range shotgun carry who clears fast, invades, takes objectives quickly and bursts targets up close.",
+  "strengths": ["Very fast clear and strong early invades", "High burst at close range", "Quickdraw stacks give big resistances"],
+  "weaknesses": ["Short range, must get close to deal damage", "Vulnerable while reloading", "No hard crowd control to secure picks"],
+  "laning": {
+    "goal": "Farm fast, invade the enemy jungler, and turn early tempo into objectives and skirmishes.",
+    "tradePattern": "Quickdraw in to stack True Grit, fire both shells, then auto reset with End of the Line. Every auto lowers Quickdraw's cooldown, so he wants extended fights within range."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "New Destiny", "why": "His bullets stop on the first unit. Stand behind minions or monsters to block damage, and punish him when he reloads." },
+    { "slot": "E", "name": "Quickdraw", "why": "His dash and resistance stacks. Once it is down, he is easy to kite." },
+    { "slot": "W", "name": "Smoke Screen", "why": "Shrinks your vision. Walk out of the cloud instead of fighting blind." }
+  ],
+  "tips": [
+    "Invade early; your clear speed and dueling beat most junglers.",
+    "Fight near walls so End of the Line detonates instantly on impact.",
+    "Dash toward champions with Quickdraw to stack resistances before trading.",
+    "Your ultimate knocks you back, so use it to reposition as well as to finish kills."
+  ],
+  "counterTips": [
+    "Fight around minions or camps; his bullets are blocked by units.",
+    "Kite him with longer range and slows. He needs to be close.",
+    "Lock him down once Quickdraw is on cooldown.",
+    "Ward your jungle entrances early. He will invade if you are on the wrong side."
+  ],
+  "teamfight": "Front-line carry who dashes in with Quickdraw, bursts the nearest targets and outlasts them with resistance stacks.",
+  "vulnerableTo": ["LONG_RANGE", "HARD_CC", "KITING"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Katarina",
+  "roles": ["MIDDLE"],
+  "archetypes": ["ASSASSIN"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 3, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 3, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 3, "roam": 3, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 3 (Q+W+E dagger combo)", "Level 6 (Death Lotus)", "First item"],
+  "playstyle": "Reset assassin who blinks between daggers with Shunpo, and chains kills in messy fights as each takedown resets her cooldowns.",
+  "strengths": ["Takedowns almost fully reset her spells", "Very mobile with Shunpo onto any unit", "Death Lotus shreds grouped teams"],
+  "weaknesses": ["Death Lotus is a channel stopped by any crowd control", "Fragile with no defensive spells", "Weak against early pressure and point-and-click CC"],
+  "laning": {
+    "goal": "Farm with daggers, look for roams at level 3 and 6, and clean up fights once enemies are low.",
+    "tradePattern": "Q bounces a dagger near the enemy, Shunpo onto it to slash with the passive, then W drops another dagger to pick up. All-ins end with Death Lotus."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Death Lotus", "why": "Channel that shreds nearby champions. Any hard crowd control cancels it; save yours for when she starts it." },
+    { "slot": "E", "name": "Shunpo", "why": "Blink to any unit or dagger. Her daggers show where she will go, stand away from them." },
+    { "slot": "P", "name": "Voracity", "why": "Takedowns reset her cooldowns. Do not let her get the first kill in a fight." }
+  ],
+  "tips": [
+    "Shunpo onto daggers to trigger Voracity slashes for big damage.",
+    "Hold your engage until the enemy uses crowd control, then cast Death Lotus.",
+    "Roam bot and top after shoving; your resets turn 2v2s into wins.",
+    "Use W and Shunpo to dodge skillshots and reposition."
+  ],
+  "counterTips": [
+    "Save hard crowd control for her Death Lotus to cancel it.",
+    "Avoid standing near her daggers; they are her damage and blink targets.",
+    "Pressure her early; she is weak before level 6.",
+    "When she leaves lane, ping it and push. Roams at level 3 and 6 are how she snowballs."
+  ],
+  "teamfight": "Waits for crowd control to be used, then blinks into the fight and resets on kills with Death Lotus.",
+  "vulnerableTo": ["HARD_CC", "EARLY_PRESSURE", "TANKS", "POKE"],
+  "reviewedPatch": "16.23"
+}

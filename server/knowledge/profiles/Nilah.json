@@ -1,0 +1,90 @@
+{
+  "id": "Nilah",
+  "roles": [
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "SKIRMISHER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 1,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 3,
+    "roam": 0,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 2 (Q into E)",
+    "Level 6 (Apotheosis)",
+    "Two items"
+  ],
+  "playstyle": "Melee bot laner who dodges auto attacks with Jubilant Veil, dashes in with Slipstream and pulls enemies with Apotheosis.",
+  "strengths": [
+    "Jubilant Veil dodges all attacks",
+    "Shares and enhances ally healing and shields",
+    "Strong all-in with her support"
+  ],
+  "weaknesses": [
+    "Melee range in bot lane",
+    "Weak into poke and ranged champions",
+    "Needs support follow-up"
+  ],
+  "laning": {
+    "goal": "Survive early, scale with extra experience and all-in with her support.",
+    "tradePattern": "Uses Formless Blade to extend her range and damage, Slipstream to dash in and Jubilant Veil to dodge attacks during trades."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Jubilant Veil",
+      "why": "Dodges all auto attacks for a short time. Do not trade with attacks while it is active."
+    },
+    {
+      "slot": "R",
+      "name": "Apotheosis",
+      "why": "Deals damage around her and pulls nearby enemies in. Stay out of range or dash out before the pull."
+    },
+    {
+      "slot": "E",
+      "name": "Slipstream",
+      "why": "Her dash. Track it before engaging on her."
+    }
+  ],
+  "tips": [
+    "Use Jubilant Veil when the enemy marksman is about to attack.",
+    "Pair with a support that shields or heals to benefit from her passive.",
+    "Use Slipstream through minions to reach enemies.",
+    "All-in after level 6 with Apotheosis on several enemies."
+  ],
+  "counterTips": [
+    "Poke her from range; she is melee in bot lane.",
+    "Do not attack her while Jubilant Veil is active; use spells instead.",
+    "Stay out of Apotheosis range when she dashes in.",
+    "Punish her when Slipstream is down."
+  ],
+  "teamfight": "Dives into the enemy team with Slipstream and Apotheosis, dodging attacks with Jubilant Veil.",
+  "vulnerableTo": [
+    "POKE",
+    "LONG_RANGE",
+    "HARD_CC",
+    "KITING"
+  ],
+  "reviewedPatch": "16.23"
+}

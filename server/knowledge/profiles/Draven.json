@@ -1,0 +1,37 @@
+{
+  "id": "Draven",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 5, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 3, "poke": 1, "waveclear": 2, "mobility": 1, "hardCC": 1, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 3, "roam": 0, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 1 (two spinning axes)", "Level 2 with support", "First item"],
+  "playstyle": "Lane bully who juggles empowered axes for huge auto-attack damage and snowballs off the bonus gold from his Adoration stacks.",
+  "strengths": ["Highest early auto-attack damage of any marksman", "Adoration cash-out gives extra gold on kills", "Stand Aside interrupts dashes and engages"],
+  "weaknesses": ["Axe catching dictates where he stands", "No real escape", "Loses value quickly if he falls behind"],
+  "laning": {
+    "goal": "Win lane hard, kill the enemy bot lane early and cash in Adoration stacks for a gold lead.",
+    "tradePattern": "Keeps two axes rotating and auto trades aggressively whenever the enemy steps up. All-ins with W speed and attack speed and E to stop the enemy escaping or engaging."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Spinning Axe", "why": "Empowered autos that bounce toward a landing spot. Threaten that spot so he must choose between dropping an axe and walking into you." },
+    { "slot": "E", "name": "Stand Aside", "why": "Line knock-aside and slow that interrupts dashes. Engage after it is used or from an angle it cannot cover." },
+    { "slot": "R", "name": "Whirling Death", "why": "Global double-pass blade that executes low targets. Back off early when low, even far away from him." }
+  ],
+  "tips": [
+    "Never drop axes in trades: two axes are your damage, one axe is a normal marksman.",
+    "Catch axes toward your side so the enemy cannot punish your movement.",
+    "Fight at level 2 with your support; your early damage wins almost every bot lane all-in.",
+    "Save E to stop the enemy engage or to keep a fleeing target in range."
+  ],
+  "counterTips": [
+    "Avoid extended early trades; he wins nearly all of them.",
+    "Zone his axe landing spots so catching costs him position or health.",
+    "Engage on him with hard CC when E is down, he has no dash.",
+    "Pick a lane that survives and scales; he loses value quickly once the game goes long without kills."
+  ],
+  "teamfight": "Backline damage threat who shreds frontliners with axes and finishes fleeing targets with Whirling Death.",
+  "vulnerableTo": ["DIVE", "HARD_CC", "SCALING", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

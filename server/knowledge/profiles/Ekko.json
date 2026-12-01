@@ -1,0 +1,37 @@
+{
+  "id": "Ekko",
+  "roles": ["JUNGLE", "MIDDLE"],
+  "archetypes": ["ASSASSIN", "SKIRMISHER"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 1, "waveclear": 2, "mobility": 2, "hardCC": 2, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 1, "splitpush": 1, "allIn": 3, "roam": 2, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (passive procs)", "Level 6 (Chronobreak)", "First item"],
+  "playstyle": "Time-bending assassin who procs his three-hit passive for burst, dives with Phase Dive and rewinds to safety with Chronobreak.",
+  "strengths": ["Strong burst from passive procs", "Chronobreak heals and escapes", "Parallel Convergence stuns groups"],
+  "weaknesses": ["W stun is slow and visible", "Squishy once R is down", "Struggles against tanks and CC"],
+  "laning": {
+    "goal": "Poke with Q, get to 6 and all in or roam with his ultimate as a safety net.",
+    "tradePattern": "Q out and back, E to the target, auto to proc passive. All-ins add a W stun and R for damage and healing."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Chronobreak", "why": "Rewinds him to where his shadow is, healing and dealing area damage. Do not stand on his shadow, and finish him only after R is used." },
+    { "slot": "W", "name": "Parallel Convergence", "why": "Delayed sphere that stuns when he enters it. Walk out of the circle once you see it." },
+    { "slot": "E", "name": "Phase Dive", "why": "Dash plus blink on his next auto. With it down, he has no gap close." }
+  ],
+  "tips": [
+    "Trade by landing three hits quickly for the passive proc and speed.",
+    "Cast W ahead of where the fight will be, then E into it to stun.",
+    "Use R either to burst at the shadow or to escape, but plan which before going in.",
+    "As a jungler, gank lanes where the enemy is low and cannot avoid a W stun."
+  ],
+  "counterTips": [
+    "Walk out of W circles immediately.",
+    "Stay away from his shadow when R is up.",
+    "Hold CC for after his E, he cannot reach you without it.",
+    "Build health or magic resist to survive his burst."
+  ],
+  "teamfight": "Flanking assassin who stuns grouped targets with W and resets his position with Chronobreak.",
+  "vulnerableTo": ["HARD_CC", "TANKS", "BURST", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

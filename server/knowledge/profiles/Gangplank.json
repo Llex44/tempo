@@ -1,0 +1,37 @@
+{
+  "id": "Gangplank",
+  "roles": ["TOP"],
+  "archetypes": ["SPECIALIST", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": { "early": 2, "mid": 3, "late": 5 },
+  "traits": { "burst": 3, "dps": 1, "poke": 2, "waveclear": 3, "mobility": 0, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 0, "sustain": 1, "splitpush": 2, "allIn": 1, "roam": 1, "antiTank": 1, "objective": 2 },
+  "spikes": ["First item (empowered Q)", "Two items (one-shot barrels)", "Level 6 (map-wide ultimate)"],
+  "playstyle": "Scaling barrel specialist who farms safely with Parrrley, then deletes groups with chained Powder Keg explosions from range.",
+  "strengths": ["Massive area burst from barrel chains late", "Map-wide ultimate helps every lane", "Remove Scurvy cleanses crowd control"],
+  "weaknesses": ["No dash and fragile", "Weak early against all-ins", "Mechanically demanding, barrels can be destroyed"],
+  "laning": {
+    "goal": "Last-hit with Q for extra gold, poke with barrels when the enemy stands near minions, and survive until items make his barrels lethal.",
+    "tradePattern": "Pokes with Q and with barrels detonated near the enemy, often linking a second barrel. In melee range his passive auto burns and speeds him up to disengage."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Powder Keg", "why": "Barrels lose health over time and explode for big area damage. Step out of the radius when one is low, or auto it yourself to destroy it." },
+    { "slot": "W", "name": "Remove Scurvy", "why": "Cleanses all crowd control and heals. Bait it out before committing your real lockdown." },
+    { "slot": "R", "name": "Cannon Barrage", "why": "Map-wide slowing zone. Walk out of it immediately, it is how he secures or saves kills in other lanes." }
+  ],
+  "tips": [
+    "Last-hit with Parrrley: those kills give bonus gold and Silver Serpents to upgrade your ultimate.",
+    "Place a barrel early so it ticks down, then drop a linked barrel on the enemy and shoot the first to chain them.",
+    "Keep W for crowd control. Using it only to heal leaves you defenceless against ganks.",
+    "Use your ultimate on other lanes whenever a fight breaks out. It adds slow and damage at no risk to you."
+  ],
+  "counterTips": [
+    "Play a strong early all-in. He has no escape and is weakest before his first item.",
+    "Watch barrel health. A barrel on its last tick explodes the moment he hits it, so leave its radius right away.",
+    "As a ranged champion, auto his barrels before he can detonate them.",
+    "Gank and dive him early. Bait W first, then lock him down."
+  ],
+  "teamfight": "Backline zone control who explodes barrel chains into grouped enemies and adds his ultimate wherever the fight is.",
+  "vulnerableTo": ["EARLY_PRESSURE", "ALL_IN", "DIVE", "BURST"],
+  "reviewedPatch": "16.23"
+}

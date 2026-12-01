@@ -1,0 +1,87 @@
+{
+  "id": "Veigar",
+  "roles": [
+    "MIDDLE",
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "BURST_MAGE",
+    "CONTROL_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 3,
+    "late": 5
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 1,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 3,
+    "engage": 1,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Primordial Burst)",
+    "First item",
+    "Late game (stacked AP)"
+  ],
+  "playstyle": "Scaling burst mage who stacks AP forever by last-hitting with Baleful Strike and one-shots anyone caught in Event Horizon.",
+  "strengths": [
+    "AP stacks have no cap, so he outscales almost everyone",
+    "Event Horizon cage stuns anyone who touches the edge",
+    "Primordial Burst executes low-health targets"
+  ],
+  "weaknesses": [
+    "Very weak early trades",
+    "No mobility at all",
+    "Dark Matter is slow and easy to dodge without the stun"
+  ],
+  "laning": {
+    "goal": "Last-hit with Q to stack, give up the early lane if needed, and become a one-shot threat by mid game.",
+    "tradePattern": "Mostly farms with Baleful Strike early. Real trades start with Event Horizon, then Dark Matter onto the stunned target and Primordial Burst to finish."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Event Horizon",
+      "why": "The cage edge stuns you. Walk away from the cage instead of through it, and play aggressive while it is on cooldown (around 20 seconds early)."
+    },
+    {
+      "slot": "R",
+      "name": "Primordial Burst",
+      "why": "Targeted execute that hits harder the lower your health is. Never stay in range of it while low."
+    }
+  ],
+  "tips": [
+    "Prioritize Baleful Strike last hits over trading. Two minions per Q is the best stack gain.",
+    "Cast Event Horizon so the edge lands on the enemy or between them and safety, not on top of them.",
+    "Hold Primordial Burst until the target is low. It deals far more damage against missing health.",
+    "In teamfights, cage the chokepoint the enemy frontline must walk through."
+  ],
+  "counterTips": [
+    "Bully him early and push the wave into his tower so he misses Baleful Strike stacks.",
+    "When Event Horizon is down he has no defense. That is the moment to all-in or gank.",
+    "If you are stuck inside his cage, stay inside and wait. Touching the edge stuns you.",
+    "Do not let the game drag. Every minute he gets stronger, so force objectives early."
+  ],
+  "teamfight": "Zone-control burst mage who cages the frontline and one-shots carries with Primordial Burst.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "DIVE",
+    "POKE",
+    "ROAMS"
+  ],
+  "reviewedPatch": "16.23"
+}

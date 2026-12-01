@@ -1,0 +1,37 @@
+{
+  "id": "Kayn",
+  "roles": ["JUNGLE"],
+  "archetypes": ["ASSASSIN", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 3, "dps": 2, "poke": 1, "waveclear": 2, "mobility": 3, "hardCC": 1, "engage": 1, "peel": 0, "tankiness": 1, "sustain": 2, "splitpush": 1, "allIn": 2, "roam": 3, "antiTank": 1, "objective": 1 },
+  "spikes": ["Form transformation (Rhaast or Shadow Assassin)", "Level 6 (Umbral Trespass)", "First item"],
+  "playstyle": "Form-changing jungler who farms early, then either bursts carries as Shadow Assassin or drains frontliners as Rhaast, ganking through walls with Shadow Step.",
+  "strengths": ["Shadow Step lets him gank from unexpected angles", "Umbral Trespass makes him untargetable", "Two forms adapt to the enemy comp"],
+  "weaknesses": ["Weak before his transformation", "Relies on farm and fights to get his form", "Hard crowd control stops his dives"],
+  "laning": {
+    "goal": "Farm efficiently and fight melee or ranged champions to earn his form, then gank through walls.",
+    "tradePattern": "Q dash into the target, W slow, then autos. Shadow Step to walk through terrain and R to hide in a target for a burst exit."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Shadow Step", "why": "He walks through terrain and gains speed. Ward the walls near your lane; he will come from where you do not expect." },
+    { "slot": "R", "name": "Umbral Trespass", "why": "He becomes untargetable inside you, then bursts out. Save defensive tools for the exit, not the entry." },
+    { "slot": "W", "name": "Blade's Reach", "why": "Line slow, and a knock-up in Rhaast form. Sidestep it to stay out of his combo." }
+  ],
+  "tips": [
+    "Damage melee champions to earn Rhaast and ranged ones to earn Shadow Assassin; plan ganks around the form you want.",
+    "Shadow Step through walls next to lanes for ganks the enemy cannot see coming.",
+    "Use Umbral Trespass to dodge key crowd control or tower shots, and as Rhaast to heal after a long fight.",
+    "Into tanky teams choose Rhaast; into squishy carries choose Shadow Assassin."
+  ],
+  "counterTips": [
+    "Invade him early before his form transformation.",
+    "Ward walls near your lane; he ganks through terrain.",
+    "Save crowd control for after he leaves Umbral Trespass.",
+    "Group as a team so his burst cannot isolate you."
+  ],
+  "teamfight": "Flanks through terrain to dive carries as Shadow Assassin or brawls in the frontline as Rhaast.",
+  "vulnerableTo": ["EARLY_PRESSURE", "HARD_CC", "BURST"],
+  "reviewedPatch": "16.23"
+}

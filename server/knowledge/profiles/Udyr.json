@@ -1,0 +1,88 @@
+{
+  "id": "Udyr",
+  "roles": [
+    "JUNGLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "JUGGERNAUT",
+    "SKIRMISHER"
+  ],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 2,
+    "splitpush": 2,
+    "allIn": 3,
+    "roam": 2,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 3 (all stances)",
+    "First item",
+    "Level 6+ (awakened stances)"
+  ],
+  "playstyle": "Stance-dancing brawler who sprints in with Blazing Stampede, stuns, and grinds through fights with shields or storm damage.",
+  "strengths": [
+    "Very fast clears and strong early ganks",
+    "Blazing Stampede gives speed and a stun",
+    "Can build AP or AD as needed",
+    "Strong extended trades"
+  ],
+  "weaknesses": [
+    "No dash, can be kited",
+    "Falls off late against strong scaling champions",
+    "Limited burst"
+  ],
+  "laning": {
+    "goal": "Out-farm and out-gank early, then snowball through skirmishes before the enemy scales.",
+    "tradePattern": "Runs in with Blazing Stampede, stuns, and trades with Wilding Claw or Wingborne Storm damage while Iron Mantle shields him."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Blazing Stampede",
+      "why": "Gives speed and a stun. If he runs at you with it, you have little time to react."
+    },
+    {
+      "slot": "W",
+      "name": "Iron Mantle",
+      "why": "Shields and heals him. He wins long trades unless you kite away."
+    }
+  ],
+  "tips": [
+    "Gank with Blazing Stampede for speed and a stun. Chain it with your laner CC.",
+    "Swap between stances to keep your passive auto-attack boosts flowing.",
+    "Use Iron Mantle when burst is coming, not before.",
+    "Invade or take the enemy scuttle early, when your clear speed and duel are strongest."
+  ],
+  "counterTips": [
+    "Kite him. He has no dash, only movement speed.",
+    "Do not fight him early. His duel is strong before items.",
+    "Invade or counter jungle. He relies on early tempo.",
+    "Drag fights late. He falls off against scaling champions."
+  ],
+  "teamfight": "Frontline brawler who rushes the backline with Blazing Stampede and stuns a priority target.",
+  "vulnerableTo": [
+    "KITING",
+    "SCALING",
+    "HARD_CC",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

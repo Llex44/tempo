@@ -1,0 +1,37 @@
+{
+  "id": "Karma",
+  "roles": ["UTILITY", "MIDDLE"],
+  "archetypes": ["ENCHANTER", "BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 4, "mid": 3, "late": 3 },
+  "traits": { "burst": 2, "dps": 1, "poke": 3, "waveclear": 2, "mobility": 2, "hardCC": 1, "engage": 1, "peel": 2, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 1, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 1 (Mantra Q poke)", "First item"],
+  "playstyle": "Poke-heavy enchanter who empowers a spell with Mantra from level 1, chunks with Inner Flame and speeds up her team with Inspire.",
+  "strengths": ["Strong early poke with Mantra Inner Flame", "Team speed-up for engage or disengage", "Root and shield for peel"],
+  "weaknesses": ["Little hard crowd control", "Falls off against hard engage once poke runs out", "Squishy against all-ins"],
+  "laning": {
+    "goal": "Poke the enemy laners with Mantra Q, shield her carry's trades, and control lane tempo early.",
+    "tradePattern": "Mantra Inner Flame through a gap in the minions for big poke, then Inspire for speed to step back out. Focused Resolve roots if the enemy stays in tether range."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Inner Flame", "why": "Main poke, stops on the first unit. With Mantra it leaves a delayed blast zone, so keep minions between you and her and walk out of the circle." },
+    { "slot": "W", "name": "Focused Resolve", "why": "Tether that roots if you stay in range. Walk away from her immediately to break it." },
+    { "slot": "E", "name": "Inspire", "why": "Shield and speed for her team. Do not chase a target she has just shielded." }
+  ],
+  "tips": [
+    "Use Mantra on Q in lane, it is your strongest poke from level 1.",
+    "Throw Q while the enemy goes for a last hit so they cannot dodge.",
+    "Save Mantra E for team engages or disengages; the speed helps everyone.",
+    "After casting Focused Resolve, stay within tether range so the root lands, then follow up with Inner Flame."
+  ],
+  "counterTips": [
+    "Stand behind minions so Inner Flame hits them first.",
+    "All-in her when Mantra is on cooldown; her damage drops a lot.",
+    "Walk out of Focused Resolve's tether range to avoid the root.",
+    "Pick engage champions; she has no hard crowd control to stop dives."
+  ],
+  "teamfight": "Pokes with Mantra Q before fights and gives her team speed and shields to engage or escape.",
+  "vulnerableTo": ["ALL_IN", "DIVE", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

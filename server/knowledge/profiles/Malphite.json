@@ -1,0 +1,84 @@
+{
+  "id": "Malphite",
+  "roles": [
+    "TOP",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "VANGUARD"
+  ],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": {
+    "early": 2,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 0,
+    "poke": 2,
+    "waveclear": 1,
+    "mobility": 1,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 1,
+    "tankiness": 3,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Unstoppable Force)",
+    "First armor item"
+  ],
+  "playstyle": "Armored tank who pokes with Seismic Shard in lane and wins teamfights with one Unstoppable Force on several enemies.",
+  "strengths": [
+    "Very strong against attack damage teams",
+    "Unstoppable Force is an unstoppable team engage",
+    "Safe lane with Seismic Shard poke"
+  ],
+  "weaknesses": [
+    "Weak into magic damage and %max health damage",
+    "Low early kill pressure",
+    "Little to do once his ultimate is down"
+  ],
+  "laning": {
+    "goal": "Survive and farm safely with Seismic Shard, then become a teamfight threat once level 6.",
+    "tradePattern": "Pokes with Seismic Shard and steals movement speed. Short trades with Thunderclap and Ground Slam, which reduces enemy attack speed."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Unstoppable Force",
+      "why": "Unstoppable dash that knocks up everyone in the area. Spread out and watch for him flanking from fog."
+    },
+    {
+      "slot": "E",
+      "name": "Ground Slam",
+      "why": "Damages and lowers attack speed in an area. Attack damage champions lose a lot of DPS against him while it is up."
+    }
+  ],
+  "tips": [
+    "Use Seismic Shard to farm safely and poke when enemies walk up.",
+    "Flank from fog or vision gaps to land R on several enemies.",
+    "Build armor into AD teams; your passive and armor scaling make you very hard to kill.",
+    "In side lanes, threaten with R so the enemy must play cautiously."
+  ],
+  "counterTips": [
+    "Pick magic damage or %max health damage; he is weak into both.",
+    "Pressure him early. He has little to fight back with before his first item.",
+    "Spread out in teamfights so one Unstoppable Force cannot hit several of you.",
+    "Track his ultimate cooldown; it is long and he is a weak threat without it."
+  ],
+  "teamfight": "Engages with Unstoppable Force on as many enemies as possible, then soaks damage and slows attack speed.",
+  "vulnerableTo": [
+    "PERCENT_HP",
+    "EARLY_PRESSURE",
+    "DISENGAGE"
+  ],
+  "reviewedPatch": "16.23"
+}

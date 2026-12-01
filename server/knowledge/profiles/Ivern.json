@@ -1,0 +1,37 @@
+{
+  "id": "Ivern",
+  "roles": ["JUNGLE"],
+  "archetypes": ["ENCHANTER", "CATCHER"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 3, "late": 3 },
+  "traits": { "burst": 0, "dps": 1, "poke": 0, "waveclear": 1, "mobility": 1, "hardCC": 2, "engage": 2, "peel": 3, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 0, "roam": 2, "antiTank": 0, "objective": 2 },
+  "spikes": ["Level 3 (root ganks)", "Level 6 (Daisy!)"],
+  "playstyle": "Enchanter jungler who clears camps without fighting them, roots and lets allies dash to targets, and shields carries.",
+  "strengths": ["Fast, safe jungle path that gives gank tempo", "Shields and Daisy peel for carries", "Rootcaller sets up dives for allies"],
+  "weaknesses": ["Very little personal damage", "Weak to early invades and duels", "Relies on teammates to finish kills"],
+  "laning": {
+    "goal": "Plant groves, gank lanes with roots and shields, and give your carries the advantage in skirmishes.",
+    "tradePattern": "Lands Rootcaller so allies can dash to the target, shields the ally with Triggerseed for the slow and damage, and uses Daisy! to knock up enemies."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Rootcaller", "why": "Long-range root, and his allies can dash straight to you while it holds. Stand behind minions, it stops on the first unit." },
+    { "slot": "E", "name": "Triggerseed", "why": "Shield on an ally that explodes for a slow after a short delay. Back away from the shielded ally before it pops." },
+    { "slot": "R", "name": "Daisy!", "why": "Daisy knocks up on her third hit in a row on the same champion. Walk away from her rather than trading in place." }
+  ],
+  "tips": [
+    "Plant groves on your clear so you can leave camps and gank early, then free them later for gold.",
+    "Triggerseed your laner just before they go in, so the explosion slows the enemy at the right moment.",
+    "Throw Rootcaller from fog or from a bush made with Brushmaker; your allies dash in to follow it.",
+    "Send Daisy to body-block divers or tank dragon and Baron for your team."
+  ],
+  "counterTips": [
+    "Invade him early and contest his groves. He cannot duel and loses tempo when camps are stolen.",
+    "Stand behind minions when he is nearby so Rootcaller has no clean line.",
+    "Walk away from Daisy or kill her; she only lasts a short time.",
+    "Dive his carries when Triggerseed is on cooldown. His peel comes from shields and roots."
+  ],
+  "teamfight": "Shields carries, roots divers and lets allies dash to roots while Daisy peels.",
+  "vulnerableTo": ["EARLY_PRESSURE", "BURST", "DIVE"],
+  "reviewedPatch": "16.23"
+}

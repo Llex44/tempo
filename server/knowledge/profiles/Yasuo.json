@@ -1,0 +1,93 @@
+{
+  "id": "Yasuo",
+  "roles": [
+    "MIDDLE",
+    "TOP",
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "SKIRMISHER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 3,
+    "mobility": 3,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 1,
+    "sustain": 0,
+    "splitpush": 2,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 2 (Q and E all-in)",
+    "First item (crit)",
+    "Two items"
+  ],
+  "playstyle": "Mobile skirmisher who weaves Sweeping Blade through minions, stacks Steel Tempest into a tornado, and follows any knockup with Last Breath.",
+  "strengths": [
+    "Very mobile while minions are around",
+    "Wind Wall blocks projectiles and key ultimates",
+    "Passive shield wins short trades",
+    "Last Breath combos with any team knockup"
+  ],
+  "weaknesses": [
+    "Fragile once his Flow shield is gone",
+    "Point-and-click CC shuts him down",
+    "Weak when the wave is thin or under his own tower"
+  ],
+  "laning": {
+    "goal": "Win short trades with the Flow shield up, push for plates, and snowball through skirmishes off minion dashes.",
+    "tradePattern": "Stacks Steel Tempest on minions, then Sweeping Blades onto the enemy with a Q for an extra hit or a tornado knockup. His Flow shield absorbs the return damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Wind Wall",
+      "why": "Blocks all projectiles for a few seconds and has a long cooldown early (around 25 seconds). Bait it before throwing your key skillshot."
+    },
+    {
+      "slot": "Q",
+      "name": "Steel Tempest",
+      "why": "The third cast is a tornado knockup. When his sword glows blue, stay out of the line or behind minions."
+    },
+    {
+      "slot": "R",
+      "name": "Last Breath",
+      "why": "Only works on airborne enemies. Respect any knockup on your team while he is nearby."
+    }
+  ],
+  "tips": [
+    "Trade when your Flow shield is full. It absorbs most poke and wins short trades.",
+    "Keep a tornado stacked before you dash in so the trade starts with a knockup.",
+    "Stay near minion waves in fights. They are your mobility and escape.",
+    "Use Wind Wall on the key projectile or ultimate, not on minor poke."
+  ],
+  "counterTips": [
+    "Poke off his Flow shield first, then trade. Hitting the shield wastes your cooldowns.",
+    "Point-and-click CC ignores Wind Wall. Save it for when he dashes in.",
+    "Keep the wave pushed or thin so he has fewer minions to dash through.",
+    "Do not stand in a line with his tornado ready. The third Q is his engage."
+  ],
+  "teamfight": "Follow-up skirmisher who waits for a team knockup or tornado, then dives with Last Breath while Wind Wall protects the backline.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "BURST",
+    "POKE",
+    "EARLY_PRESSURE"
+  ],
+  "reviewedPatch": "16.23"
+}

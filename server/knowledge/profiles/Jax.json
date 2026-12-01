@@ -1,0 +1,37 @@
+{
+  "id": "Jax",
+  "roles": ["TOP", "JUNGLE"],
+  "archetypes": ["SKIRMISHER"],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 5 },
+  "traits": { "burst": 2, "dps": 3, "poke": 0, "waveclear": 2, "mobility": 2, "hardCC": 2, "engage": 1, "peel": 0, "tankiness": 2, "sustain": 1, "splitpush": 3, "allIn": 3, "roam": 0, "antiTank": 2, "objective": 2 },
+  "spikes": ["Level 3 (Q+E combo)", "Level 6 (Grandmaster-at-Arms)", "Two items"],
+  "playstyle": "Scaling duelist who jumps in with Leap Strike, dodges autos with Counter Strike and outduels almost anyone in a side lane late.",
+  "strengths": ["Counter Strike negates autos and stuns", "Dominant split pusher and duelist late", "Leap Strike can jump to wards and allies"],
+  "weaknesses": ["Weak against ranged poke and kiting", "Counter Strike only dodges attacks, not most spells", "Needs items to come online"],
+  "laning": {
+    "goal": "Trade around Counter Strike windows, farm safely, and take over the side lane after his items.",
+    "tradePattern": "Counter Strike first, Leap Strike in, Empower auto reset, then recast E to stun. Long trades favor him with stacking attack speed."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Counter Strike", "why": "Dodges your basic attacks and stuns after about two seconds. Walk away or wait for it to end before trading." },
+    { "slot": "Q", "name": "Leap Strike", "why": "His gap close; can also jump to wards or allies. Respect his reach when it is up." },
+    { "slot": "R", "name": "Grandmaster-at-Arms", "why": "Boosts his resistances and adds magic damage on every third hit. Do not fight him while it is active." }
+  ],
+  "tips": [
+    "Press E before engaging so the stun lands when Q gets you in.",
+    "Ward-hop with Q to escape or to chase.",
+    "Split push late. Few champions duel you once you have items.",
+    "Use W as an auto reset right after landing."
+  ],
+  "counterTips": [
+    "Do not auto into Counter Strike. Back off until it ends.",
+    "Poke him in lane with ranged champions; he struggles to reach you without Q.",
+    "Use hard crowd control and magic damage, his E only dodges basic attacks.",
+    "Group with your team so his split push cannot win alone."
+  ],
+  "teamfight": "Flanks or splits, dives a carry with Leap Strike and stuns the group with Counter Strike.",
+  "vulnerableTo": ["KITING", "POKE", "HARD_CC", "BURST"],
+  "reviewedPatch": "16.23"
+}

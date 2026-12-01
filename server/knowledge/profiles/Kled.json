@@ -1,0 +1,37 @@
+{
+  "id": "Kled",
+  "roles": ["TOP"],
+  "archetypes": ["DIVER", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 2, "poke": 1, "waveclear": 1, "mobility": 2, "hardCC": 1, "engage": 3, "peel": 0, "tankiness": 2, "sustain": 0, "splitpush": 1, "allIn": 3, "roam": 1, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 2 (Q+E all-in)", "Level 6 (Chaaaaaaaarge!!!)", "First item"],
+  "playstyle": "Reckless all-in fighter who hooks targets with his bear trap, rides Skaarl as an extra health bar, and charges the whole team in with his ultimate.",
+  "strengths": ["Explosive early all-ins", "Skaarl acts as a second health bar", "Ultimate starts fights from very far away"],
+  "weaknesses": ["Dismounted Kled is weak", "Kited easily when his hook misses", "Falls behind against ranged lanes"],
+  "laning": {
+    "goal": "Land bear traps, all-in early, and use level 6 to start fights for his team.",
+    "tradePattern": "Hooks with Bear Trap on a Rope, dashes in with Jousting, empowered W autos, and dashes through again. When Skaarl is down he backs off and rebuilds courage."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Bear Trap on a Rope", "why": "Hook that yanks you toward him if you stay tethered. Walk away to break the tether before it pulls, or dodge it entirely." },
+    { "slot": "P", "name": "Skaarl, the Cowardly Lizard", "why": "Skaarl soaks damage. Once Kled is dismounted he is weak; trade hard before he remounts." },
+    { "slot": "R", "name": "Chaaaaaaaarge!!!", "why": "Long-range charge that brings his team. Ward flanks and spread out when he channels it." }
+  ],
+  "tips": [
+    "Land Bear Trap on a Rope first, then Jousting in for the full combo.",
+    "When dismounted, fight minions or champions to rebuild courage and remount Skaarl quickly.",
+    "Use Chaaaaaaaarge!!! to bring your whole team into a fight from fog.",
+    "Start trades while Skaarl is healthy; do not commit when you are about to dismount."
+  ],
+  "counterTips": [
+    "Dodge his bear trap or walk out of tether range; without it he has no hard engage.",
+    "Kite him once Jousting is used; his gap closers have long cooldowns.",
+    "Punish him the moment he dismounts. He is very weak without Skaarl.",
+    "Ward flanks and spread out when he charges, his ultimate brings his whole team with him."
+  ],
+  "teamfight": "Charges the enemy team with his ultimate and dives a carry with bear trap and Jousting.",
+  "vulnerableTo": ["KITING", "POKE", "DISENGAGE", "SCALING"],
+  "reviewedPatch": "16.23"
+}

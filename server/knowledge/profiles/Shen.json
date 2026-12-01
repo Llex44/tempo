@@ -1,0 +1,37 @@
+{
+  "id": "Shen",
+  "roles": ["TOP", "UTILITY"],
+  "archetypes": ["WARDEN", "VANGUARD"],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 1, "dps": 1, "poke": 0, "waveclear": 1, "mobility": 2, "hardCC": 2, "engage": 2, "peel": 3, "tankiness": 3, "sustain": 1, "splitpush": 2, "allIn": 2, "roam": 3, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (Q + E taunt trade)", "Level 6 (Stand United)", "First item"],
+  "playstyle": "Tank who protects allies across the map with Stand United, taunts enemies with Shadow Dash and blocks auto-attacks with Spirit's Refuge.",
+  "strengths": ["Global ultimate impacts every lane", "Taunt and auto-attack block protect allies", "Strong split pusher that can teleport to fights"],
+  "weaknesses": ["Low damage in lane", "Vulnerable to poke and kiting", "Ultimate has a long cooldown"],
+  "laning": {
+    "goal": "Hold lane, push when safe and use his ultimate to swing fights elsewhere on the map.",
+    "tradePattern": "Pulls his spirit blade with Q to empower autos, taunts with E and blocks auto-attacks with W. Ki Barrier shields him after spell casts."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Shadow Dash", "why": "Dash that taunts enemies hit. Stay out of his E range or use spells to stop him." },
+    { "slot": "W", "name": "Spirit's Refuge", "why": "Blocks auto-attacks for allies in the zone. Use abilities, or wait for it to end." },
+    { "slot": "R", "name": "Stand United", "why": "Global shield and teleport to an ally. When he disappears top, expect a 2v1 or a fight elsewhere." }
+  ],
+  "tips": [
+    "Use your ultimate to save allies or turn fights, not just to shield.",
+    "Pull your spirit blade through the enemy to empower your Q damage.",
+    "Taunt multiple enemies with E, then use W to block their attacks.",
+    "Split-push and teleport to fights with your ultimate."
+  ],
+  "counterTips": [
+    "Track his ultimate. When it is down, side lane fights become safer.",
+    "Use abilities or wait out Spirit's Refuge instead of attacking into it.",
+    "Kite and poke him. He has low damage and needs to reach you.",
+    "Push his lane when he uses his ultimate. He cannot be in two places at once."
+  ],
+  "teamfight": "Front-line peeler who taunts divers, protects carries with W and shields them from anywhere with his ultimate.",
+  "vulnerableTo": ["LONG_RANGE", "POKE", "PERCENT_HP", "KITING"],
+  "reviewedPatch": "16.23"
+}

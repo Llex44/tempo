@@ -1,0 +1,88 @@
+{
+  "id": "Trundle",
+  "roles": [
+    "JUNGLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "JUGGERNAUT",
+    "WARDEN"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 1,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 2,
+    "splitpush": 3,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 3,
+    "objective": 3
+  },
+  "spikes": [
+    "Level 3 (Chomp, Frozen Domain, Pillar)",
+    "Level 6 (Subjugate)",
+    "First item"
+  ],
+  "playstyle": "Duelist and tank killer who steals stats with Chomp and Subjugate, cuts escapes with Pillar of Ice, and takes objectives very quickly.",
+  "strengths": [
+    "Subjugate steals tank stats",
+    "Very fast tower and objective takedowns",
+    "Strong duelist on his Frozen Domain",
+    "Pillar cuts off escape routes"
+  ],
+  "weaknesses": [
+    "Kited by ranged champions",
+    "Limited burst on squishies",
+    "No dash, relies on Pillar and movement speed"
+  ],
+  "laning": {
+    "goal": "Win extended duels, split push or take towers fast, and shut down the enemy tank with Subjugate.",
+    "tradePattern": "Chomps for an AD steal and slow, then keeps auto-attacking on Frozen Domain. Pillar of Ice blocks escapes or knocks the enemy into him for a longer trade."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Pillar of Ice",
+      "why": "Blocks your path and slows you. Keep an escape spell for when it lands, and do not fight in narrow paths."
+    },
+    {
+      "slot": "R",
+      "name": "Subjugate",
+      "why": "Steals your armor and magic resist. Tanks should not fight him for long once it lands."
+    }
+  ],
+  "tips": [
+    "Fight on your Frozen Domain. It boosts your attack speed and healing.",
+    "Use Pillar of Ice behind the target to block their escape, not in front of them.",
+    "Ult the enemy tank in teamfights to become the tank yourself and leave theirs fragile.",
+    "Take towers and objectives whenever you win a duel. Your takedown speed is a major strength."
+  ],
+  "counterTips": [
+    "Kite him. He has no dash, so leaving his Frozen Domain cuts his damage and healing.",
+    "Respect the duel when Subjugate is up. Trade short and use range.",
+    "Bring anti-heal if he is healing through your damage.",
+    "Watch your objectives. He takes towers and dragon very quickly when unwatched."
+  ],
+  "teamfight": "Frontline duelist who uses Subjugate on the enemy tank and Pillar of Ice to split the fight.",
+  "vulnerableTo": [
+    "KITING",
+    "POKE",
+    "ANTI_HEAL",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Sivir",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 3, "mobility": 1, "hardCC": 0, "engage": 2, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 1, "antiTank": 0, "objective": 2 },
+  "spikes": ["Level 6 (On The Hunt)", "First item", "Two items (Ricochet clears waves instantly)"],
+  "playstyle": "Waveclear marksman who pushes fast, blocks key spells with Spell Shield and engages or disengages with a team-wide speed boost.",
+  "strengths": ["Exceptional waveclear with Ricochet and Boomerang Blade", "Spell Shield blocks a key ability", "Ultimate speeds up the whole team"],
+  "weaknesses": ["Short attack range for a marksman", "Weak to dive and all-ins", "Low early kill pressure"],
+  "laning": {
+    "goal": "Farm safely, push waves and scale into her team-wide engage ultimate.",
+    "tradePattern": "Pokes with Boomerang Blade, uses Ricochet to clear waves, and blocks the enemy engage with Spell Shield."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Spell Shield", "why": "Blocks the next ability that hits her. Bait it with a less important spell before using your key CC." },
+    { "slot": "R", "name": "On The Hunt", "why": "Team speed boost for engage or disengage. Watch for her team rushing in when it is active." },
+    { "slot": "Q", "name": "Boomerang Blade", "why": "Throws and returns, damaging twice. Sidestep the return path." }
+  ],
+  "tips": [
+    "Use Spell Shield on the enemy's key CC, not just damage.",
+    "Clear waves with Ricochet and push to free your team for objectives.",
+    "Use your ultimate to engage with your team or escape a bad fight.",
+    "Poke with Boomerang Blade when the enemy is close to minions."
+  ],
+  "counterTips": [
+    "Bait her Spell Shield before using important abilities.",
+    "Dive her early. She has low kill pressure and no escape besides her ultimate.",
+    "Sidestep the return path of Boomerang Blade.",
+    "When she casts On The Hunt, back off or hold your disengage for her team arriving. Do not take a fight into the speed boost."
+  ],
+  "teamfight": "Engages or disengages with On The Hunt, clears waves fast and shreds grouped enemies with Ricochet.",
+  "vulnerableTo": ["DIVE", "ALL_IN", "EARLY_PRESSURE", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Shyvana",
+  "roles": ["JUNGLE", "TOP"],
+  "archetypes": ["JUGGERNAUT", "DIVER"],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 2, "poke": 1, "waveclear": 2, "mobility": 2, "hardCC": 1, "engage": 2, "peel": 1, "tankiness": 2, "sustain": 1, "splitpush": 1, "allIn": 2, "roam": 1, "antiTank": 2, "objective": 2 },
+  "spikes": ["First Dragon Form (100 Dragon Fury)", "First item", "Scalemail stacks from takedowns"],
+  "playstyle": "Fury-based fighter who builds Dragon Fury with attacks and abilities, then transforms into a dragon to leap in, fear enemies and deal heavy max health damage.",
+  "strengths": ["Strong max health damage against tanks and monsters", "Unstoppable leap that makes enemies flee", "Dragon Form empowers every basic ability"],
+  "weaknesses": ["Needs Dragon Fury before she can transform", "Melee and kited outside Dragon Form", "Limited hard CC to lock targets down"],
+  "laning": {
+    "goal": "Clear efficiently to build Dragon Fury and stacks, then use Dragon Form to win skirmishes and take objectives.",
+    "tradePattern": "Emberstrike empowers her attacks in an area and can be recast, Inferno Aegis shields her and detonates around her, and Molten Burst slows from range. In Dragon Form she leaps in with a fear and her abilities hit harder."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Dragon's Descent", "why": "Unstoppable leap that makes enemies flee. It needs 100 Dragon Fury, so watch her bar and back off when it is full." },
+    { "slot": "E", "name": "Molten Burst", "why": "Fireball that slows and deals max health damage. Dodge it to avoid being chased down." },
+    { "slot": "Q", "name": "Emberstrike", "why": "Empowered attacks with recasts, and in Dragon Form a true damage bite. Avoid trading during her form." }
+  ],
+  "tips": [
+    "Fight when Dragon Fury is full. Your Dragon Form is where your damage and safety come from.",
+    "Use Inferno Aegis early in fights for the shield and speed, then let it detonate around enemies.",
+    "Land Molten Burst before committing to slow targets and start your max health damage.",
+    "Collect Scalemail stacks from large monsters and takedowns to scale your defenses."
+  ],
+  "counterTips": [
+    "Track her Dragon Fury. Fight her when it is low and she cannot transform.",
+    "Kite her after her form ends. She loses most of her threat outside it.",
+    "Dodge Molten Burst to avoid being slowed and chased down.",
+    "Hold CC for after her leap. Dragon's Descent is unstoppable, but the form is not."
+  ],
+  "teamfight": "Transforms and leaps into the enemy team, scattering them with fear and dealing max health damage to the front line.",
+  "vulnerableTo": ["KITING", "HARD_CC", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

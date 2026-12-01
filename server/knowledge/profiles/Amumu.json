@@ -1,0 +1,36 @@
+{
+  "id": "Amumu",
+  "roles": ["JUNGLE", "UTILITY"],
+  "archetypes": ["VANGUARD"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 1, "hardCC": 3, "engage": 3, "peel": 1, "tankiness": 3, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 1, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 3 (full clear)", "Level 6 (Curse of the Sad Mummy)", "First tank item"],
+  "playstyle": "Teamfight tank who lands Bandage Toss or flanks in with Flash to stun an entire team with his ultimate.",
+  "strengths": ["One of the best multi-target ultimates", "Two charges of Q engage", "Tanky with strong AoE damage"],
+  "weaknesses": ["Weak early and easily invaded", "Engage relies on skillshots or Flash", "Low mobility once ultimate is down"],
+  "laning": {
+    "goal": "Farm safely early, gank lanes with Q from fog, and take over teamfights after 6.",
+    "tradePattern": "Bandage Toss onto a target, then W and E for sustained area damage. In fights, Flash or Q into a group and press R."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Bandage Toss", "why": "Two-charge skillshot dash and stun. Stand behind minions and track both charges before he can reach you." },
+    { "slot": "R", "name": "Curse of the Sad Mummy", "why": "Large area stun that stops attacks and movement. Never group tightly near him when it is up." }
+  ],
+  "tips": [
+    "Path to gank lanes with stuns or slows, Q is much easier to land on immobile targets.",
+    "Look for Flash plus R onto three or more enemies, especially in choke points around objectives.",
+    "Keep one Q charge to reposition into the fight after the first.",
+    "Your W and E deal %health area damage, so you clear and take objectives well with W on."
+  ],
+  "counterTips": [
+    "Invade him early, he is weak in skirmishes before level 6.",
+    "Spread out near objectives and in tight jungle paths. His ultimate punishes clumped teams.",
+    "Keep minions between you and him to block Bandage Toss.",
+    "Use magic resist and anti-tank damage on him in teamfights; he is useless once R is down."
+  ],
+  "teamfight": "Primary engage that flanks or Flashes into the enemy team to lock several targets with his ultimate.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DISENGAGE", "PERCENT_HP", "KITING"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Skarner",
+  "roles": ["JUNGLE", "TOP"],
+  "archetypes": ["VANGUARD", "CATCHER"],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 1, "dps": 2, "poke": 1, "waveclear": 1, "mobility": 2, "hardCC": 3, "engage": 3, "peel": 3, "tankiness": 3, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 2, "objective": 1 },
+  "spikes": ["Level 3 (E wall stun ganks)", "Level 6 (Impale)", "First tank item"],
+  "playstyle": "Tank who charges through walls to stun enemies against terrain and drags them back into his team with Impale.",
+  "strengths": ["Ixtal's Impact passes through walls for unexpected ganks", "Impale suppresses and drags multiple champions", "Max health magic damage from Quaking stacks"],
+  "weaknesses": ["Charge stun needs a nearby wall", "Can be kited when E is down", "Low burst damage"],
+  "laning": {
+    "goal": "Gank lanes through terrain, stun enemies against walls and drag them into his team with Impale.",
+    "tradePattern": "Charges through walls with E, slamming a champion into the next wall to stun them, then throws his boulder with Q and shields with W. Impale suppresses enemies and drags them as he walks."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Ixtal's Impact", "why": "Charge through terrain that slams you into the next wall to stun you. Avoid standing near walls when he has it." },
+    { "slot": "R", "name": "Impale", "why": "Suppresses and drags champions as he moves. Spread out and stay away from him to avoid being dragged." },
+    { "slot": "Q", "name": "Shattered Earth / Upheaval", "why": "Boulder that empowers his attacks and can be thrown as a projectile. Dodge the throw to avoid extra damage." }
+  ],
+  "tips": [
+    "Gank through walls with Ixtal's Impact. It is hard to see coming.",
+    "Use Impale on the enemy carry and drag them into your team.",
+    "Stack Quaking with attacks and abilities for max health damage.",
+    "Charge so the target has a wall behind them. Without a wall to slam into, Ixtal's Impact does not stun."
+  ],
+  "counterTips": [
+    "Avoid standing near walls when he has his E charge.",
+    "Spread out so his ultimate cannot drag multiple champions.",
+    "Kite him after E is used. It has a long cooldown, around 20 seconds early, and he has little gap close without it.",
+    "Dodge his boulder throw to reduce his damage."
+  ],
+  "teamfight": "Charges into the enemy team and drags carries back with Impale, peeling and disrupting as a front line.",
+  "vulnerableTo": ["KITING", "PERCENT_HP", "POKE", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Renata",
+  "roles": ["UTILITY"],
+  "archetypes": ["ENCHANTER", "CATCHER"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 0, "poke": 1, "waveclear": 1, "mobility": 0, "hardCC": 2, "engage": 2, "peel": 3, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (Q + E)", "Level 6 (Hostile Takeover)", "First support item"],
+  "playstyle": "Utility support who roots and throws enemies, saves allies from death with Bailout, and turns the enemy team on itself with her ultimate.",
+  "strengths": ["Bailout can turn lost fights around", "Ultimate breaks team fights from long range", "Root and throw for picks and peel"],
+  "weaknesses": ["No mobility and squishy", "Most impact depends on hitting skillshots", "Weak against divers and burst"],
+  "laning": {
+    "goal": "Trade with autos and E, look for Q roots, and protect her ADC from all-ins.",
+    "tradePattern": "Pokes with auto-attacks and E, roots with Q and throws the target into her ADC or away from them. Bailout lets her ADC keep fighting when an all-in goes badly."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Handshake", "why": "Root on the first enemy hit, then she can throw that champion into allies or out of position. Stand behind minions." },
+    { "slot": "W", "name": "Bailout", "why": "Delays the ally's death, and they survive if they get a takedown. Back off and let it expire instead of feeding the takedown." },
+    { "slot": "R", "name": "Hostile Takeover", "why": "Slow-moving wave that makes enemies attack each other. Spread out and walk away from your allies when it hits." }
+  ],
+  "tips": [
+    "Throw Handshake targets into your ADC or into other enemies to stun both.",
+    "Cast Bailout early in an all-in, not at the last moment. Your ally needs time to get the takedown.",
+    "Fire your ultimate where enemies are grouped, from a flank or long range, so they cannot walk around it.",
+    "In lane, use your passive marks so your ADC can pop them for bonus damage."
+  ],
+  "counterTips": [
+    "Stay behind minions and her Q root has no target.",
+    "Do not finish fights into an ally with Bailout if you cannot escape. Retreat and let the timer kill them.",
+    "Spread out in fights. Her ultimate is most deadly when your team is clumped.",
+    "Dive her. She has no dash and low health."
+  ],
+  "teamfight": "Backline utility who peels with roots, saves a carry with Bailout and flips fights with a well-aimed ultimate.",
+  "vulnerableTo": ["DIVE", "BURST", "MOBILITY"],
+  "reviewedPatch": "16.23"
+}

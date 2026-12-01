@@ -1,0 +1,37 @@
+{
+  "id": "Singed",
+  "roles": ["TOP"],
+  "archetypes": ["SPECIALIST", "VANGUARD"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 2, "mid": 3, "late": 3 },
+  "traits": { "burst": 0, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 1, "hardCC": 1, "engage": 2, "peel": 2, "tankiness": 2, "sustain": 0, "splitpush": 2, "allIn": 1, "roam": 1, "antiTank": 1, "objective": 0 },
+  "spikes": ["Level 3 (proxy farm)", "First item", "Level 6 (Insanity Potion)"],
+  "playstyle": "Chaotic tank who runs through waves with Poison Trail, flings enemies into his team and baits chases he can never lose.",
+  "strengths": ["Hard to catch and punish", "Strong proxy farming and split pressure", "Fling disrupts the enemy carry"],
+  "weaknesses": ["Weak trading in lane", "Low burst and relies on chases", "Needs gold to scale tankiness"],
+  "laning": {
+    "goal": "Proxy farm or run through waves with Poison Trail, forcing the enemy to chase or lose farm.",
+    "tradePattern": "Runs past enemies with Poison Trail, then flings them into Mega Adhesive to ground them. He wins through attrition, not burst."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Poison Trail", "why": "Poison cloud behind him. Do not chase him through it; he wants you to follow." },
+    { "slot": "E", "name": "Fling", "why": "Throws you over him, often into his team or Mega Adhesive. Keep distance and do not stand near his allies." },
+    { "slot": "W", "name": "Mega Adhesive", "why": "Grounds you so you cannot dash. Avoid fighting in it." }
+  ],
+  "tips": [
+    "Proxy farm between the enemy towers to pull the laner and jungler away from the rest of the map.",
+    "Fling enemies into Mega Adhesive to stop dashes.",
+    "Run past the enemy team with Poison Trail to bait chases.",
+    "Use Insanity Potion to tank, speed up and lead fights."
+  ],
+  "counterTips": [
+    "Do not chase him through his poison trail.",
+    "Trade hard at levels 1 to 3. He loses early trades and needs items before he can tank you.",
+    "Fight away from Mega Adhesive to keep your dashes.",
+    "When he proxies between your towers, call your jungler to cut off his escape. He is far from safety there."
+  ],
+  "teamfight": "Disrupts the enemy with Fling and Poison Trail, peeling for his carries and baiting chases.",
+  "vulnerableTo": ["LONG_RANGE", "KITING", "EARLY_PRESSURE", "POKE"],
+  "reviewedPatch": "16.23"
+}

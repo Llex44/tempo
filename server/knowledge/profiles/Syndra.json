@@ -1,0 +1,37 @@
+{
+  "id": "Syndra",
+  "roles": ["MIDDLE"],
+  "archetypes": ["BURST_MAGE", "CONTROL_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 3, "dps": 1, "poke": 3, "waveclear": 2, "mobility": 0, "hardCC": 2, "engage": 1, "peel": 2, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 3 (Q-E stun combo)", "Level 6 (Unleashed Power)", "First item"],
+  "playstyle": "Burst mage who controls the lane with Dark Sphere poke, stuns with Scatter the Weak and one-shots targets with Unleashed Power.",
+  "strengths": ["Very strong poke and burst", "Stun combo from range", "Point-and-click ultimate finishes squishies"],
+  "weaknesses": ["No escape abilities", "Weak to dives and all-ins", "Relies on landing skillshots"],
+  "laning": {
+    "goal": "Poke with Q, look for E stuns and burst targets once she has level 6.",
+    "tradePattern": "Pokes with Dark Sphere, then E stuns targets hit by spheres. Unleashed Power fires all spheres at a single target."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Scatter the Weak", "why": "Knocks back and stuns if spheres hit you. Watch sphere positions and stay out of line with them." },
+    { "slot": "R", "name": "Unleashed Power", "why": "Point-and-click burst, more spheres mean more damage. Avoid standing near her spheres at low health." },
+    { "slot": "Q", "name": "Dark Sphere", "why": "Main poke and setup for her stun. Sidestep it to deny damage and sphere setup." }
+  ],
+  "tips": [
+    "Cast Q then E straight away for a fast stun at range, aiming E so the sphere travels through the target.",
+    "Keep several spheres on the field before you ultimate. Unleashed Power fires every sphere, so more spheres means more burst.",
+    "E also knocks back anyone close to you. Hold it as self-peel when an assassin or diver is nearby.",
+    "Push the wave with Q and W before the enemy can, so you have priority to move first to river fights."
+  ],
+  "counterTips": [
+    "Never stand with a sphere between you and her. E pushes spheres in a line, and they stun anything they hit.",
+    "Bait out Scatter the Weak, her only self-peel, then all-in. It has a long cooldown, around 17 seconds early.",
+    "Count her spheres before you commit at low health. Her ultimate damage scales with how many are on the field.",
+    "Dive her from fog or with a gap closer. She has no dash or blink to escape."
+  ],
+  "teamfight": "Backline burst mage who stuns enemies with spheres and deletes a key target with her ultimate.",
+  "vulnerableTo": ["DIVE", "ALL_IN", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

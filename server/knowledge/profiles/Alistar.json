@@ -1,0 +1,37 @@
+{
+  "id": "Alistar",
+  "roles": ["UTILITY"],
+  "archetypes": ["VANGUARD", "WARDEN"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 0, "dps": 0, "poke": 0, "waveclear": 0, "mobility": 1, "hardCC": 3, "engage": 3, "peel": 3, "tankiness": 3, "sustain": 1, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (W into Q)", "Level 6 (Unbreakable Will)", "First tank item"],
+  "playstyle": "Engage tank who jumps in with Headbutt into Pulverize, stuns with Trample, and soaks a whole team with his ultimate.",
+  "strengths": ["Reliable point-and-click W into Q combo", "Can both engage and peel", "Extremely tanky with ultimate"],
+  "weaknesses": ["Low damage, needs follow-up", "Combo is mana hungry early", "Kitable when W and Flash are down"],
+  "laning": {
+    "goal": "Hit level 2 first and threaten W into Q all-ins, then roam with the jungler.",
+    "tradePattern": "Walks in with W to Q, or Flash Q into W for a pin. Uses E stacks to stun a target after Q lands and heals his carry with passive."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Headbutt", "why": "Point-and-click dash that knocks back. Paired with Q it is an unavoidable combo, so never stand within W range of him without an answer." },
+    { "slot": "Q", "name": "Pulverize", "why": "Area knock-up around him. If he Flashes in without W, he usually follows with Q, so spread out and keep distance." },
+    { "slot": "R", "name": "Unbreakable Will", "why": "Cleanses CC and gives massive damage reduction. Ignore him while it is active and hit someone else." }
+  ],
+  "tips": [
+    "Level 2 first is your biggest lane window: W into Q a target your carry can follow up on.",
+    "Use W to knock enemies into your team or into walls, and Flash behind a target for a reverse insec.",
+    "Hold W plus Q to peel if your carry is the one being dived.",
+    "Ult before going in when the enemy has a lot of CC, it cleanses and keeps you alive."
+  ],
+  "counterTips": [
+    "Stay out of W range when your support cannot answer. His combo is guaranteed once he is in range.",
+    "Track his mana early. Without enough for W plus Q, he cannot engage.",
+    "Disengage when he goes in and punish once W is down, he deals very little damage.",
+    "Do not waste damage on him while his ultimate is active. Focus the carries behind him."
+  ],
+  "teamfight": "Primary engager who knocks a priority target into his team, then stays in front with his ultimate or peels his carries.",
+  "vulnerableTo": ["POKE", "KITING", "DISENGAGE", "PERCENT_HP"],
+  "reviewedPatch": "16.23"
+}

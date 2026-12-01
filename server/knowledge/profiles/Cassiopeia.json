@@ -1,0 +1,37 @@
+{
+  "id": "Cassiopeia",
+  "roles": ["MIDDLE", "TOP"],
+  "archetypes": ["BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 5 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 2, "mobility": 1, "hardCC": 2, "engage": 0, "peel": 2, "tankiness": 0, "sustain": 2, "splitpush": 0, "allIn": 2, "roam": 0, "antiTank": 2, "objective": 1 },
+  "spikes": ["Level 3 (Q, W, E)", "Level 6 (Petrifying Gaze)", "First item"],
+  "playstyle": "Bootless sustained mage who poisons targets with Q and W, then shreds and heals with spammable Twin Fang.",
+  "strengths": ["Among the highest sustained damage of any mage", "Miasma grounds dashes and Flash", "Petrifying Gaze stuns everyone facing her"],
+  "weaknesses": ["Cannot buy boots", "No dash or escape", "Short range, punished by long-range poke"],
+  "laning": {
+    "goal": "Poison the enemy with Q, keep Twin Fang on them and win extended trades and all-ins.",
+    "tradePattern": "Lands Q for poison and bonus speed, then spams E for damage and healing on poisoned targets. W grounds and slows anyone trying to dash away or in."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Petrifying Gaze", "why": "Stuns enemies facing her and slows the rest. Turn and walk away from her the moment she casts it." },
+    { "slot": "W", "name": "Miasma", "why": "Grounds you so you cannot dash or Flash while inside. Walk out before trying to escape." },
+    { "slot": "Q", "name": "Noxious Blast", "why": "Delayed area poison that enables full Twin Fang damage. Move sideways as she casts; without poison, her damage drops sharply." }
+  ],
+  "tips": [
+    "Keep enemies poisoned with Q or W: Twin Fang is weak and does not heal you properly without poison.",
+    "Use W before divers commit, grounding stops their dash or Flash.",
+    "Hold R until enemies are running at you, so more of them are facing you for the stun.",
+    "Play forward in lane when Q lands; you win almost any extended trade."
+  ],
+  "counterTips": [
+    "Pick or play a long-range champion and poke her out of lane; she has no boots or dash to close the gap.",
+    "Turn away when she casts R. Facing her means a stun.",
+    "Do not try to dash or Flash out of Miasma. Walk out first.",
+    "Gank her early: she has no escape until she has items to fight back."
+  ],
+  "teamfight": "Frontline-adjacent DPS mage who stuns divers with her ultimate and grinds down everyone in reach with Twin Fang.",
+  "vulnerableTo": ["LONG_RANGE", "POKE", "EARLY_PRESSURE", "BURST"],
+  "reviewedPatch": "16.23"
+}

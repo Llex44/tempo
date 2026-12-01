@@ -1,0 +1,92 @@
+{
+  "id": "Zac",
+  "roles": [
+    "JUNGLE",
+    "TOP",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "VANGUARD"
+  ],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 1,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 3,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 2,
+    "tankiness": 3,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 2,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (Elastic Slingshot ganks)",
+    "Level 6 (Let's Bounce!)",
+    "First tank item"
+  ],
+  "playstyle": "Tank engage who launches across walls with Elastic Slingshot, bounces through teams with Let's Bounce!, and revives with Cell Division.",
+  "strengths": [
+    "Very long-range engage over walls",
+    "Cell Division revives him",
+    "Strong AoE CC in teamfights"
+  ],
+  "weaknesses": [
+    "Engage can be interrupted while charging",
+    "Low damage",
+    "Revive fails if all blobs die"
+  ],
+  "laning": {
+    "goal": "Gank over walls with Elastic Slingshot and set up fights for his team.",
+    "tradePattern": "Lands Elastic Slingshot to knock up, grabs with Stretching Strikes, and uses Unstable Matter for %HP damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Elastic Slingshot",
+      "why": "Long-range engage. Interrupt the charge with CC or move away from the landing spot."
+    },
+    {
+      "slot": "P",
+      "name": "Cell Division",
+      "why": "Splits into blobs when he dies. Kill all blobs to stop the revive."
+    },
+    {
+      "slot": "R",
+      "name": "Let's Bounce!",
+      "why": "Knocks up and knocks back. Spread out so he cannot bounce through multiple targets."
+    }
+  ],
+  "tips": [
+    "Charge Elastic Slingshot from fog of war or over a wall.",
+    "Eat your blobs to heal in long fights.",
+    "Bounce enemies into your team with Let's Bounce!.",
+    "Use Stretching Strikes to pull two enemies together."
+  ],
+  "counterTips": [
+    "Stand on his blobs so he cannot heal from them.",
+    "Interrupt his Elastic Slingshot charge with CC.",
+    "Kill all blobs after he dies to stop the revive.",
+    "Spread out against Let's Bounce! knockups."
+  ],
+  "teamfight": "Primary engage tank who launches into the backline and bounces enemies around.",
+  "vulnerableTo": [
+    "PERCENT_HP",
+    "HARD_CC",
+    "DISENGAGE",
+    "ANTI_HEAL"
+  ],
+  "reviewedPatch": "16.23"
+}

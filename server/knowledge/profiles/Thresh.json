@@ -1,0 +1,37 @@
+{
+  "id": "Thresh",
+  "roles": ["UTILITY"],
+  "archetypes": ["CATCHER", "WARDEN"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 0, "poke": 1, "waveclear": 0, "mobility": 1, "hardCC": 3, "engage": 3, "peel": 3, "tankiness": 2, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (Q + E all-in)", "Level 6 (The Box)", "First support item"],
+  "playstyle": "Playmaking catcher who hooks targets with Death Sentence, saves allies with Dark Passage and zones fights with The Box.",
+  "strengths": ["Hook and Flay create picks and stop dives", "Lantern saves allies and brings in the jungler", "Strong in every phase with good mechanics"],
+  "weaknesses": ["Hook has a long cooldown early", "Weak against poke when hook misses", "Relies on landing skillshots"],
+  "laning": {
+    "goal": "Land hooks for kills, peel his ADC and bring the jungler in with Lantern.",
+    "tradePattern": "Hooks with Death Sentence, flays to knock back or pull, and uses Lantern to bring allies in or save them. The Box slows and damages enemies trying to pass."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Death Sentence", "why": "Hook that pulls the first enemy hit. Stay behind minions; it has a long cooldown early, around 19 seconds." },
+    { "slot": "E", "name": "Flay", "why": "Knocks back or pulls enemies and stops dashes. Bait it before diving." },
+    { "slot": "W", "name": "Dark Passage", "why": "Lantern that shields allies and lets them dash to him. Expect his jungler to appear from it." }
+  ],
+  "tips": [
+    "Throw hooks when the target is not behind minions, or after they use a dash.",
+    "Use Flay to stop dashes or knock divers away from your ADC.",
+    "Throw Lantern to bring your jungler into fights or save allies.",
+    "Collect souls from dead enemies to scale your armor and damage."
+  ],
+  "counterTips": [
+    "Stand behind minions to block his hook.",
+    "Punish him when hook is on cooldown. He cannot engage without it.",
+    "Bait Flay before diving his ADC.",
+    "When a lantern appears near your lane, his jungler is likely about to take it. Back off right away."
+  ],
+  "teamfight": "Catcher and peeler who hooks key targets, Flays divers off his carries and zones with The Box.",
+  "vulnerableTo": ["POKE", "LONG_RANGE", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

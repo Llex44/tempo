@@ -1,0 +1,37 @@
+{
+  "id": "Jinx",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 3, "late": 5 },
+  "traits": { "burst": 1, "dps": 3, "poke": 1, "waveclear": 3, "mobility": 1, "hardCC": 1, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 0, "antiTank": 1, "objective": 3 },
+  "spikes": ["First item", "Two items", "Three items (hypercarry)"],
+  "playstyle": "Scaling hypercarry who switches between minigun and rockets, then resets with Get Excited! after takedowns to wipe teamfights.",
+  "strengths": ["Massive late game damage and resets", "Fast tower and objective taking", "Global execute with Super Mega Death Rocket!"],
+  "weaknesses": ["Immobile and weak early", "Relies on resets to escape", "Struggles against dive and assassins"],
+  "laning": {
+    "goal": "Farm safely, poke with Zap! and rockets, and reach her item spikes before fights get messy.",
+    "tradePattern": "Pokes with Fishbones and Zap! from range, uses Flame Chompers! to stop all-ins, and switches to minigun for sustained damage."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Get Excited!", "why": "Takedowns give her huge speed and attack speed. Do not let her get the first kill in a fight." },
+    { "slot": "E", "name": "Flame Chompers!", "why": "Root traps that she uses to stop engages. Walk around them or wait them out." },
+    { "slot": "R", "name": "Super Mega Death Rocket!", "why": "Global execute based on missing health. Recall or stay healthy when low." }
+  ],
+  "tips": [
+    "Use Fishbones to poke and minigun to deal sustained damage.",
+    "Place Flame Chompers! in front of engagers or under your own feet when dived.",
+    "Use Zap! to finish or slow targets from range.",
+    "Look for a reset in fights. Your first kill makes you much faster."
+  ],
+  "counterTips": [
+    "Pressure her in lane before her first item. She has no escape and loses short all-ins.",
+    "Dive or burst her at the start of a fight, before a takedown triggers Get Excited!.",
+    "Engage around her Flame Chompers! rather than through them; they only last a few seconds.",
+    "Track your health against her ultimate. It deals more damage the lower you are."
+  ],
+  "teamfight": "Stays back, deals sustained damage, and snowballs fights with resets after the first kill.",
+  "vulnerableTo": ["DIVE", "EARLY_PRESSURE", "ALL_IN", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Rammus",
+  "roles": ["JUNGLE"],
+  "archetypes": ["VANGUARD"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 3, "late": 3 },
+  "traits": { "burst": 1, "dps": 1, "poke": 0, "waveclear": 1, "mobility": 2, "hardCC": 3, "engage": 3, "peel": 2, "tankiness": 3, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 3 (Q + E ganks)", "First armor item", "Level 6 (Soaring Slam)"],
+  "playstyle": "Rolling tank who ganks with Powerball, taunts the key target, and punishes auto-attack champions with his armor and thorns.",
+  "strengths": ["Hard counter to auto-attack carries", "Very fast gank paths with Powerball", "Point-and-click taunt locks one target"],
+  "weaknesses": ["Easily kited by slows and range", "Low damage against magic damage dealers", "Slow clear and weak in long skirmishes"],
+  "laning": {
+    "goal": "Clear efficiently and gank lanes with Powerball as soon as level 3, especially lanes with an auto-attacking carry.",
+    "tradePattern": "Rolls in with Q for the knock-back and slow, then taunts with E. Defensive Ball Curl gives armor and reflects damage when hit by basic attacks."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Powerball", "why": "Builds speed while rolling and stops on the first unit hit. Stand behind minions or sidestep it, and slows or CC end it early." },
+    { "slot": "E", "name": "Frenzying Taunt", "why": "Point-and-click taunt that forces you to attack him. If he has W up, you will damage yourself on his armor, so step back before he reaches you." },
+    { "slot": "W", "name": "Defensive Ball Curl", "why": "Big armor and thorns damage when auto-attacked. Auto-attack champions should not trade into it, wait for it to end or use abilities." }
+  ],
+  "tips": [
+    "Start Q from far away to build speed and approach from an angle with no minions in the path.",
+    "Taunt the champion who would lose most from attacking you, usually an AD carry or bruiser.",
+    "Activate W before taunting so the forced attacks reflect damage.",
+    "Track lanes with slows or long range. A ganking Rammus wants targets who cannot kite him."
+  ],
+  "counterTips": [
+    "Keep your lane wards up. He arrives faster than most junglers, so when he disappears, play safe.",
+    "Build magic damage or use abilities against him. Auto-attacking into Defensive Ball Curl hurts you.",
+    "Slows and CC stop Powerball. Hold them for when he rolls in.",
+    "Kite him. Once Q and E are used he has no way to reach a ranged champion."
+  ],
+  "teamfight": "Rolls in on the backline or an auto-attack carry, taunts them, and soaks damage while his team follows up.",
+  "vulnerableTo": ["PERCENT_HP", "KITING", "POKE", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

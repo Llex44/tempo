@@ -1,0 +1,93 @@
+{
+  "id": "Tristana",
+  "roles": [
+    "BOTTOM",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "MARKSMAN",
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 0,
+    "waveclear": 3,
+    "mobility": 2,
+    "hardCC": 1,
+    "engage": 1,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 1,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 3
+  },
+  "spikes": [
+    "Level 2 (E all-in)",
+    "First item",
+    "Level 9+ (range grows with levels)"
+  ],
+  "playstyle": "All-in marksman who jumps on a target with Rocket Jump, detonates Explosive Charge, and resets the jump on takedowns while taking towers fast.",
+  "strengths": [
+    "Very fast tower takedowns with E",
+    "Rocket Jump resets on takedowns",
+    "Attack range keeps growing with level",
+    "Self-peel knockback on ultimate"
+  ],
+  "weaknesses": [
+    "Short range in early levels",
+    "Rocket Jump is her only escape and has a long cooldown",
+    "Falls behind hard if she misjudges an all-in"
+  ],
+  "laning": {
+    "goal": "Use Explosive Charge to push and threaten all-ins, take plates early, and scale into a long-range late game.",
+    "tradePattern": "Places E on the enemy, auto-attacks to add charges, and jumps in with W once the charge is near full. Q attack speed makes the bomb detonate fast in a commit."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Rocket Jump",
+      "why": "Her engage and only escape. Long cooldown early unless she gets a takedown, so punish her right after she jumps."
+    },
+    {
+      "slot": "E",
+      "name": "Explosive Charge",
+      "why": "Bomb explodes after four charges. When you see it on you, back off before she stacks it or burst the trade quickly."
+    },
+    {
+      "slot": "R",
+      "name": "Buster Shot",
+      "why": "Knocks you far back. Do not dive her with ultimate up unless you can survive being kicked away."
+    }
+  ],
+  "tips": [
+    "Put E on the tower whenever the wave is safe. Your plate and tower pressure is what makes you strong.",
+    "Hold W to escape against a dive unless you can secure a kill and reset it.",
+    "Use R to kick a diver away or to knock an enemy into your team for a kill.",
+    "Your range grows with level, so play around the lane state early and take more freedom later."
+  ],
+  "counterTips": [
+    "Trade when Rocket Jump is down. She has no other escape, so a gank then is often a kill.",
+    "When Explosive Charge lands on you, step back or force the trade early before it fully stacks.",
+    "Early her range is short, so long-range lanes can poke her off the wave.",
+    "Group to defend towers. Explosive Charge melts plates and towers very quickly."
+  ],
+  "teamfight": "Backline marksman who jumps in on low-health targets for resets and uses Buster Shot to peel divers.",
+  "vulnerableTo": [
+    "LONG_RANGE",
+    "HARD_CC",
+    "DIVE",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

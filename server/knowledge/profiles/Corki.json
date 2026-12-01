@@ -1,0 +1,36 @@
+{
+  "id": "Corki",
+  "roles": ["MIDDLE"],
+  "archetypes": ["MARKSMAN", "ARTILLERY_MAGE"],
+  "damageType": "MIXED",
+  "range": "LONG",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 2, "dps": 2, "poke": 3, "waveclear": 2, "mobility": 2, "hardCC": 0, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 1, "antiTank": 2, "objective": 1 },
+  "spikes": ["First item", "The Package (after each recall)", "Two items"],
+  "playstyle": "Mixed-damage poke carry who chips enemies with missiles and Phosphorus Bomb, then flies in with the Package to swing fights.",
+  "strengths": ["Long-range missile poke", "Mixed damage is hard to itemize against", "The Package gives a long knock-back dash"],
+  "weaknesses": ["Weak first levels and before his first item", "No hard CC", "Vulnerable once Valkyrie is used"],
+  "laning": {
+    "goal": "Farm safely early, then poke with R missiles and Q, and use the Package to fight or roam after each base.",
+    "tradePattern": "Pokes with Missile Barrage and Phosphorus Bomb, then follows up with E and autos when the enemy is low. Holds W to escape."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Missile Barrage", "why": "Charge-based long-range poke, every third missile is bigger. Stay behind minions, which block it." },
+    { "slot": "W", "name": "Valkyrie", "why": "His only dash, a long one, with knock-back when empowered by the Package. Engage on him once it is used." }
+  ],
+  "tips": [
+    "Do not force trades before your first item: farm and poke with R from safe range.",
+    "Use the Package after each recall to roam or start a fight, then return to lane.",
+    "Keep W for escaping divers unless you are going for a kill.",
+    "Weave autos between abilities to apply your mixed damage passive."
+  ],
+  "counterTips": [
+    "Pressure him in the first levels before his item, he has weak trades early.",
+    "Stand behind minions to block missiles.",
+    "Engage when W is down, he has no other escape.",
+    "Track the Package after he recalls, he can fly into side lanes quickly."
+  ],
+  "teamfight": "Backline poke threat who chips the enemy before fights, then cleans up with mixed damage.",
+  "vulnerableTo": ["DIVE", "EARLY_PRESSURE", "HARD_CC", "ALL_IN"],
+  "reviewedPatch": "16.23"
+}

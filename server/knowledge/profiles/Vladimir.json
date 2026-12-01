@@ -1,0 +1,86 @@
+{
+  "id": "Vladimir",
+  "roles": [
+    "MIDDLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "BATTLE_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": {
+    "early": 2,
+    "mid": 4,
+    "late": 5
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 2,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 0,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 1,
+    "sustain": 3,
+    "splitpush": 1,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Hemoplague)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Scaling sustain mage who heals off Transfusion, dodges everything with Sanguine Pool, and bursts grouped enemies with Hemoplague.",
+  "strengths": [
+    "Heals through poke with Transfusion",
+    "Sanguine Pool dodges almost any spell",
+    "Huge late-game teamfight burst"
+  ],
+  "weaknesses": [
+    "Weak early, especially levels 1 to 5",
+    "Anti-heal cuts his sustain",
+    "Short range compared to other mages"
+  ],
+  "laning": {
+    "goal": "Survive and farm early with Transfusion sustain, then scale into a teamfight monster.",
+    "tradePattern": "Uses Transfusion to trade and heal, charging to an empowered Q every few casts. Tides of Blood adds damage, and Sanguine Pool dodges enemy cooldowns."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Sanguine Pool",
+      "why": "Untargetable for a couple of seconds and long cooldown early. Wait for it to end, then use your key spells."
+    },
+    {
+      "slot": "R",
+      "name": "Hemoplague",
+      "why": "Marks a zone for delayed burst and amplifies damage. Back off for a moment after it lands."
+    }
+  ],
+  "tips": [
+    "Track your empowered Transfusion; trade only when it is ready.",
+    "Save Sanguine Pool for the enemy key spell, not just to dodge poke.",
+    "Flank in teamfights so Hemoplague hits multiple carries.",
+    "Last-hit with Transfusion early to save mana and keep healing, then trade once you hit level 6."
+  ],
+  "counterTips": [
+    "Pressure him early. Before his first item he is weak and mana-hungry.",
+    "Buy anti-heal early. Transfusion is his whole lane sustain.",
+    "Wait for Sanguine Pool before using your important CC or burst.",
+    "Spread out against Hemoplague in teamfights."
+  ],
+  "teamfight": "Flanking battle mage who dives with Sanguine Pool and bursts the backline with Hemoplague.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "ANTI_HEAL",
+    "POKE",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

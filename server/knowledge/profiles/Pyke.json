@@ -1,0 +1,92 @@
+{
+  "id": "Pyke",
+  "roles": [
+    "UTILITY",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "CATCHER",
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 0,
+    "poke": 0,
+    "waveclear": 0,
+    "mobility": 2,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 1,
+    "tankiness": 1,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 3,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 2 (Q hook)",
+    "Level 6 (Death From Below)",
+    "First item"
+  ],
+  "playstyle": "Assassin support who hooks targets with Bone Skewer and executes them with Death From Below, sharing kill gold.",
+  "strengths": [
+    "Bone Skewer pulls targets into his team",
+    "Death From Below executes low targets",
+    "Strong roams with Ghostwater Dive"
+  ],
+  "weaknesses": [
+    "Squishy and falls off late",
+    "Low damage if hooks miss",
+    "Gold scaling only works with kills"
+  ],
+  "laning": {
+    "goal": "Land hooks, set up kills and roam.",
+    "tradePattern": "Hooks with Bone Skewer, stuns with Phantom Undertow and uses his passive to heal while out of sight."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Bone Skewer",
+      "why": "Hook that pulls you to him. Stand behind minions or dodge sideways."
+    },
+    {
+      "slot": "R",
+      "name": "Death From Below",
+      "why": "Executes low targets in an X-shaped area. Stay healthy and out of the X."
+    },
+    {
+      "slot": "W",
+      "name": "Ghostwater Dive",
+      "why": "Camouflage and movement speed. Watch for him reappearing near you."
+    }
+  ],
+  "tips": [
+    "Charge Bone Skewer only when the target cannot hide behind minions; a tap stab is also useful in trades.",
+    "Cast Death From Below on the X shape so it covers several low targets, then recast it on each execute.",
+    "Step out of vision after a trade; your passive returns much of the damage you took.",
+    "Roam mid with Ghostwater Dive once your marksman is safe under turret."
+  ],
+  "counterTips": [
+    "Stand behind minions and watch for the hook wind-up; it is slow to charge.",
+    "Back off once you are low enough for an execute, since Death From Below ignores your remaining health.",
+    "Burst him before he leaves vision; his grey health heals back when he is unseen.",
+    "Group into fights where he cannot pick isolated targets; he lacks the damage to win front to back."
+  ],
+  "teamfight": "Hooks and executes low targets, resetting Death From Below.",
+  "vulnerableTo": [
+    "SCALING",
+    "HARD_CC",
+    "TANKS",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Kennen",
+  "roles": ["TOP", "MIDDLE"],
+  "archetypes": ["SPECIALIST", "BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 3, "waveclear": 1, "mobility": 2, "hardCC": 3, "engage": 3, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 2, "roam": 1, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 2 (Q+W stun)", "Level 6 (Slicing Maelstrom)", "First item"],
+  "playstyle": "Ranged lane bully who stacks Mark of the Storm for stuns, then flanks with Lightning Rush and Slicing Maelstrom to stun whole teams.",
+  "strengths": ["Ranged harass beats melee top laners", "Area stun ultimate wins teamfights", "Energy-based, no mana issues"],
+  "weaknesses": ["Short range for a ranged champion", "Squishy if caught", "Weak waveclear before items"],
+  "laning": {
+    "goal": "Poke melee top laners with Q and autos, stack marks for stuns, and spike at level 6.",
+    "tradePattern": "Q shuriken and autos to stack marks, W to stun at three stacks, then step back. E dashes in for a fast all-in."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Mark of the Storm", "why": "Three marks stun you. Count his stacks and back off before the third." },
+    { "slot": "R", "name": "Slicing Maelstrom", "why": "Storm around him that stacks marks on every champion inside. Spread out and stay away from him after level 6." },
+    { "slot": "E", "name": "Lightning Rush", "why": "Fast gap close or escape. Once it is down, he is easy to catch." }
+  ],
+  "tips": [
+    "Poke with Q and autos to stack marks, then use W to stun the moment the third mark is ready.",
+    "Before teamfights, flank from fog with Lightning Rush so your ultimate lands on several enemies.",
+    "Bully melee laners early; your range and energy let you trade whenever they walk up for a last hit.",
+    "Use Lightning Rush to pass through minions and escape ganks; it also grants attack speed when it ends."
+  ],
+  "counterTips": [
+    "Dodge his Q shuriken. It is how he applies marks from range.",
+    "Back off when you carry two marks. The third one stuns you.",
+    "Spread out in teamfights so Slicing Maelstrom cannot stun several allies.",
+    "All-in him while Lightning Rush is on cooldown; he cannot escape."
+  ],
+  "teamfight": "Flanks with Lightning Rush and stuns the enemy team with Slicing Maelstrom.",
+  "vulnerableTo": ["BURST", "HARD_CC", "LONG_RANGE", "TANKS"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "Xerath",
+  "roles": [
+    "MIDDLE",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "ARTILLERY_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 3,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 0,
+    "peel": 1,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 0,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (Q, W, E)",
+    "Level 6 (Rite of the Arcane)",
+    "First item"
+  ],
+  "playstyle": "Long-range artillery mage who pokes from extreme distance with Arcanopulse and snipes low targets with Rite of the Arcane.",
+  "strengths": [
+    "Longest poke range in the game",
+    "Ultimate snipes low targets from far away",
+    "Shocking Orb stun"
+  ],
+  "weaknesses": [
+    "No mobility",
+    "Mana hungry early",
+    "Dies to dives and engages"
+  ],
+  "laning": {
+    "goal": "Poke from max range, push the enemy off the wave, and finish them with Rite of the Arcane.",
+    "tradePattern": "Charges Arcanopulse for long-range poke and lands Eye of Destruction in the center for a slow. Shocking Orb stuns to set up the full combo."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Shocking Orb",
+      "why": "Skillshot stun that sets up his whole combo. Stand behind minions."
+    },
+    {
+      "slot": "R",
+      "name": "Rite of the Arcane",
+      "why": "Long-range artillery barrage. Move unpredictably when he channels it, and dive him while he is rooted in place."
+    }
+  ],
+  "tips": [
+    "Poke with Arcanopulse from the edge of your range, never inside the enemy range.",
+    "Throw Shocking Orb first, then land Eye of Destruction on the stunned target.",
+    "Use Rite of the Arcane to finish fleeing enemies or to snipe across the map.",
+    "Watch your mana. Arcanopulse is mana heavy early."
+  ],
+  "counterTips": [
+    "Dive him. He has no escape, especially while channeling his ultimate.",
+    "Stand behind minions to block Shocking Orb.",
+    "Engage fast. The longer the fight lasts, the more poke you take.",
+    "Move unpredictably when he charges Arcanopulse or uses his ultimate."
+  ],
+  "teamfight": "Backline artillery mage who pokes from max range and finishes fleeing targets with his ultimate.",
+  "vulnerableTo": [
+    "DIVE",
+    "MOBILITY",
+    "ALL_IN",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

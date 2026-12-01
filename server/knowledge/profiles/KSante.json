@@ -1,0 +1,37 @@
+{
+  "id": "KSante",
+  "roles": ["TOP"],
+  "archetypes": ["VANGUARD", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 1, "poke": 0, "waveclear": 2, "mobility": 2, "hardCC": 3, "engage": 2, "peel": 3, "tankiness": 3, "sustain": 1, "splitpush": 1, "allIn": 2, "roam": 0, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (Q+W+E)", "Level 6 (All Out)", "First tank item"],
+  "playstyle": "Tank who controls fights with Ntofo Strikes pulls and Path Maker stuns, then can go All Out to kick a target away and duel them.",
+  "strengths": ["Very tanky with shields and damage reduction", "Reliable crowd control and peel", "All Out isolates a carry from their team"],
+  "weaknesses": ["All Out lowers his defenses", "Percent health damage shreds him", "Mechanically demanding to use well"],
+  "laning": {
+    "goal": "Trade with Q stacks and E shield, stack resistances, and use W and R to make plays or protect carries.",
+    "tradePattern": "Hits with Ntofo Strikes twice to charge the pulling shockwave, then uses Path Maker to stun. Footwork dashes and shields him to reposition."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Path Maker", "why": "Charges up with damage reduction, then dashes to stun. Walk out of its path while he charges." },
+    { "slot": "R", "name": "All Out", "why": "Kicks you through walls and lets him chase with boosted damage but lowered defenses. Burst him after he ults." },
+    { "slot": "Q", "name": "Ntofo Strikes", "why": "The second stack fires a shockwave that pulls. Respect his range when he has the stack ready." }
+  ],
+  "tips": [
+    "Charge Q to two stacks before trading so the pull sets up W.",
+    "Use E to dash to allies for a shared shield when they are dived.",
+    "Only go All Out when your team can follow or the target is isolated.",
+    "Use R to kick enemy divers away from your carries."
+  ],
+  "counterTips": [
+    "Save your burst for when he goes All Out. He trades his resistances for damage and becomes far easier to kill.",
+    "Bring percent health damage; his tank stats make flat damage inefficient.",
+    "Step out of Path Maker's line while he charges it. Once it is on cooldown, he has no hard crowd control left.",
+    "Do not stand in front of a wall while his ultimate is up. The kick sends you through it, away from your team."
+  ],
+  "teamfight": "Front-line tank who peels with W and E, or uses R to kick a carry away and duel them.",
+  "vulnerableTo": ["PERCENT_HP", "KITING", "BURST"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "Tryndamere",
+  "roles": [
+    "TOP",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "SKIRMISHER",
+    "SPECIALIST"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 1,
+    "sustain": 1,
+    "splitpush": 3,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 6 (Undying Rage)",
+    "First item",
+    "Two items (crit scaling)"
+  ],
+  "playstyle": "Split pusher who builds Fury for critical strikes and cannot die for several seconds with Undying Rage.",
+  "strengths": [
+    "Elite side-lane duelist and split pusher",
+    "Undying Rage blocks death for several seconds",
+    "Spinning Slash resets on crits"
+  ],
+  "weaknesses": [
+    "Weak before level 6 against ranged lanes",
+    "No hard crowd control",
+    "Kited and exhausted in teamfights",
+    "Little to do once cut off by CC"
+  ],
+  "laning": {
+    "goal": "Survive or bully until 6, then split push and force the enemy to send someone to stop him.",
+    "tradePattern": "Spinning Slash in, auto-attacks to build Fury, and Bloodlust heals off the Fury when he is low. Mocking Shout slows and lowers AD when enemies face away."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Undying Rage",
+      "why": "He cannot die for several seconds. Disengage when he uses it, then come back after it ends."
+    },
+    {
+      "slot": "W",
+      "name": "Mocking Shout",
+      "why": "Slows you if you turn away. Run early or stay facing him so he cannot slow your escape."
+    },
+    {
+      "slot": "E",
+      "name": "Spinning Slash",
+      "why": "His only gap close. Its cooldown drops with crits, so it comes back fast in long fights."
+    }
+  ],
+  "tips": [
+    "Split push with your ultimate up. One person cannot stop you, so you pull pressure off your team.",
+    "Use Bloodlust to heal after a trade, not before you are low.",
+    "Do not activate Undying Rage too early. Wait until you are near death to get the full duration.",
+    "Join fights late, once key CC is used, rather than starting them."
+  ],
+  "counterTips": [
+    "When he ultimates, step back and wait. Only commit damage once it ends.",
+    "Hard CC and exhaust shut him down. Hold it for his ultimate.",
+    "Ranged lanes should poke him before level 6 when his only engage is Spinning Slash.",
+    "Send two people to his side lane or push the map elsewhere instead of dueling him alone."
+  ],
+  "teamfight": "Side-lane threat who flanks after CC is used and cannot be killed during his ultimate.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "KITING",
+    "POKE",
+    "ANTI_HEAL"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Azir",
+  "roles": ["MIDDLE"],
+  "archetypes": ["SPECIALIST", "CONTROL_MAGE"],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": { "early": 2, "mid": 3, "late": 5 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 2, "mobility": 2, "hardCC": 2, "engage": 2, "peel": 3, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 0, "antiTank": 1, "objective": 3 },
+  "spikes": ["Level 6 (Emperor's Divide)", "First item", "Three items"],
+  "playstyle": "Late-game mage who attacks from long range through sand soldiers and uses his shuffle to push enemies into his team.",
+  "strengths": ["Huge zone control and sustained damage", "Shuffle combo can flip fights", "Takes towers very quickly"],
+  "weaknesses": ["Weak and clunky early", "Mana hungry", "Mobility tied to soldier placement"],
+  "laning": {
+    "goal": "Farm safely with soldiers, poke when they are in range and scale into a teamfight carry.",
+    "tradePattern": "Places soldiers to auto from range and zone, then Q to slow. Avoids being engaged until he has items and R."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Emperor's Divide", "why": "Wall of soldiers that pushes enemies back. His shuffle (E, Q, R) can throw you into his team, so do not stand close to him." },
+    { "slot": "E", "name": "Shifting Sands", "why": "Dash to a soldier, his only escape with a long cooldown. When it is down he is an easy target." },
+    { "slot": "W", "name": "Arise!", "why": "Soldiers deal his damage in an area. Step out of soldier range rather than fighting inside it." }
+  ],
+  "tips": [
+    "Keep soldiers ahead of you so you hit enemies without stepping into range yourself.",
+    "Practice the shuffle: E to a soldier, Q past the target, then R to push them into your team.",
+    "Use R defensively to push divers off your carries.",
+    "Use soldiers to take towers and objectives fast once you have items."
+  ],
+  "counterTips": [
+    "Pressure him early, he struggles before level 6 and his first item.",
+    "Do not stand close to him when he has E and R up; the shuffle can push you into his team.",
+    "Engage on him when E is on cooldown, he has no other escape.",
+    "Stay out of soldier range instead of trading into them."
+  ],
+  "teamfight": "Backline damage source who zones with soldiers and uses his ultimate to disengage or shuffle priority targets.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DIVE", "BURST", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

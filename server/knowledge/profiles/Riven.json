@@ -1,0 +1,37 @@
+{
+  "id": "Riven",
+  "roles": ["TOP"],
+  "archetypes": ["SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 3, "hardCC": 2, "engage": 1, "peel": 0, "tankiness": 1, "sustain": 0, "splitpush": 3, "allIn": 3, "roam": 1, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 3 (full combo)", "Level 6 (Blade of the Exile)", "First item"],
+  "playstyle": "Mobile skirmisher who chains dashes and animation cancels to burst targets, then shields and escapes before they can trade back.",
+  "strengths": ["High mobility from Q and E", "Strong burst and short trades", "Excellent split-pushing and dueling"],
+  "weaknesses": ["Mechanically demanding", "Falls off against heavy CC or tanks", "Relies on cooldowns to escape"],
+  "laning": {
+    "goal": "Win short trades, build a lead and split-push to pressure side lanes.",
+    "tradePattern": "Dashes with Q or E, uses W stun, autos between Q casts, then dashes out. With ultimate, finishes low targets with the wind slash."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Broken Wings", "why": "Three dashes, the third knocks up. Count her Q casts and step back after the third to avoid follow-up damage." },
+    { "slot": "E", "name": "Valor", "why": "Short dash with a shield. It is her main way to absorb trades, so trade when it is down." },
+    { "slot": "R", "name": "Blade of the Exile", "why": "Extends range and finishes low targets with the wind slash. Do not stay low in range when she has it." }
+  ],
+  "tips": [
+    "Weave autos between Q casts to maximize damage and animation cancel for speed.",
+    "Use E to block damage from the enemy's strongest ability during trades.",
+    "Use the third Q to knock up or to escape over walls.",
+    "Split-push after laning; she wins most side lane duels when ahead."
+  ],
+  "counterTips": [
+    "Track her E and Q cooldowns. Without them she has no escape or shield.",
+    "Point-and-click CC or tanky builds shut her down. Stun her mid-combo.",
+    "Do not chase her over walls. She can usually escape with Q.",
+    "Play safe until she uses her ultimate, then trade back when she cannot finish you."
+  ],
+  "teamfight": "Flanks and dives the backline, stunning and bursting a carry, then using her mobility to escape or reset.",
+  "vulnerableTo": ["HARD_CC", "TANKS", "EARLY_PRESSURE"],
+  "reviewedPatch": "16.23"
+}

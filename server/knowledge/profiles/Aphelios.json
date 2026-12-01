@@ -1,0 +1,36 @@
+{
+  "id": "Aphelios",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 3, "late": 5 },
+  "traits": { "burst": 2, "dps": 3, "poke": 2, "waveclear": 2, "mobility": 0, "hardCC": 1, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 1, "roam": 0, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 6 (Moonlight Vigil)", "Two items", "Three items"],
+  "playstyle": "Weapon-swapping hyper carry who rotates five guns and delivers huge teamfight damage late once the right weapon combinations line up.",
+  "strengths": ["Huge late-game teamfight damage", "Each weapon combo offers different tools", "Calibrum gives long-range poke"],
+  "weaknesses": ["No dash or escape", "Weak early and complex to play", "Damage depends on which weapons are equipped"],
+  "laning": {
+    "goal": "Farm safely and get through lane with as little damage as possible until items come online.",
+    "tradePattern": "Pokes with Calibrum Q marks, roots with Gravitum, and uses Severum for sustain. All-ins depend on which pair he holds, with ultimate applying his main gun effect to everyone hit."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Moonlight Vigil", "why": "Area blast whose effect depends on his main gun. Spread out when he has it so one cast does not hit your whole team." },
+    { "slot": "Q", "name": "Weapon Abilites", "why": "Changes with his gun: Gravitum roots slowed targets, Calibrum marks for long-range follow-ups. Check which weapon he holds before trading." }
+  ],
+  "tips": [
+    "Track your weapon order and ammo so you swap into strong combos before fights, not during them.",
+    "Use Calibrum marks for poke before objectives and Gravitum Q to peel divers.",
+    "Your ultimate is your teamfight: aim it to hit several champions to spread your main gun effect.",
+    "With no escape, position behind your frontline and keep a support close."
+  ],
+  "counterTips": [
+    "Pressure him early. He is weak before items and has no dash.",
+    "Dive him with hard CC, he cannot escape once caught.",
+    "Watch his main gun. Gravitum threatens roots, Infernum and Crescendum threaten big area damage.",
+    "Spread out against his ultimate, especially when he holds Infernum or Crescendum."
+  ],
+  "teamfight": "Backline hyper carry who opens with an ultimate onto several enemies and then shreds from behind the frontline.",
+  "vulnerableTo": ["DIVE", "EARLY_PRESSURE", "HARD_CC", "BURST"],
+  "reviewedPatch": "16.23"
+}

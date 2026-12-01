@@ -1,0 +1,91 @@
+{
+  "id": "Lulu",
+  "roles": [
+    "UTILITY",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "ENCHANTER"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 0,
+    "dps": 0,
+    "poke": 2,
+    "waveclear": 1,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 0,
+    "peel": 3,
+    "tankiness": 0,
+    "sustain": 1,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 2 (E into Q poke)",
+    "Level 6 (Wild Growth)",
+    "First item"
+  ],
+  "playstyle": "Enchanter who pokes with Glitterlance and protects her carry with shields, speed boosts, polymorph and Wild Growth.",
+  "strengths": [
+    "Whimsy polymorph shuts down divers and assassins",
+    "Wild Growth saves carries from death",
+    "Strong lane poke"
+  ],
+  "weaknesses": [
+    "Squishy and immobile",
+    "Low damage of her own",
+    "Struggles against hard engage from range"
+  ],
+  "laning": {
+    "goal": "Poke the enemy with Pix and Glitterlance, deny all-ins with Whimsy and keep her marksman healthy.",
+    "tradePattern": "Uses Help, Pix! on an enemy or minion to fire Glitterlance from Pix for a longer angle. Shields and speeds up her carry with E and W when they trade."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Whimsy",
+      "why": "Polymorph that stops you from attacking or casting. Do not dive her carry while it is up, or bait it out first."
+    },
+    {
+      "slot": "R",
+      "name": "Wild Growth",
+      "why": "Makes an ally huge, healthier and knocks up enemies around them. Do not commit to a kill on her carry until it is used."
+    },
+    {
+      "slot": "Q",
+      "name": "Glitterlance",
+      "why": "Slowing poke that can be fired from Pix. Watch where Pix is attached."
+    }
+  ],
+  "tips": [
+    "Use Pix on minions to extend Glitterlance range for poke.",
+    "Hold Whimsy for the enemy diver or assassin rather than using it for damage.",
+    "Wild Growth the carry who is about to be hit, not the one already dead.",
+    "Stand behind your carry; you are their bodyguard, not the engage."
+  ],
+  "counterTips": [
+    "Engage on her or her carry from range; she struggles against hard crowd control.",
+    "Bait Whimsy with a lesser threat before your main diver goes in.",
+    "Wait for Wild Growth before committing your burst to her carry.",
+    "Punish her when she walks up to poke, since she has no escape."
+  ],
+  "teamfight": "Peels for her main carry with polymorph, shields and Wild Growth, making them very hard to kill.",
+  "vulnerableTo": [
+    "DIVE",
+    "HARD_CC",
+    "ALL_IN",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

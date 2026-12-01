@@ -1,0 +1,86 @@
+{
+  "id": "Viktor",
+  "roles": [
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "CONTROL_MAGE",
+    "BATTLE_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 4,
+    "late": 5
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 2,
+    "waveclear": 3,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 0,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Arcane Storm)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Scaling control mage who clears waves with Hextech Ray, zones with Gravity Field, and melts teamfights with Arcane Storm.",
+  "strengths": [
+    "Excellent waveclear",
+    "Gravity Field zones and stuns",
+    "Huge late-game teamfight damage"
+  ],
+  "weaknesses": [
+    "Immobile and easy to dive",
+    "Weak early trades",
+    "Short auto range when the wave is pushed to him"
+  ],
+  "laning": {
+    "goal": "Clear waves safely, avoid all-ins early, and reach item spikes for a dominant late game.",
+    "tradePattern": "Siphon Power shields him and empowers his next auto for a short trade. Hextech Ray pokes through the wave, and Gravity Field stops all-ins."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Gravity Field",
+      "why": "Slows, then stuns if you stay inside. Walk straight out of it, do not fight inside it."
+    },
+    {
+      "slot": "R",
+      "name": "Arcane Storm",
+      "why": "Large damage zone that interrupts channels and follows targets. Leave the storm rather than trading inside it."
+    }
+  ],
+  "tips": [
+    "Angle Hextech Ray along the wave so it also hits the enemy laner.",
+    "Cast Gravity Field on yourself when you are dived; it is your only defense.",
+    "Use Siphon Power for its shield right before an enemy trades.",
+    "In teamfights, drop Arcane Storm on the backline, not the frontline."
+  ],
+  "counterTips": [
+    "Dive him. With no dash, Gravity Field is his only defense; force it out first.",
+    "Pressure him early. He wants to farm safely until items.",
+    "Walk out of Gravity Field immediately so the stun never finishes.",
+    "Spread out in teamfights to limit Arcane Storm damage."
+  ],
+  "teamfight": "Backline control mage who zones with Gravity Field and melts grouped enemies with Arcane Storm.",
+  "vulnerableTo": [
+    "DIVE",
+    "EARLY_PRESSURE",
+    "ALL_IN",
+    "ROAMS"
+  ],
+  "reviewedPatch": "16.23"
+}

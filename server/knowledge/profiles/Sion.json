@@ -1,0 +1,37 @@
+{
+  "id": "Sion",
+  "roles": ["TOP"],
+  "archetypes": ["VANGUARD", "JUGGERNAUT"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 3, "late": 4 },
+  "traits": { "burst": 2, "dps": 1, "poke": 0, "waveclear": 3, "mobility": 1, "hardCC": 3, "engage": 3, "peel": 1, "tankiness": 3, "sustain": 0, "splitpush": 2, "allIn": 1, "roam": 1, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 6 (Unstoppable Onslaught)", "First tank item", "Stacked health from Soul Furnace"],
+  "playstyle": "Scaling tank who farms permanent health from kills, starts fights with a long-range charge and keeps fighting even after death.",
+  "strengths": ["Gains permanent health from every kill", "Strong engage and stuns from Q and R", "Fast waveclear and side-lane pressure"],
+  "weaknesses": ["Slow, telegraphed abilities", "Kited easily by ranged champions", "Low damage in lane against good spacing"],
+  "laning": {
+    "goal": "Farm safely, stack health with Soul Furnace last hits and use his ultimate to start fights or roam.",
+    "tradePattern": "Short trades with Roar of the Slayer through minions and a charged Decimating Smash. Soul Furnace shields him and explodes for damage when recast."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Decimating Smash", "why": "Fully charged, it knocks up and stuns. Walk out the sides of the area, not straight back." },
+    { "slot": "R", "name": "Unstoppable Onslaught", "why": "Long charge that cannot be stopped by CC. Sidestep it or use terrain, since it turns slowly." },
+    { "slot": "P", "name": "Glory in Death", "why": "After death he revives briefly with fast, healing attacks. Walk away from him instead of fighting the corpse." }
+  ],
+  "tips": [
+    "Last hit with Soul Furnace active to stack permanent health.",
+    "Hit Roar of the Slayer on a minion to knock it into the enemy for longer range.",
+    "Use your ultimate from fog or long range to start fights or roam bot lane.",
+    "Push side lanes with your waveclear and force the enemy to answer you."
+  ],
+  "counterTips": [
+    "Walk out the sides of his charged Q rather than straight back.",
+    "Sidestep his ultimate early. It turns slowly once committed.",
+    "Do not fight his passive. Move away after he dies and let it decay.",
+    "Kite him in lane. He has no reliable gap close outside his ultimate."
+  ],
+  "teamfight": "Starts fights with a long-range ultimate, then disrupts with a charged Q and soaks damage for his team.",
+  "vulnerableTo": ["PERCENT_HP", "KITING", "POKE", "EARLY_PRESSURE"],
+  "reviewedPatch": "16.23"
+}

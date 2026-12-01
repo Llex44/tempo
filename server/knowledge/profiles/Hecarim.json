@@ -1,0 +1,37 @@
+{
+  "id": "Hecarim",
+  "roles": ["JUNGLE"],
+  "archetypes": ["DIVER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 5, "late": 3 },
+  "traits": { "burst": 2, "dps": 2, "poke": 0, "waveclear": 3, "mobility": 3, "hardCC": 2, "engage": 3, "peel": 1, "tankiness": 2, "sustain": 2, "splitpush": 1, "allIn": 3, "roam": 2, "antiTank": 0, "objective": 2 },
+  "spikes": ["Level 3 (full clear)", "Level 6 (fear ultimate)", "First item"],
+  "playstyle": "High-speed diver who clears fast, then gallops into fights with Devastating Charge and fears the enemy team with his ultimate.",
+  "strengths": ["Fast clear and huge map pressure", "Long-range engage with knockback and fear", "Hard to catch at full speed"],
+  "weaknesses": ["Needs bonus speed to deal damage", "Slows and point-and-click crowd control stop him", "Weak against early invades"],
+  "laning": {
+    "goal": "Full clear quickly, gank lanes with speed, and snowball mid-game skirmishes and objectives.",
+    "tradePattern": "Spams Rampage for stacking damage and W for healing, then runs in with Devastating Charge for a knockback and uses Onslaught of Shadows to fear the group."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Devastating Charge", "why": "Builds speed, then knocks you back. Slow or stop him before he reaches you, and do not stand between him and his team." },
+    { "slot": "R", "name": "Onslaught of Shadows", "why": "Long charge that fears everyone near the end point. Stay spread, and save cleanse or a dash for after the fear." },
+    { "slot": "Q", "name": "Rampage", "why": "Stacking cleave that ramps up quickly. Avoid long brawls next to him." }
+  ],
+  "tips": [
+    "Keep your speed high, Warpath turns bonus move speed into damage.",
+    "Charge from fog or flank angles so enemies cannot react.",
+    "Aim your ultimate past the frontline so the fear lands on the carries.",
+    "Farm fast and keep tempo, your clear lets you be first to every objective."
+  ],
+  "counterTips": [
+    "Bring slows and point-and-click crowd control to stop his charge.",
+    "Ward flanks and side entrances; he wants to engage from fog.",
+    "Buy anti-heal to cut the healing from Spirit of Dread.",
+    "Invade him early before his clear speed snowballs."
+  ],
+  "teamfight": "Charges through the frontline with E and R, fears the enemy team and cleans up with his speed.",
+  "vulnerableTo": ["HARD_CC", "KITING", "ANTI_HEAL", "EARLY_PRESSURE"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Seraphine",
+  "roles": ["UTILITY", "MIDDLE", "BOTTOM"],
+  "archetypes": ["ENCHANTER", "CONTROL_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 1, "poke": 2, "waveclear": 2, "mobility": 0, "hardCC": 3, "engage": 2, "peel": 2, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 1, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 6 (Encore)", "First item", "Two items"],
+  "playstyle": "Team-fight mage who pokes with High Note, roots with an echoed Beat Drop, and charms whole teams with a long-range Encore.",
+  "strengths": ["Encore extends through allies and enemies for huge engages", "Echoed spells give strong area shields and heals", "Safe poke and waveclear"],
+  "weaknesses": ["No mobility and very squishy", "Weak early before her ultimate", "Struggles when dived by assassins"],
+  "laning": {
+    "goal": "Poke with High Note, keep the wave manageable and scale into level 6 teamfights.",
+    "tradePattern": "Every third spell is echoed and cast twice. She pokes with Q and E, saving the echo for Beat Drop (root) or Surround Sound (shield and heal) in trades."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Beat Drop", "why": "Slows, but roots targets already slowed. Watch for her echo, since a double Beat Drop roots you." },
+    { "slot": "R", "name": "Encore", "why": "Charm wave that extends when it touches champions, allies or enemies. Do not line up with your teammates against her." },
+    { "slot": "W", "name": "Surround Sound", "why": "Shields nearby allies and heals them when echoed. Trade before she has her echo ready." }
+  ],
+  "tips": [
+    "Track your echo count. Use the echoed cast on E for a root or W for a team shield and heal.",
+    "Cast Encore through an ally standing closer to the enemy to extend its range.",
+    "Poke with High Note on low-health targets. It deals more damage to them.",
+    "Stand behind your front line. You are the backline caster, not the engage."
+  ],
+  "counterTips": [
+    "Dive her. She has no dash and dies quickly to assassins.",
+    "Spread out and avoid standing in a line with allies when she has Encore.",
+    "Trade when her echo is not ready. Her basic spells alone are weaker.",
+    "Punish her early before level 6. She relies on her ultimate to make plays."
+  ],
+  "teamfight": "Backline control mage who charms the enemy team with Encore and keeps her team alive with echoed shields.",
+  "vulnerableTo": ["DIVE", "BURST", "EARLY_PRESSURE"],
+  "reviewedPatch": "16.23"
+}

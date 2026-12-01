@@ -1,0 +1,37 @@
+{
+  "id": "Heimerdinger",
+  "roles": ["MIDDLE", "UTILITY", "TOP"],
+  "archetypes": ["SPECIALIST", "CONTROL_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 4, "mid": 3, "late": 2 },
+  "traits": { "burst": 2, "dps": 2, "poke": 3, "waveclear": 3, "mobility": 0, "hardCC": 2, "engage": 0, "peel": 2, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 0, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 2 (turrets plus grenade)", "Level 6 (UPGRADE!!!)", "First item"],
+  "playstyle": "Zone controller who builds a nest of turrets in lane, pokes with rockets, and stuns anyone who walks into his setup.",
+  "strengths": ["Turrets dominate lanes and zone melee champions", "Heavy poke and waveclear", "Very hard to dive into a full turret nest"],
+  "weaknesses": ["Immobile and squishy", "Weak away from his turrets", "Long-range champions destroy his turrets safely"],
+  "laning": {
+    "goal": "Build turrets near the wave, poke with rockets and grenade, and win the lane through zone control.",
+    "tradePattern": "Keeps turrets placed near the wave so any trade happens in their range. Lands E grenade for a stun, then W rockets while turrets shoot the stunned target."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "H-28 G Evolution Turret", "why": "Turrets fire on you and charge a beam. Never trade inside a full turret nest; kill them one at a time from outside their range." },
+    { "slot": "E", "name": "CH-2 Electron Storm Grenade", "why": "Stuns on a direct hit and slows the area around it. Dodge it before stepping forward." },
+    { "slot": "R", "name": "UPGRADE!!!", "why": "Empowers his next spell: a large turret, a rocket barrage or bouncing grenades. Respect him when it is available." }
+  ],
+  "tips": [
+    "Keep three turrets near the wave at all times. They are your damage, your vision and your protection.",
+    "Land E first, then W, so the rockets hit a stunned target.",
+    "Use your ultimate on the grenade to engage or peel, on the turret to hold a zone.",
+    "Fight around your turrets in lane and next to objectives, set up the area before the fight starts."
+  ],
+  "counterTips": [
+    "Dive or gank him when his turrets are down or he has to rebuild them. He has no escape.",
+    "Kill turrets from outside their range if you can, or one at a time when they are low.",
+    "Do not chase him into a turret field, especially after a grenade stun.",
+    "Long-range poke lets you whittle him and his turrets without stepping into the nest."
+  ],
+  "teamfight": "Fortifies a choke point with turrets, then stuns and pokes anyone who walks into it.",
+  "vulnerableTo": ["DIVE", "BURST", "LONG_RANGE", "SCALING"],
+  "reviewedPatch": "16.23"
+}

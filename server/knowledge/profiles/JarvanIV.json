@@ -1,0 +1,37 @@
+{
+  "id": "JarvanIV",
+  "roles": ["JUNGLE", "TOP"],
+  "archetypes": ["DIVER", "VANGUARD"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 2 },
+  "traits": { "burst": 2, "dps": 1, "poke": 0, "waveclear": 2, "mobility": 2, "hardCC": 3, "engage": 3, "peel": 1, "tankiness": 2, "sustain": 0, "splitpush": 0, "allIn": 3, "roam": 2, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 3 (E+Q knock-up ganks)", "Level 6 (Cataclysm)", "First item"],
+  "playstyle": "Early-game diving jungler who gap closes with the flag-and-drag combo and traps targets in Cataclysm's arena.",
+  "strengths": ["Reliable knock-up engage with E then Q", "Cataclysm traps targets for his team", "Strong early ganks and skirmishes"],
+  "weaknesses": ["Combo is his only gap close, long cooldowns", "Falls off late against scaling teams", "Few ways out after he commits"],
+  "laning": {
+    "goal": "Gank early with E+Q, take objectives, and snowball the map before teams scale.",
+    "tradePattern": "Throws Demacian Standard behind the target and pulls himself to it with Dragon Strike to knock them up, then uses W slow and Cataclysm to trap them."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Dragon Strike", "why": "Combined with his flag, it knocks you up. Watch for the flag placement and move away from the line." },
+    { "slot": "R", "name": "Cataclysm", "why": "Terrain arena that traps you. Hold a dash or flash to escape it, or fight inside it when your team is there." },
+    { "slot": "E", "name": "Demacian Standard", "why": "The flag is the destination of his combo. Stay away from where it lands." }
+  ],
+  "tips": [
+    "Place the flag behind the target before using Q so you pull through them.",
+    "Use Cataclysm to trap carries away from their team, not the tank.",
+    "Gank early, your E+Q combo is one of the strongest at level 3.",
+    "Flash after E+Q to land a knock-up from long range."
+  ],
+  "counterTips": [
+    "Track his E+Q cooldowns. Without them he has no gap close.",
+    "Keep Flash for Cataclysm. Flashing over the arena wall is often the only way out.",
+    "Ward river entrances early, his gank is strong at level 3.",
+    "Scale past him. He is weakest in long, late games."
+  ],
+  "teamfight": "Initiates with the flag-and-drag combo and Cataclysm to isolate a carry for his team.",
+  "vulnerableTo": ["SCALING", "DISENGAGE", "KITING"],
+  "reviewedPatch": "16.23"
+}

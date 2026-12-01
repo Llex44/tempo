@@ -1,0 +1,37 @@
+{
+  "id": "Sona",
+  "roles": ["UTILITY"],
+  "archetypes": ["ENCHANTER"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 3, "late": 4 },
+  "traits": { "burst": 1, "dps": 1, "poke": 2, "waveclear": 0, "mobility": 1, "hardCC": 2, "engage": 2, "peel": 2, "tankiness": 0, "sustain": 2, "splitpush": 0, "allIn": 1, "roam": 0, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 6 (Crescendo)", "First support item", "Two items"],
+  "playstyle": "Aura support who pokes with Hymn of Valor, sustains her lane with Aria of Perseverance and stuns the enemy team with Crescendo.",
+  "strengths": ["Strong poke and sustain in lane", "Team-wide speed and shields", "Crescendo stuns multiple enemies"],
+  "weaknesses": ["Very squishy and immobile", "Weak early against all-ins", "Relies on positioning to survive"],
+  "laning": {
+    "goal": "Poke with Hymn of Valor, heal through trades and scale into teamfights.",
+    "tradePattern": "Auto-targets two enemies with Q, then follows with an empowered auto. Aria heals and shields allies, and Song of Celerity speeds the team up."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Hymn of Valor", "why": "Auto-targets the two nearest enemies. Stay out of range or behind your front line." },
+    { "slot": "R", "name": "Crescendo", "why": "Line stun that hits all champions in its path. Spread out to avoid multiple stuns." },
+    { "slot": "W", "name": "Aria of Perseverance", "why": "Heals and shields her team. Burst her or her ally before she can heal." }
+  ],
+  "tips": [
+    "Weave an auto-attack after each spell to use the aura empowerment.",
+    "Use Song of Celerity to catch up or escape as a team.",
+    "Aim Crescendo through multiple enemies in fights.",
+    "Hold Crescendo to stop an enemy all-in on your ADC rather than spending it to start fights in lane."
+  ],
+  "counterTips": [
+    "All-in her early. She is weak to dives and has low health.",
+    "Spread out against Crescendo to avoid multiple stuns.",
+    "Burst her before she heals her team with Aria.",
+    "Her Q reaches around 800 range and targets champions automatically. Stand just outside it and trade when it is on cooldown."
+  ],
+  "teamfight": "Backline support who stuns the enemy team with Crescendo and boosts allies with heals, shields and speed.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DIVE", "BURST", "ALL_IN"],
+  "reviewedPatch": "16.23"
+}

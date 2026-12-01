@@ -1,0 +1,37 @@
+{
+  "id": "Talon",
+  "roles": ["MIDDLE", "JUNGLE"],
+  "archetypes": ["ASSASSIN"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 2 },
+  "traits": { "burst": 3, "dps": 1, "poke": 1, "waveclear": 2, "mobility": 3, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 3, "roam": 3, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (W + Q all-in)", "Level 6 (Shadow Assault)", "First item"],
+  "playstyle": "Roaming assassin who vaults over walls to reach side lanes and kills squishies with a fast bleed combo.",
+  "strengths": ["Excellent roaming with wall vaults", "Very high burst on squishies", "Hard to catch with E and ultimate stealth"],
+  "weaknesses": ["Falls off against tanks and grouped teams", "No hard CC", "Short range trades in lane"],
+  "laning": {
+    "goal": "Push the wave with W, then roam over walls to snowball side lanes before the enemy mid can follow.",
+    "tradePattern": "W poke to slow, Q dash and crit, then autos to proc Blade's End bleed after three hits. After 6, Shadow Assault adds stealth and a second wave of blades."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Assassin's Path", "why": "Vaults over terrain, so he can roam through any wall. When he leaves lane, ping and warn your side lanes." },
+    { "slot": "R", "name": "Shadow Assault", "why": "Invisibility and blades that return to him. Stay near allies or a control ward so he cannot finish you while stealthed." },
+    { "slot": "P", "name": "Blade's End", "why": "Three spell hits enable a bleed on his next auto. Back off after taking two hits." }
+  ],
+  "tips": [
+    "Push with W, then roam over walls. Your roams are faster than any mid laner.",
+    "Land W, then Q dash and auto to finish the bleed for a quick kill.",
+    "Use Shadow Assault to stealth after bursting for safe exits or second targets.",
+    "Avoid tanks. Pick off isolated carries and side lanes instead."
+  ],
+  "counterTips": [
+    "Ping when he leaves lane. He roams through walls faster than you can see.",
+    "Stay grouped or near allies. He struggles to kill grouped targets.",
+    "Trade when Rake is on cooldown. His poke and slow come from W, and without it he has to walk into you.",
+    "Hold CC for after he dashes in with Q or uses his ultimate."
+  ],
+  "teamfight": "Flank assassin who waits for key cooldowns, then bursts a squishy carry and escapes with ultimate stealth.",
+  "vulnerableTo": ["TANKS", "HARD_CC", "SCALING", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

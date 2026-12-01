@@ -1,0 +1,37 @@
+{
+  "id": "Galio",
+  "roles": ["MIDDLE", "UTILITY"],
+  "archetypes": ["VANGUARD", "BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 1, "poke": 2, "waveclear": 3, "mobility": 1, "hardCC": 3, "engage": 3, "peel": 2, "tankiness": 2, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 3, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 3 (Q+E+W)", "Level 6 (map-wide ultimate)", "First item"],
+  "playstyle": "Anti-mage tank who clears waves with his tornado, then uses his ultimate to join fights across the map and taunts the enemy team.",
+  "strengths": ["Big magic resistance shrugs off AP poke", "Ultimate turns side-lane skirmishes into teamfights", "Knock-up and area taunt"],
+  "weaknesses": ["Low damage into tanks and late in the game", "Ultimate has a long, visible delay", "Struggles against AD lane opponents"],
+  "laning": {
+    "goal": "Push with Q, absorb AP poke, and use level 6 to swing fights in side lanes and bot before the enemy can respond.",
+    "tradePattern": "Short trades with an empowered passive auto plus Q. All-ins start with Justice Punch or a W taunt at close range, followed by the passive auto and Q tornado."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Justice Punch", "why": "He steps back before charging, so the dash is readable. Side-step it or keep a minion between you, since minions slow it and it stops on the first champion." },
+    { "slot": "W", "name": "Shield of Durand", "why": "Charged taunt around him. When he starts holding it, walk out of the circle before he releases it." },
+    { "slot": "R", "name": "Hero's Entrance", "why": "Long, visible wind-up on an ally. Back off from the landing circle or finish your target before he lands." }
+  ],
+  "tips": [
+    "Shove with Q first, then watch the map. Your value is joining fights with your ultimate before the enemy mid can.",
+    "Hold W to soak AP burst, then release it on the enemy engage to taunt their follow-up away from your carries.",
+    "Flash during Justice Punch to extend it for surprise knock-ups.",
+    "Ult onto an ally who is about to be engaged, not one already dead. The shield matters as much as the knock-up."
+  ],
+  "counterTips": [
+    "Pick AD or true damage into him if you can. His passive makes him very hard to kill with magic damage.",
+    "Stay out of melee range while Justice Punch is up. Once he wastes it, he has no gap close.",
+    "When he ults to a lane, the landing area is shown. Spread out or kill your target before he lands.",
+    "Shove him under tower when his ultimate comes up so he must choose between farm and roaming."
+  ],
+  "teamfight": "Frontline initiator who knocks up the enemy team with ultimate or Justice Punch, then taunts divers off his carries.",
+  "vulnerableTo": ["SCALING", "SPLIT_PUSH", "LONG_RANGE", "TANKS"],
+  "reviewedPatch": "16.23"
+}

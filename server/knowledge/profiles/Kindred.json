@@ -1,0 +1,37 @@
+{
+  "id": "Kindred",
+  "roles": ["JUNGLE"],
+  "archetypes": ["MARKSMAN", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 2, "dps": 3, "poke": 1, "waveclear": 2, "mobility": 2, "hardCC": 0, "engage": 0, "peel": 2, "tankiness": 0, "sustain": 1, "splitpush": 1, "allIn": 1, "roam": 1, "antiTank": 2, "objective": 2 },
+  "spikes": ["Level 6 (Lamb's Respite)", "First item", "Four Hunts (bonus range)"],
+  "playstyle": "Ranged jungle carry who collects Hunt marks on enemy camps and champions to scale damage and range, kiting with Dance of Arrows.",
+  "strengths": ["Ranged damage and kiting from the jungle", "Lamb's Respite stops anyone in the zone from dying", "Completed Hunts grow range and power"],
+  "weaknesses": ["Squishy and easy to dive", "Weak when Hunts are denied", "Mistimed ultimate also saves enemies inside it"],
+  "laning": {
+    "goal": "Complete Hunts on marked camps and champions to scale, and win skirmishes with ranged damage.",
+    "tradePattern": "Dance of Arrows to tumble and shoot, Wolf's Frenzy for area damage, then Mounting Dread for a wolf pounce on the third auto against low-health targets."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Lamb's Respite", "why": "Nothing inside the zone can die until it ends. Do not waste burst inside it; reposition and hit once it ends." },
+    { "slot": "E", "name": "Mounting Dread", "why": "The third auto calls a wolf pounce that hits harder on low-health targets. Back off after the second hit." },
+    { "slot": "Q", "name": "Dance of Arrows", "why": "Their main dash and damage, refreshed faster inside Wolf's Frenzy. Commit while it is on cooldown." }
+  ],
+  "tips": [
+    "Path toward your Hunt marks. Every completed Hunt adds damage and, in groups of four, range.",
+    "Cast Lamb's Respite when your team is about to die, not after. Position so enemies are outside it.",
+    "Fight inside Wolf's Frenzy so Dance of Arrows comes back faster.",
+    "Kite with Q between autos; standing still wastes your range advantage."
+  ],
+  "counterTips": [
+    "Contest the camps marked for their Hunt; denying them stunts the scaling.",
+    "Dive with gap closers and crowd control. They are fragile once Dance of Arrows is down.",
+    "Do not burst into Lamb's Respite. Wait for it to end, or walk out so you are not healed with them.",
+    "Collapse when they leave the jungle for a champion Hunt mark. Their path toward the marked target is predictable."
+  ],
+  "teamfight": "Kites at range with Dance of Arrows, finishes low targets with Mounting Dread, and saves the team with Lamb's Respite.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DIVE", "HARD_CC", "BURST"],
+  "reviewedPatch": "16.23"
+}

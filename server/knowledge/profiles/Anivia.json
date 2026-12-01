@@ -1,0 +1,37 @@
+{
+  "id": "Anivia",
+  "roles": ["MIDDLE"],
+  "archetypes": ["CONTROL_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 4, "late": 5 },
+  "traits": { "burst": 2, "dps": 3, "poke": 1, "waveclear": 3, "mobility": 0, "hardCC": 2, "engage": 0, "peel": 2, "tankiness": 1, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 1, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 6 (Glacial Storm waveclear)", "First item (mana)", "Two items"],
+  "playstyle": "Zone control mage who clears waves instantly with her storm, walls off escapes and survives dives with her egg passive.",
+  "strengths": ["Elite waveclear once R is up", "Wall splits fights and blocks escapes", "Rebirth punishes all-ins"],
+  "weaknesses": ["No mobility", "Weak before level 6 and first item", "Long Q cooldown, very punishable when it misses"],
+  "laning": {
+    "goal": "Survive to 6, then clear every wave with R and outscale.",
+    "tradePattern": "Lands Q stun, then double damage E on chilled targets. After 6, R chills an area so E always deals double damage."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Flash Frost", "why": "Slow-moving stun orb she detonates manually. Sidestep its path, and play aggressively when it is down." },
+    { "slot": "W", "name": "Crystallize", "why": "Ice wall that blocks paths for a few seconds. Do not chase or retreat through narrow areas when she has it." },
+    { "slot": "P", "name": "Rebirth", "why": "She becomes an egg when killed and revives if it survives. Only commit when you can break the egg." }
+  ],
+  "tips": [
+    "Use W to cut off escape paths or to split the enemy team, not only to block skillshots.",
+    "Keep R on the wave to shove, then use it in fights to chill an area for double-damage E.",
+    "Do not waste Q in lane: its long cooldown is your opponent's main all-in window.",
+    "Track passive cooldown. With egg available, you can play more aggressively."
+  ],
+  "counterTips": [
+    "Pressure her hard before level 6 and before her first item, she is weak and has no escape.",
+    "Go in when Q is on cooldown, she has no other hard CC.",
+    "Only all in when you can also break the egg. Bring your jungler or check Rebirth's long cooldown.",
+    "Stay out of narrow chokes when she has W, a wall can trap you."
+  ],
+  "teamfight": "Zone controller who splits the fight with walls, holds an area with storm and protects herself with Q.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DIVE", "ROAMS", "BURST"],
+  "reviewedPatch": "16.23"
+}

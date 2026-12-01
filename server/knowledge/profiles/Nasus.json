@@ -1,0 +1,90 @@
+{
+  "id": "Nasus",
+  "roles": [
+    "TOP"
+  ],
+  "archetypes": [
+    "JUGGERNAUT"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 1,
+    "mid": 3,
+    "late": 5
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 0,
+    "hardCC": 0,
+    "engage": 1,
+    "peel": 2,
+    "tankiness": 3,
+    "sustain": 2,
+    "splitpush": 3,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 6 (Fury of the Sands)",
+    "Around 200 Q stacks",
+    "Two items"
+  ],
+  "playstyle": "Scaling juggernaut who stacks Siphoning Strike all game and then dominates side lanes and fights with Wither and Fury of the Sands.",
+  "strengths": [
+    "Unlimited scaling from Q stacks",
+    "Wither cripples carries and duelists",
+    "Very strong side lane pressure late"
+  ],
+  "weaknesses": [
+    "Very weak early lane",
+    "No dash, easy to kite",
+    "Needs farm time to stack"
+  ],
+  "laning": {
+    "goal": "Survive lane, last hit as many minions as possible with Q and scale.",
+    "tradePattern": "Plays passively early and only trades with Siphoning Strike when the enemy walks up. After level 6, Wither and Fury of the Sands let him win extended fights."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Wither",
+      "why": "Huge slow and attack speed reduction. Do not try to run in a straight line or out-trade him while it is on you."
+    },
+    {
+      "slot": "R",
+      "name": "Fury of the Sands",
+      "why": "Grows him, adds damage and lowers his Q cooldown. Back off while it is active."
+    },
+    {
+      "slot": "Q",
+      "name": "Siphoning Strike",
+      "why": "Each kill with it permanently stacks. Deny him those last hits early."
+    }
+  ],
+  "tips": [
+    "Prioritize Q last hits over trading in lane.",
+    "Freeze near your tower to stack safely against aggressive lanes.",
+    "Use Wither on the enemy's main damage dealer in fights.",
+    "Split push with Fury of the Sands to force several enemies to answer."
+  ],
+  "counterTips": [
+    "Bully him early; he is one of the weakest champions in lane.",
+    "Zone him from minions to slow his stacking.",
+    "Kite him when Wither is down; he has no gap closer.",
+    "End the game early; he scales very well."
+  ],
+  "teamfight": "Late game frontline who Withers the enemy carry and pressures with stacked Q damage.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "KITING",
+    "POKE",
+    "LONG_RANGE"
+  ],
+  "reviewedPatch": "16.23"
+}

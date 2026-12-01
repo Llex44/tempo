@@ -1,0 +1,36 @@
+{
+  "id": "Brand",
+  "roles": ["UTILITY", "MIDDLE", "JUNGLE"],
+  "archetypes": ["BURST_MAGE", "BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 2, "poke": 2, "waveclear": 3, "mobility": 0, "hardCC": 2, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 0, "antiTank": 2, "objective": 1 },
+  "spikes": ["Level 3 (full combo stun)", "Level 6 (Pyroclasm)", "First item"],
+  "playstyle": "Damage-heavy mage who sets enemies ablaze and detonates his passive for huge area damage, punishing clumped teams.",
+  "strengths": ["Massive area damage", "%health passive detonation hurts tanks", "Strong waveclear and jungle clear"],
+  "weaknesses": ["No mobility", "Skillshot reliant", "Easy to dive or catch"],
+  "laning": {
+    "goal": "Poke with W and E, set up Q stuns on burning enemies and win all-ins with the passive detonation.",
+    "tradePattern": "Uses E or W to light a target, then Q for the stun. Stacks three Blaze marks for the explosion on all-ins."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Sear", "why": "Stuns only if the target is already burning. If you are on fire, dodge Q or hide behind minions." },
+    { "slot": "R", "name": "Pyroclasm", "why": "Bouncing fireball that bounces more between grouped enemies. Spread out when he has R up." }
+  ],
+  "tips": [
+    "Start trades with E or W so your Q stuns reliably.",
+    "Aim W at where enemies are going, not where they are.",
+    "In fights, use R when enemies are grouped and you can stack your passive on several targets.",
+    "Position behind your frontline, you have no escape."
+  ],
+  "counterTips": [
+    "Spread out against his R and passive detonation.",
+    "Dodge sideways from W, it has a long delay.",
+    "Dive him after he uses his combo, he has no escape.",
+    "Avoid standing in minion waves where E spreads from minions to you."
+  ],
+  "teamfight": "Area damage dealer who punishes grouped enemies with bouncing ultimates and passive explosions.",
+  "vulnerableTo": ["DIVE", "BURST", "HARD_CC", "MOBILITY"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "Quinn",
+  "roles": [
+    "TOP"
+  ],
+  "archetypes": [
+    "MARKSMAN",
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 1,
+    "waveclear": 1,
+    "mobility": 3,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 1,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 3,
+    "allIn": 2,
+    "roam": 3,
+    "antiTank": 0,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 2 (Vault into Harrier)",
+    "Level 6 (Behind Enemy Lines)",
+    "First item"
+  ],
+  "playstyle": "Ranged top laner who bullies melee champions, roams with Behind Enemy Lines and split pushes.",
+  "strengths": [
+    "Ranged harass against melee",
+    "Fast roams with Behind Enemy Lines",
+    "Vault knocks back divers"
+  ],
+  "weaknesses": [
+    "Squishy in lane",
+    "Falls off late",
+    "Weak into crowd control"
+  ],
+  "laning": {
+    "goal": "Bully melee champions, take plates and roam with Behind Enemy Lines.",
+    "tradePattern": "Uses Blinding Assault to blind and Vault to interrupt and knock back. Harrier marks deal bonus damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Vault",
+      "why": "Dash that interrupts and knocks back. Track its cooldown before engaging."
+    },
+    {
+      "slot": "Q",
+      "name": "Blinding Assault",
+      "why": "Area damage that also shrinks your vision. Expect follow-up attacks and do not chase her into fog while affected."
+    }
+  ],
+  "tips": [
+    "Attack Harrier-marked targets for bonus damage and speed, then step back out of melee range.",
+    "Save Vault to interrupt an enemy dash or channel and knock them away from you.",
+    "Use Behind Enemy Lines after shoving to roam bot or mid before your opponent reaches the wave.",
+    "Split push and take towers fast, then fly away before the enemy team arrives."
+  ],
+  "counterTips": [
+    "Pick a champion that can sustain or block her early harass, then outscale her.",
+    "Engage after Vault is used; it is her only disengage.",
+    "Ping when she flies out of lane and punish her by crashing waves under her tower.",
+    "Group late; she struggles in front-to-back teamfights."
+  ],
+  "teamfight": "Flanks and picks off squishy targets, then disengages with Vault.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "SCALING",
+    "BURST",
+    "DIVE"
+  ],
+  "reviewedPatch": "16.23"
+}

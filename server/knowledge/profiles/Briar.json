@@ -1,0 +1,37 @@
+{
+  "id": "Briar",
+  "roles": ["JUNGLE"],
+  "archetypes": ["DIVER", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 2 },
+  "traits": { "burst": 2, "dps": 3, "poke": 0, "waveclear": 2, "mobility": 2, "hardCC": 2, "engage": 3, "peel": 0, "tankiness": 1, "sustain": 3, "splitpush": 1, "allIn": 3, "roam": 2, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 3 (full clear and gank)", "Level 6 (Certain Death)", "First item"],
+  "playstyle": "All-in jungler who leaps on targets in Blood Frenzy, heals off bleed, and dives across the map with her global-range ultimate.",
+  "strengths": ["Huge healing in extended fights", "Long-range engage with R", "Strong early ganks with stun"],
+  "weaknesses": ["Loses control while in Frenzy", "Vulnerable to CC, kiting and anti-heal", "Falls off late"],
+  "laning": {
+    "goal": "Gank lanes early with Q stun and W frenzy, snowball through skirmishes and objectives.",
+    "tradePattern": "Q stuns and shreds armor, W frenzy for attack speed and chomp to heal. E charges to heal and knock enemies into walls."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Certain Death", "why": "Long-range skillshot that marks a target and sends her flying to it. Dodge the gemstone or hide behind a teammate, and stack CC for when she lands." },
+    { "slot": "W", "name": "Blood Frenzy", "why": "She automatically chases the nearest enemy. Kite her or step behind a tank to pull her frenzy onto them." },
+    { "slot": "E", "name": "Chilling Scream", "why": "Charged scream heals her and stuns against walls. Stay away from terrain when she charges it." }
+  ],
+  "tips": [
+    "Start ganks with Q to stun before frenzying, so the target cannot walk away.",
+    "Cancel frenzy with E if it is pulling you toward the wrong target.",
+    "Use R to find picks or flank, but only when your team can follow.",
+    "Your healing scales with missing health: commit to fights while low, not while full."
+  ],
+  "counterTips": [
+    "Buy anti-heal early. Her healing is her main strength.",
+    "Kite her in frenzy, she cannot choose her target.",
+    "Hold CC for when she lands with R; she has no escape.",
+    "Stay away from walls when she charges E."
+  ],
+  "teamfight": "Diver who leaps onto a backliner with R and fights to the death with frenzy and healing.",
+  "vulnerableTo": ["ANTI_HEAL", "HARD_CC", "KITING", "SCALING", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

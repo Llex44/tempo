@@ -1,0 +1,89 @@
+{
+  "id": "Ornn",
+  "roles": [
+    "TOP"
+  ],
+  "archetypes": [
+    "VANGUARD"
+  ],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 5
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 1,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 2,
+    "tankiness": 3,
+    "sustain": 1,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Call of the Forge God)",
+    "Masterwork item upgrades",
+    "Two items"
+  ],
+  "playstyle": "Tank who upgrades items for his team and engages with Searing Charge and Call of the Forge God.",
+  "strengths": [
+    "Upgrades items for his whole team late",
+    "Strong engage with Call of the Forge God",
+    "Brittle makes his crowd control deal extra damage"
+  ],
+  "weaknesses": [
+    "Low damage early",
+    "Slow without his dash",
+    "Weak into %max health damage"
+  ],
+  "laning": {
+    "goal": "Farm safely, build items from lane without recalling and scale into teamfights.",
+    "tradePattern": "Uses Volcanic Rupture to create a pillar, then Searing Charge into it for a knock-up. Bellows Breath makes him unstoppable and applies Brittle for bonus damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Searing Charge",
+      "why": "Dash that knocks up when it hits terrain or a pillar. Do not stand near walls or pillars."
+    },
+    {
+      "slot": "R",
+      "name": "Call of the Forge God",
+      "why": "Summons a ram that knocks up and he headbutts it back. Spread out and step out of its path."
+    },
+    {
+      "slot": "W",
+      "name": "Bellows Breath",
+      "why": "Makes him unstoppable and applies Brittle. Do not use crowd control on him while it is active."
+    }
+  ],
+  "tips": [
+    "Charge into a pillar or wall to knock up enemies.",
+    "Once your passive unlocks upgrades, keep your team's items upgraded; it is a large hidden power spike.",
+    "Use Bellows Breath to apply Brittle before crowd control for extra damage.",
+    "Engage with Call of the Forge God on as many enemies as possible."
+  ],
+  "counterTips": [
+    "Do not stand near walls or pillars; Searing Charge knocks you up.",
+    "Spread out in fights so his ultimate hits fewer targets.",
+    "Pick %max health damage and avoid long trades in front of a wall or pillar.",
+    "Pressure him early and deny him free farming; he scales into one of the strongest tanks late."
+  ],
+  "teamfight": "Engages with Call of the Forge God and Searing Charge, then soaks damage at the front.",
+  "vulnerableTo": [
+    "PERCENT_HP",
+    "EARLY_PRESSURE",
+    "KITING"
+  ],
+  "reviewedPatch": "16.23"
+}

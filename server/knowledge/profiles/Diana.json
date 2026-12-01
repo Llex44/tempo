@@ -1,0 +1,37 @@
+{
+  "id": "Diana",
+  "roles": ["JUNGLE", "MIDDLE"],
+  "archetypes": ["DIVER", "ASSASSIN"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 2, "poke": 1, "waveclear": 2, "mobility": 2, "hardCC": 1, "engage": 3, "peel": 0, "tankiness": 1, "sustain": 0, "splitpush": 0, "allIn": 3, "roam": 2, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (full clear)", "Level 6 (Moonfall)", "First item"],
+  "playstyle": "AP diver who marks targets with Crescent Strike, dashes to them and pulls groups together with Moonfall for heavy area burst.",
+  "strengths": ["Strong burst all-ins", "Moonfall pulls and slows a whole group", "Shield helps her survive dives"],
+  "weaknesses": ["Needs to land Q to double dash", "No escape once committed", "Hard CC stops her ultimate"],
+  "laning": {
+    "goal": "Farm and clear with Q, then all in at 6 or gank with Q into E.",
+    "tradePattern": "Q marks, E dashes to the marked target, then W shield and passive autos. All-ins add R to pull enemies in."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Crescent Strike", "why": "Arcing skillshot that marks for an E reset. Dodge it to deny her double dash." },
+    { "slot": "R", "name": "Moonfall", "why": "Pulls nearby enemies and deals more damage per champion hit. Spread out when she approaches." },
+    { "slot": "E", "name": "Lunar Rush", "why": "Her main dash. Without Q to reset it, it has a long cooldown." }
+  ],
+  "tips": [
+    "Land Q before E so you can dash twice in a fight.",
+    "Use W just before taking damage, the shield absorbs burst.",
+    "Look for R on several enemies in teamfights after their CC is used.",
+    "Gank with Q, E and passive auto speed rather than walking up."
+  ],
+  "counterTips": [
+    "Dodge Q, she cannot reset E without it.",
+    "Spread out to reduce Moonfall damage.",
+    "Hold CC for when she dashes in, she has no escape.",
+    "Ward entrances when she is in the jungle, her ganks are fast."
+  ],
+  "teamfight": "Diver who jumps into the enemy backline and pulls several targets together with her ultimate.",
+  "vulnerableTo": ["HARD_CC", "DISENGAGE", "KITING", "TANKS"],
+  "reviewedPatch": "16.23"
+}

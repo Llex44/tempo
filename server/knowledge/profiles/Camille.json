@@ -1,0 +1,37 @@
+{
+  "id": "Camille",
+  "roles": ["TOP"],
+  "archetypes": ["DIVER", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 2, "dps": 2, "poke": 1, "waveclear": 2, "mobility": 3, "hardCC": 2, "engage": 2, "peel": 0, "tankiness": 1, "sustain": 1, "splitpush": 3, "allIn": 3, "roam": 1, "antiTank": 3, "objective": 2 },
+  "spikes": ["Level 6 (The Hextech Ultimatum)", "First item", "Two items"],
+  "playstyle": "Split-pushing diver who wins duels with true damage Q and hooks off walls to stun and isolate a target with her ultimate.",
+  "strengths": ["Charged Q deals true damage and shreds tanks", "Hookshot engages over walls with a stun", "Ultimate traps one target away from help"],
+  "weaknesses": ["Weak early into ranged and poke lanes", "Engage depends on nearby walls", "Short trades are her limit before items"],
+  "laning": {
+    "goal": "Survive and farm early, reach first item, then split push and win side-lane duels.",
+    "tradePattern": "Auto, Q, then wait for the second Q to charge for true damage while kiting with the outer edge of W to slow and heal. All-ins start with E off a wall for the stun."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Hookshot", "why": "Grapple to a wall, then dash that stuns on hit. Stand away from walls when it is up, and punish her for its long cooldown when it is used to farm or fails." },
+    { "slot": "Q", "name": "Precision Protocol", "why": "The second cast deals true damage if she waits a moment. Trade right after the first Q or step out of range until the charged hit is gone." },
+    { "slot": "R", "name": "The Hextech Ultimatum", "why": "Leaps to a target and walls them in a zone they cannot leave. Your team can still enter, so teammates must collapse onto her rather than wait." }
+  ],
+  "tips": [
+    "Always delay your second Q until it is charged: the true damage is what wins your duels.",
+    "Hit the outer edge of W for the slow and heal, it decides short trades early.",
+    "Split push with E available, so you can hook over a wall when collapsed on.",
+    "In teamfights, R the enemy carry once their peel is used, not the closest target."
+  ],
+  "counterTips": [
+    "Trade in the window after her first Q, before the charged second cast is ready.",
+    "Stay away from walls when E is up, she needs terrain to engage on you.",
+    "Pressure her early with range or poke; she is weak until her first item.",
+    "When she ults your carry, collapse into the zone with your whole team instead of leaving them alone."
+  ],
+  "teamfight": "Flanking diver who hooks in from a wall, isolates a carry with her ultimate and kills them with true damage.",
+  "vulnerableTo": ["EARLY_PRESSURE", "HARD_CC", "LONG_RANGE", "POKE"],
+  "reviewedPatch": "16.23"
+}

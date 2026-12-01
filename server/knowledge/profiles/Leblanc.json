@@ -1,0 +1,37 @@
+{
+  "id": "Leblanc",
+  "roles": ["MIDDLE"],
+  "archetypes": ["ASSASSIN", "BURST_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 4, "mid": 4, "late": 2 },
+  "traits": { "burst": 3, "dps": 0, "poke": 2, "waveclear": 1, "mobility": 3, "hardCC": 2, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 2, "roam": 3, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 3 (Q+W combo)", "Level 6 (Mimic)", "First item"],
+  "playstyle": "Slippery burst mage who dashes in with Distortion, detonates Sigil of Malice, and returns to safety before you can answer.",
+  "strengths": ["Huge burst on squishy targets", "Distortion return makes trades nearly free", "Strong roams and picks with chains"],
+  "weaknesses": ["Falls off late against tanks", "Weak waveclear compared to other mages", "Punished hard when her combo misses"],
+  "laning": {
+    "goal": "Trade with Q and W, then return; push and roam to snowball side lanes before the late game.",
+    "tradePattern": "Q to mark, W dash in to detonate the sigil and return with W recast. Ethereal Chains roots if the target stays tethered."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Distortion", "why": "Dash in and return to the start pad within a few seconds. Punish her when she cannot return or the pad is gone." },
+    { "slot": "E", "name": "Ethereal Chains", "why": "Chain that roots if you stay tethered. Walk away to break it before it roots." },
+    { "slot": "P", "name": "Mirror Image", "why": "At low health she goes invisible and spawns a clone. The clone deals no damage, look for the real one." }
+  ],
+  "tips": [
+    "Q then W onto the target to detonate Sigil of Malice, then recast W to return before they can trade back.",
+    "Throw Ethereal Chains after the burst, or from fog, so the target has no time to walk out of the tether.",
+    "Push the wave before roaming; your burst turns side-lane 2v2s into kills.",
+    "Use Mimic to copy the spell that finishes the combo, often a second Sigil or Distortion."
+  ],
+  "counterTips": [
+    "Pick or build durability. Once she cannot one-shot you, she has little else to offer.",
+    "Hold your crowd control for when she dashes in so she cannot return to her pad.",
+    "Keep moving near minions so Ethereal Chains is harder to land, and walk away at once if it does.",
+    "Group with your team later in the game; she struggles to find isolated targets."
+  ],
+  "teamfight": "Picks off isolated squishy carries before fights and flanks to burst them.",
+  "vulnerableTo": ["TANKS", "HARD_CC", "SCALING"],
+  "reviewedPatch": "16.23"
+}

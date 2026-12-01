@@ -1,0 +1,88 @@
+{
+  "id": "Vayne",
+  "roles": [
+    "BOTTOM",
+    "TOP"
+  ],
+  "archetypes": [
+    "MARKSMAN",
+    "SKIRMISHER"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 3,
+    "late": 5
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 3,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 1,
+    "engage": 0,
+    "peel": 1,
+    "tankiness": 0,
+    "sustain": 1,
+    "splitpush": 2,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 3,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 6 (Final Hour)",
+    "Two items",
+    "Three items"
+  ],
+  "playstyle": "Late-game tank shredder who weaves Tumble and Silver Bolts true damage, staying alive with Condemn.",
+  "strengths": [
+    "True damage on every third hit",
+    "Tumble repositions and dodges",
+    "Condemn stuns divers against walls",
+    "Dominant late game"
+  ],
+  "weaknesses": [
+    "Short range for a marksman",
+    "Weak early laning",
+    "Fragile if caught by CC"
+  ],
+  "laning": {
+    "goal": "Farm safely, hit item spikes, and kite through fights with Tumble.",
+    "tradePattern": "Hits Silver Bolts on the third auto, uses Tumble to reset auto attacks and dodge skillshots, and Condemns an enemy into a wall for a stun."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Condemn",
+      "why": "Pushes you back and stuns you against a wall. Do not stand next to walls near her."
+    },
+    {
+      "slot": "R",
+      "name": "Final Hour",
+      "why": "Gives bonus AD and invisibility on Tumble. Watch for her disappearing in fights."
+    }
+  ],
+  "tips": [
+    "Weave autos with Tumble to hit Silver Bolts quickly.",
+    "Hold Condemn for divers instead of using it to poke.",
+    "Use Final Hour invisibility to dodge targeted abilities.",
+    "Give up contested waves early instead of trading into range advantage; every level and item closes the gap."
+  ],
+  "counterTips": [
+    "Bully her early. Her lane is weak and her range is short.",
+    "Do not stand near walls. Condemn can stun you.",
+    "Use hard CC. She cannot escape after being stunned.",
+    "Track her ultimate and use control wards to reveal her."
+  ],
+  "teamfight": "Late-game DPS who shreds tanks with Silver Bolts and kites with Tumble.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "LONG_RANGE",
+    "HARD_CC",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

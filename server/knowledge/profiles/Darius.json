@@ -1,0 +1,37 @@
+{
+  "id": "Darius",
+  "roles": ["TOP"],
+  "archetypes": ["JUGGERNAUT"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 5, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 3, "poke": 0, "waveclear": 2, "mobility": 0, "hardCC": 0, "engage": 1, "peel": 1, "tankiness": 2, "sustain": 2, "splitpush": 2, "allIn": 3, "roam": 0, "antiTank": 2, "objective": 1 },
+  "spikes": ["Level 1 (extended trades)", "Level 6 (execute)", "First item"],
+  "playstyle": "Lane bully who wins any extended melee trade by stacking his bleed to five and resetting his execute.",
+  "strengths": ["Wins almost every extended 1v1 early", "Execute resets snowball teamfights", "Heals off the outer edge of Q"],
+  "weaknesses": ["No dash or hard gap close", "Kited easily once his pull and Ghost are down", "Weak when behind and against ranged poke"],
+  "laning": {
+    "goal": "Force long trades, build a lead and freeze near his tower so the opponent has to walk up.",
+    "tradePattern": "Auto, W auto-reset, pull with E if the enemy backs off, then land the outer ring of Q. Five bleed stacks give a big AD steroid and make his ultimate lethal."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Apprehend", "why": "His only way to start a trade on someone outside melee range. Long cooldown early; when it is down he cannot force a fight." },
+    { "slot": "Q", "name": "Decimate", "why": "Outer edge deals heavy damage and heals him. Standing inside the ring (hugging him) or far outside it avoids both." },
+    { "slot": "R", "name": "Noxian Guillotine", "why": "True damage execute that scales with bleed stacks and resets on kill. Do not fight him at low health with stacks on you." }
+  ],
+  "tips": [
+    "Keep trades long: you win at four to five bleed stacks, not on the first hit.",
+    "Hold E until the enemy uses their dash, then pull them back.",
+    "Freeze the wave on your side. With no escape for them, a long lane is a death sentence.",
+    "In fights, do not walk at the backline first. Stack bleed on whoever is closest and reset."
+  ],
+  "counterTips": [
+    "Short trades only. Back off before he reaches three bleed stacks and never let him reach five.",
+    "Track his E (Apprehend). When it is down he cannot reach you, so that is your window to trade.",
+    "Step inside his Q ring or dash out of it. Only the outer edge hurts and heals.",
+    "He has no escape. Keep the wave near your tower and call your jungler when he pushes."
+  ],
+  "teamfight": "Front-to-back brawler who stacks bleed on the nearest targets and chains ultimate resets once fights get messy.",
+  "vulnerableTo": ["KITING", "LONG_RANGE", "POKE", "HARD_CC", "SCALING"],
+  "reviewedPatch": "16.23"
+}

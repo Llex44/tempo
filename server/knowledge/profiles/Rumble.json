@@ -1,0 +1,37 @@
+{
+  "id": "Rumble",
+  "roles": ["TOP", "MIDDLE"],
+  "archetypes": ["BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 3, "poke": 1, "waveclear": 2, "mobility": 0, "hardCC": 0, "engage": 1, "peel": 1, "tankiness": 1, "sustain": 0, "splitpush": 1, "allIn": 2, "roam": 1, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (Danger Zone trades)", "Level 6 (The Equalizer)", "First item"],
+  "playstyle": "Short-range battle mage who manages heat to deal constant damage and zones teams with one of the best teamfight ultimates.",
+  "strengths": ["Strong sustained damage in lane", "Huge teamfight ultimate", "Good waveclear and zone control"],
+  "weaknesses": ["Short range, kited by long range champions", "Overheating silences him", "No mobility"],
+  "laning": {
+    "goal": "Stay in Danger Zone (50 to 100 heat) for trades, push waves and bully the enemy with Flamespitter.",
+    "tradePattern": "Flamespitter for sustained damage, Scrap Shield to absorb damage and Electro Harpoon to slow and finish. He fights hardest when heat is high but avoids overheating."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Flamespitter", "why": "Cone of fire that follows him. Avoid standing in front of him for long, step away or around." },
+    { "slot": "R", "name": "The Equalizer", "why": "Line of fire that burns and slows. Walk out of it quickly; staying in it in a fight is often lethal." },
+    { "slot": "P", "name": "Junkyard Titan", "why": "At 50 heat his abilities get stronger, at 100 he overheats and is silenced. Trade when he is overheated." }
+  ],
+  "tips": [
+    "Stay in Danger Zone (50 to 100 heat) for trades. Manage heat with W and E to avoid overheating.",
+    "Use E harpoons to slow and keep targets in your Q.",
+    "Aim your ultimate along chokepoints or the enemy's retreat path. It decides most fights.",
+    "Push waves with Q and look to help your jungler at dragons or grubs."
+  ],
+  "counterTips": [
+    "Stay out of his Flamespitter cone. Range or sidestepping his Q wins trades.",
+    "Trade back when he overheats. He is silenced and vulnerable.",
+    "Walk out of his ultimate quickly; it deals most damage over time.",
+    "Long range champions can poke him without letting him get close."
+  ],
+  "teamfight": "Zones choke points with his ultimate and burns grouped enemies with Flamespitter from the front line.",
+  "vulnerableTo": ["LONG_RANGE", "POKE", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

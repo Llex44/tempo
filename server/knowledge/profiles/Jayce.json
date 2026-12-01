@@ -1,0 +1,36 @@
+{
+  "id": "Jayce",
+  "roles": ["TOP", "MIDDLE"],
+  "archetypes": ["SKIRMISHER", "SPECIALIST"],
+  "damageType": "AD",
+  "range": "LONG",
+  "power": { "early": 5, "mid": 4, "late": 2 },
+  "traits": { "burst": 3, "dps": 2, "poke": 3, "waveclear": 2, "mobility": 2, "hardCC": 1, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 2, "allIn": 2, "roam": 1, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 1 (stance swap)", "First item", "Two items"],
+  "playstyle": "Two-form lane bully who pokes with gated Shock Blast from long range and swaps to hammer to finish targets or knock divers away.",
+  "strengths": ["Long-range gated poke wins lanes", "Six abilities from level 1 with stance swap", "Thundering Blow peels and finishes kills"],
+  "weaknesses": ["Falls off late and in long fights", "Mana-hungry, punished when out of mana", "Low sustained damage into tanks"],
+  "laning": {
+    "goal": "Poke the opponent below half with gated Q, deny farm and plates, and convert the lead before teams scale.",
+    "tradePattern": "Cannon form lays Acceleration Gate and fires Shock Blast through it. When the target is low he swaps to hammer: To the Skies! to jump in, Lightning Field, and Thundering Blow to finish."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Shock Blast", "why": "Fired through his gate it becomes a fast, long-range poke. Stand behind minions to block it and move sideways when you see the gate go down." },
+    { "slot": "E", "name": "Thundering Blow", "why": "Hammer knockback that can push you away from a kill or into his tower. Respect it before diving him." }
+  ],
+  "tips": [
+    "Lay the gate first and fire Shock Blast through it; that poke is how you win lane.",
+    "Hit minions in hammer stance to restore mana from Lightning Field's passive before swapping back.",
+    "Close the game early. Turn poke into plates, dragons and Herald before teams scale past you.",
+    "Save Thundering Blow to knock divers off your carries or to finish a kill."
+  ],
+  "counterTips": [
+    "Stand behind minions. Shock Blast detonates on the first unit hit.",
+    "All-in him when he swaps to hammer and misses, or when he is low on mana.",
+    "Pick sustain or a champion who can all-in through the poke, and trade while Shock Blast is on cooldown.",
+    "Stall the game and scale. He loses impact the longer it goes."
+  ],
+  "teamfight": "Pokes the enemy team from long range before the fight, then swaps to hammer to finish low targets or peel divers.",
+  "vulnerableTo": ["ALL_IN", "SCALING", "TANKS", "DIVE"],
+  "reviewedPatch": "16.23"
+}

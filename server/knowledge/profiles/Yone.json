@@ -1,0 +1,92 @@
+{
+  "id": "Yone",
+  "roles": [
+    "MIDDLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "SKIRMISHER",
+    "ASSASSIN"
+  ],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 3,
+    "mobility": 3,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 0,
+    "tankiness": 1,
+    "sustain": 0,
+    "splitpush": 2,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (Q, W, E)",
+    "Level 6 (Fate Sealed)",
+    "First item (crit)"
+  ],
+  "playstyle": "Mixed-damage skirmisher who commits with Soul Unbound, stacks Mortal Steel into a knockup dash, and snaps back to safety after the trade.",
+  "strengths": [
+    "Mixed physical and magic damage is hard to itemize against",
+    "Soul Unbound returns him to safety and repeats damage",
+    "Fate Sealed is a long-range team knockup"
+  ],
+  "weaknesses": [
+    "Fragile when CC lands during his spirit form",
+    "Weak early against ranged lanes",
+    "Predictable return point"
+  ],
+  "laning": {
+    "goal": "Survive the early lane, trade with Soul Unbound and stacked Q, then snowball through skirmishes and side lanes.",
+    "tradePattern": "Enters Soul Unbound, dashes in with the stacked Q knockup and Spirit Cleave shield, then returns to his body while part of the damage repeats as true damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Soul Unbound",
+      "why": "He returns to where his body stands. Stand near the body or CC him there to punish the return."
+    },
+    {
+      "slot": "Q",
+      "name": "Mortal Steel",
+      "why": "Third stack dashes and knocks up. When his blade glows, give him space."
+    },
+    {
+      "slot": "R",
+      "name": "Fate Sealed",
+      "why": "Long line blink that knocks up and pulls. Do not stand in a line with teammates."
+    }
+  ],
+  "tips": [
+    "Use Soul Unbound to commit to an aggressive trade, then let it snap you back.",
+    "Stack Mortal Steel on minions before trading so you open with the knockup dash.",
+    "Use Spirit Cleave late in the trade for the shield when you take the most damage.",
+    "Aim Fate Sealed at the backline through the frontline to catch multiple targets."
+  ],
+  "counterTips": [
+    "Stand near his body during Soul Unbound and punish the return with CC.",
+    "Ranged lanes should poke him early before he has items and levels.",
+    "Spread out so Fate Sealed only hits one target.",
+    "Trade when Spirit Cleave is down. It is his main shield."
+  ],
+  "teamfight": "Engage skirmisher who opens with Fate Sealed or flanks, then returns to safety with Soul Unbound.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "BURST",
+    "EARLY_PRESSURE",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "Twitch",
+  "roles": [
+    "BOTTOM",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "MARKSMAN",
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 3,
+    "late": 5
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 2,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 6 (Spray and Pray)",
+    "Two items",
+    "Three items"
+  ],
+  "playstyle": "Stealth marksman who sneaks into fights with Ambush and sprays the whole enemy team from long range with his ultimate.",
+  "strengths": [
+    "Camouflage lets him flank unseen",
+    "Ultimate pierces through the whole team",
+    "Contaminate burst on venom stacks",
+    "Elite late-game damage"
+  ],
+  "weaknesses": [
+    "Weak early laning",
+    "Immobile when caught",
+    "Relies on positioning after stealth"
+  ],
+  "laning": {
+    "goal": "Survive lane, farm safely, and use Ambush to roam or set up surprise kills on a low enemy.",
+    "tradePattern": "Stacks Deadly Venom with auto-attacks, then cashes out with Contaminate. Ambush lets him walk up unseen for a burst of attack speed."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Ambush",
+      "why": "Makes him camouflaged for a surprise flank. Control wards and sweepers reveal him."
+    },
+    {
+      "slot": "R",
+      "name": "Spray and Pray",
+      "why": "Gives extra range and makes attacks pierce. Do not stand in a line behind your frontline when he ults."
+    }
+  ],
+  "tips": [
+    "Use Ambush to approach from the side, not straight through the front of the fight.",
+    "Build Venom stacks before using Contaminate. It scales with stacks.",
+    "Stand behind your frontline during your ultimate and let the pierce hit multiple targets.",
+    "Use Venom Cask for slow and stacks before an all-in."
+  ],
+  "counterTips": [
+    "Bully him early. His lane is weak and he has no dash.",
+    "Use control wards and sweepers around the bot lane to catch his Ambush.",
+    "Do not stand in a line during his ultimate, as it pierces.",
+    "Collapse onto him once he reveals himself. He is fragile."
+  ],
+  "teamfight": "Flanking hypercarry who opens from stealth and shreds everyone lined up with Spray and Pray.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "DIVE",
+    "BURST",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

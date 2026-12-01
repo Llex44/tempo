@@ -1,0 +1,37 @@
+{
+  "id": "Braum",
+  "roles": ["UTILITY"],
+  "archetypes": ["WARDEN"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 3, "late": 3 },
+  "traits": { "burst": 0, "dps": 0, "poke": 1, "waveclear": 0, "mobility": 1, "hardCC": 2, "engage": 1, "peel": 3, "tankiness": 3, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (Q into passive stun)", "Level 6 (Glacial Fissure)", "First tank item"],
+  "playstyle": "Protective support who stuns with passive stacks, blocks projectiles with his shield and knocks up lines of enemies with his ultimate.",
+  "strengths": ["Shield blocks projectiles and dangerous ultimates", "Passive stun with his ADC's autos", "Strong peel against divers"],
+  "weaknesses": ["Limited engage", "Low damage", "Struggles against area and non-projectile damage"],
+  "laning": {
+    "goal": "Land Q and stack his passive with his ADC for stuns, and protect his carry from all-ins.",
+    "tradePattern": "Q then autos with his ADC to stack Concussive Blows to four for a stun. W to an ally and E to block poke."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Unbreakable", "why": "Blocks the first projectile and reduces the rest. Do not fire key projectile ultimates or skillshots into it." },
+    { "slot": "P", "name": "Concussive Blows", "why": "Four stacks stun. If his Q lands, back away from his ADC before the stack completes." },
+    { "slot": "R", "name": "Glacial Fissure", "why": "Line knock-up and slow zone. Avoid lining up behind each other in front of him." }
+  ],
+  "tips": [
+    "Land Q and let your ADC auto to stack passive, then add your own autos to stun.",
+    "Use W to jump to an ally and E to block the next big projectile.",
+    "Use R as peel to knock up divers rather than to start fights.",
+    "In lane, trade as a duo: your passive is much stronger with your carry's autos."
+  ],
+  "counterTips": [
+    "Do not fire projectile ultimates into his shield, wait for E to be used.",
+    "Use area damage and non-projectile abilities, his shield only blocks projectiles.",
+    "Avoid Q: if it lands, back off before the passive stacks to a stun.",
+    "Flank around his team instead of going through him."
+  ],
+  "teamfight": "Peel tank who blocks projectiles for his carries and knocks up divers with his ultimate.",
+  "vulnerableTo": ["POKE", "SCALING", "TANKS", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

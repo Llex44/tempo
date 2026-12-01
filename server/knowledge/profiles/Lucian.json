@@ -1,0 +1,92 @@
+{
+  "id": "Lucian",
+  "roles": [
+    "BOTTOM",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "MARKSMAN",
+    "SKIRMISHER"
+  ],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 2 (Q and E double shot burst)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Short range, mobile marksman who weaves abilities between double-shot attacks to win early trades and snowball the lane.",
+  "strengths": [
+    "Very strong early burst with passive double shots",
+    "Relentless Pursuit dash is short cooldown",
+    "Pairs well with aggressive supports"
+  ],
+  "weaknesses": [
+    "Short attack range for a marksman",
+    "Falls off against hypercarries late",
+    "Struggles to deal with tanks"
+  ],
+  "laning": {
+    "goal": "Bully the lane with his support, take plates and build a lead before marksmen with more range scale.",
+    "tradePattern": "Uses each ability to empower his next attack into a double shot. Q through a minion, E forward to attack, W for movement speed, weaving autos between each spell for burst."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Relentless Pursuit",
+      "why": "His dash. Its cooldown drops with each passive proc, so he can dash often while trading. Track it before you engage on him."
+    },
+    {
+      "slot": "Q",
+      "name": "Piercing Light",
+      "why": "Extends through a unit to hit you behind it. Standing behind a minion he can target is not safe."
+    },
+    {
+      "slot": "R",
+      "name": "The Culling",
+      "why": "Fires a stream of shots in a line. Step out of the line sideways rather than straight back."
+    }
+  ],
+  "tips": [
+    "Always weave an attack between abilities; most of your damage is the passive double shot.",
+    "Pair with a support who can lock targets down so your burst lands in full.",
+    "Use E to reset auto attack timing and to dodge skillshots, not only to engage.",
+    "Take your lead into early objectives; a long game favors longer range carries."
+  ],
+  "counterTips": [
+    "Pick range to outtrade him; he must walk up to hit you.",
+    "Do not stand in line with a minion he can Q through.",
+    "Punish him after he uses E aggressively, since it is his only escape.",
+    "Scale safely. If the game goes long, his damage drops off relative to yours."
+  ],
+  "teamfight": "Mobile skirmisher who dashes in and out to burst targets on the edge of the fight.",
+  "vulnerableTo": [
+    "SCALING",
+    "HARD_CC",
+    "LONG_RANGE",
+    "TANKS"
+  ],
+  "reviewedPatch": "16.23"
+}

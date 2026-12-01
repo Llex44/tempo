@@ -1,0 +1,91 @@
+{
+  "id": "Zed",
+  "roles": [
+    "MIDDLE",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 1,
+    "poke": 2,
+    "waveclear": 2,
+    "mobility": 3,
+    "hardCC": 0,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 2,
+    "allIn": 3,
+    "roam": 2,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (W, E, Q poke)",
+    "Level 6 (Death Mark)",
+    "First item"
+  ],
+  "playstyle": "Energy-based shadow assassin who pokes with doubled Razor Shuriken and kills a squishy target outright with Death Mark.",
+  "strengths": [
+    "Huge burst on squishy targets",
+    "Living Shadow gives poke angles and an escape swap",
+    "Death Mark makes him untargetable on cast"
+  ],
+  "weaknesses": [
+    "Little to offer when behind or against tanks",
+    "Shut down by armor and stasis effects",
+    "Weak once Living Shadow is down"
+  ],
+  "laning": {
+    "goal": "Poke with shadow Razor Shuriken until the enemy is low enough to kill with Death Mark at six, then roam side lanes.",
+    "tradePattern": "Places Living Shadow, then fires Razor Shuriken from both for double damage and slows with Shadow Slash. All-ins start with Death Mark, the full combo, and a swap back to the shadow."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Living Shadow",
+      "why": "His poke, mobility and escape all come from it (around 20 seconds early). Trade hard or gank when it is on cooldown."
+    },
+    {
+      "slot": "R",
+      "name": "Death Mark",
+      "why": "Marks you and detonates after a few seconds based on damage he dealt. Use stasis, a shield or a heal right before it pops."
+    },
+    {
+      "slot": "Q",
+      "name": "Razor Shuriken",
+      "why": "Fired from both Zed and the shadow. Stand so the two lines cannot cross on you, behind minions where possible."
+    }
+  ],
+  "tips": [
+    "Place the shadow at an angle so both Razor Shuriken pass through the enemy.",
+    "Keep the W recast up after an all-in so you can swap back to safety.",
+    "Check for stasis and armor before committing Death Mark. If they have both, look for a different target.",
+    "Shove and roam after six. Side lanes with no flash are easy kills."
+  ],
+  "counterTips": [
+    "Trade or call your jungler when Living Shadow is down; he has no escape without it.",
+    "An early stasis item and armor make his all-in much weaker.",
+    "Stay behind your minions so the double Razor Shuriken hits them first.",
+    "Use your defensive spell just before Death Mark detonates, not when it lands."
+  ],
+  "teamfight": "Flanking assassin who waits for key CC to be used, then deletes one squishy carry with Death Mark.",
+  "vulnerableTo": [
+    "TANKS",
+    "HARD_CC",
+    "SCALING",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "Zaahen",
+  "roles": [
+    "TOP"
+  ],
+  "archetypes": [
+    "JUGGERNAUT",
+    "DIVER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 2,
+    "splitpush": 2,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (Q, W, E)",
+    "Level 6 (Grim Deliverance)",
+    "Full Determination stacks (revive)"
+  ],
+  "playstyle": "Darkin bruiser who stacks Determination by hitting champions, gaining AD and a revive once fully stacked.",
+  "strengths": [
+    "Revive from his passive at full stacks",
+    "Dreaded Return pulls enemies into him",
+    "Self-healing on Q and ultimate"
+  ],
+  "weaknesses": [
+    "Needs to stack passive through extended fights",
+    "Melee with one dash",
+    "Can be kited when E and W are down"
+  ],
+  "laning": {
+    "goal": "Win extended trades by building Determination stacks, and fight when the revive is ready.",
+    "tradePattern": "Opens with Aureate Rush or a Dreaded Return pull, then uses the double slash of The Darkin Glaive to heal and recasts for a knockup."
+  },
+  "keyAbilities": [
+    {
+      "slot": "P",
+      "name": "Cultivation of War",
+      "why": "At full Determination he gains AD and can revive. Avoid long fights that let him reach full stacks, or bait the revive first."
+    },
+    {
+      "slot": "W",
+      "name": "Dreaded Return",
+      "why": "Stab that pulls enemies toward him. Sidestep it to avoid being dragged into his combo."
+    },
+    {
+      "slot": "R",
+      "name": "Grim Deliverance",
+      "why": "Leaps up and stabs down, dealing damage and healing him. Bring anti-heal for long fights."
+    }
+  ],
+  "tips": [
+    "Hit champions with attacks and abilities to build Determination before committing.",
+    "Fight when you have full stacks; the revive lets you take risks.",
+    "Use Dreaded Return to pull enemies into your Q recast knockup.",
+    "Save Aureate Rush to follow escapes or reposition in a trade."
+  ],
+  "counterTips": [
+    "Trade short so he cannot build Determination stacks.",
+    "Sidestep Dreaded Return. Without the pull he has to walk to you.",
+    "Bring anti-heal; his Q and ultimate heal him.",
+    "Make him revive first, then commit once it is used."
+  ],
+  "teamfight": "Frontline bruiser who pulls enemies into his team and uses his revive to stay in long fights.",
+  "vulnerableTo": [
+    "KITING",
+    "ANTI_HEAL",
+    "POKE",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

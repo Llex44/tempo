@@ -1,0 +1,92 @@
+{
+  "id": "Maokai",
+  "roles": [
+    "UTILITY",
+    "TOP",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "WARDEN",
+    "VANGUARD"
+  ],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 0,
+    "poke": 2,
+    "waveclear": 1,
+    "mobility": 1,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 3,
+    "tankiness": 3,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 2 (W into Q)",
+    "Level 6 (Nature's Grasp)",
+    "First tank item"
+  ],
+  "playstyle": "Durable tree who zones with saplings, roots with Twisted Advance and controls fights with a slow-moving wall of roots.",
+  "strengths": [
+    "Point-click root that is hard to avoid",
+    "Huge area control from Nature's Grasp",
+    "Very tanky with healing from his passive"
+  ],
+  "weaknesses": [
+    "Low damage of his own",
+    "Shredded by %max health damage",
+    "Slow, predictable engage once W is used"
+  ],
+  "laning": {
+    "goal": "Control bushes with saplings, root enemies with W and set up kills for his carry or jungler.",
+    "tradePattern": "Places Sapling Toss in bushes to zone and poke, then commits with Twisted Advance into Bramble Smash to knock the target back toward his team. His passive heals him off empowered attacks."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Twisted Advance",
+      "why": "Point-click dash and root. Assume you are rooted if you are in its range and he walks toward you."
+    },
+    {
+      "slot": "R",
+      "name": "Nature's Grasp",
+      "why": "Wide wall of vines that roots longer the farther it travels. Do not run in a straight line away from it; step around the edge or use a dash early."
+    },
+    {
+      "slot": "E",
+      "name": "Sapling Toss",
+      "why": "Saplings hide in bushes and deal more damage there. Clear them before walking through or use a control ward."
+    }
+  ],
+  "tips": [
+    "Toss saplings into bushes before fights to zone and reveal enemies.",
+    "Use W then Q to knock a target back toward your team.",
+    "Cast Nature's Grasp from far away so the root lasts longer.",
+    "Stay in front of your team and absorb damage; your passive keeps you healthy."
+  ],
+  "counterTips": [
+    "Stay out of his W range when he walks toward you, since it is point-click.",
+    "Use %max health or true damage to shred him in long fights.",
+    "Clear saplings in bushes before walking through them.",
+    "Dodge Nature's Grasp by moving sideways rather than straight away from it."
+  ],
+  "teamfight": "Zone controller and engager who roots key targets with W and slows the enemy team with Nature's Grasp.",
+  "vulnerableTo": [
+    "PERCENT_HP",
+    "DISENGAGE",
+    "KITING"
+  ],
+  "reviewedPatch": "16.23"
+}

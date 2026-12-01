@@ -1,0 +1,36 @@
+{
+  "id": "Fiddlesticks",
+  "roles": ["JUNGLE", "UTILITY"],
+  "archetypes": ["SPECIALIST", "CONTROL_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 3, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 1, "hardCC": 2, "engage": 3, "peel": 1, "tankiness": 0, "sustain": 2, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 6 (Crowstorm)", "First item", "Two items"],
+  "playstyle": "Fear-based jungler who channels Crowstorm from fog to land in the enemy team and wipes them with fear and area drain damage.",
+  "strengths": ["Crowstorm is a huge teamfight engage", "Effigies and passive confuse enemy vision", "W drains health in long fights"],
+  "weaknesses": ["Weak early skirmishes", "Very squishy once revealed", "Crowstorm channel can be interrupted"],
+  "laning": {
+    "goal": "Clear safely early, then use level 6 Crowstorm from fog to start fights.",
+    "tradePattern": "Q fears from behind or after damage, E silences and slows, W drains health. Ultimate from fog on several targets."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Crowstorm", "why": "Channel then blink into a damaging storm. Watch for it near objectives; interrupt the channel with CC or stay spread out." },
+    { "slot": "Q", "name": "Terrify", "why": "Fear that lasts longer if he hits you after taking damage. Respect it when he is close." }
+  ],
+  "tips": [
+    "Use R from fog or brush where the enemy cannot see the channel.",
+    "Combo Q and E after R to lock the enemy in the storm.",
+    "Place passive effigies to bait enemies and hide your position.",
+    "Stay behind your team early in fights; you are squishy once revealed."
+  ],
+  "counterTips": [
+    "Ward around objectives so you can spot his R channel.",
+    "Keep CC for after he blinks in to stop his W drain.",
+    "Invade him early, he is weak at skirmishes.",
+    "Spread out near choke points so Crowstorm cannot hit everyone."
+  ],
+  "teamfight": "Fog engage specialist who blinks into the enemy team with Crowstorm and fears targets into his team.",
+  "vulnerableTo": ["EARLY_PRESSURE", "HARD_CC", "BURST", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

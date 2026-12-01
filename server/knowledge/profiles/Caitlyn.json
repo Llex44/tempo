@@ -1,0 +1,36 @@
+{
+  "id": "Caitlyn",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN"],
+  "damageType": "AD",
+  "range": "LONG",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 3, "poke": 3, "waveclear": 2, "mobility": 1, "hardCC": 1, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 0, "antiTank": 1, "objective": 3 },
+  "spikes": ["Level 1 (range advantage)", "First item", "Two items"],
+  "playstyle": "Long-range lane bully who outranges almost every marksman and uses traps and headshots to siege and win lane.",
+  "strengths": ["Longest auto range among marksmen", "Traps and nets for zoning and escape", "Fast tower taking"],
+  "weaknesses": ["Low scaling compared to hyper carries", "Struggles when dove", "Squishy with only E as escape"],
+  "laning": {
+    "goal": "Win lane through range, zone with traps and shove for plates.",
+    "tradePattern": "Autos from max range, headshots enemies standing in brush or traps. Combos E into Q for burst."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Yordle Snap Trap", "why": "Traps root and give her a free headshot. Step around them or walk on them only when she is not in range." },
+    { "slot": "E", "name": "90 Caliber Net", "why": "Her only escape with a long cooldown early. Dive her when it is down." }
+  ],
+  "tips": [
+    "Use your range: autos every time an enemy steps forward to last hit.",
+    "Place traps in brush and chokes to zone and to set up headshots.",
+    "Shove and take plates and towers: your early lead comes from structures.",
+    "Combo E, Q and a headshot for burst trades, it is your strongest short trade."
+  ],
+  "counterTips": [
+    "Pick a lane that can survive early and outscale her or all in with engage.",
+    "Avoid walking into traps and brush where headshots charge.",
+    "Engage when her E is down, she cannot escape.",
+    "Dive her later in the game; she falls off when focused."
+  ],
+  "teamfight": "Backline carry who sieges with range and traps, kiting from the edge of fights.",
+  "vulnerableTo": ["DIVE", "ALL_IN", "HARD_CC", "SCALING"],
+  "reviewedPatch": "16.23"
+}

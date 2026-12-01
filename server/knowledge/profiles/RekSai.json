@@ -1,0 +1,37 @@
+{
+  "id": "RekSai",
+  "roles": ["JUNGLE"],
+  "archetypes": ["SKIRMISHER", "DIVER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 5, "mid": 3, "late": 2 },
+  "traits": { "burst": 2, "dps": 2, "poke": 0, "waveclear": 1, "mobility": 3, "hardCC": 2, "engage": 2, "peel": 0, "tankiness": 1, "sustain": 1, "splitpush": 0, "allIn": 3, "roam": 3, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (fast ganks)", "Level 6 (Void Rush)", "First item"],
+  "playstyle": "Aggressive early jungler who tunnels across the map, ganks with a knock-up and snowballs skirmishes before the enemy scales.",
+  "strengths": ["Very strong early duels and ganks", "Tunnels give unmatched map mobility", "Untargetable ultimate finishes low targets"],
+  "weaknesses": ["Falls off if she does not snowball", "Easily locked down in teamfights", "Limited utility when behind"],
+  "laning": {
+    "goal": "Invade or gank early, set up tunnels toward the lanes she plays around, and convert leads into objectives.",
+    "tradePattern": "Burrows to approach unseen, un-burrows for the knock-up, then uses Queen's Wrath and Furious Bite at full Fury for true damage. Void Rush finishes fleeing targets."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Burrow / Un-burrow", "why": "Un-burrowing knocks up everyone nearby. When she is burrowed near you, keep a dash for after the knock-up, not before it." },
+    { "slot": "E", "name": "Furious Bite / Tunnel", "why": "Tunnels let her re-gank and escape quickly. Stand on tunnel entrances to destroy them when it is safe." },
+    { "slot": "R", "name": "Void Rush", "why": "Untargetable lunge to a marked target, dealing damage based on their health. Do not run through fog at low health after she has hit you." }
+  ],
+  "tips": [
+    "Look for early invades and level 3 ganks. Your duel strength peaks before items scale the enemy.",
+    "Place tunnels between camps and lanes so you can gank the same lane several times.",
+    "Hit Furious Bite at full Fury for true damage. Keep Fury up by attacking before you commit.",
+    "Save Void Rush to finish targets or to dodge key abilities while untargetable."
+  ],
+  "counterTips": [
+    "Ward river and around your lane. She can arrive from tunnels with no sound or warning.",
+    "Group with your laners early. She wins small fights fast, but struggles against numbers.",
+    "Destroy her tunnels when you are safe by standing on the entrances.",
+    "If she falls behind early, drag the game out. Her late game damage and utility are low."
+  ],
+  "teamfight": "Dives a priority target with her knock-up and Void Rush, best used to pick off isolated enemies rather than front-line fights.",
+  "vulnerableTo": ["SCALING", "HARD_CC", "KITING", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

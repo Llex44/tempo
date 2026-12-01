@@ -1,0 +1,93 @@
+{
+  "id": "Morgana",
+  "roles": [
+    "UTILITY",
+    "MIDDLE",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "CATCHER",
+    "CONTROL_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 3,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 1,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 3,
+    "engage": 1,
+    "peel": 3,
+    "tankiness": 1,
+    "sustain": 1,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 2 (Q into W)",
+    "Level 6 (Soul Shackles)",
+    "First item"
+  ],
+  "playstyle": "Catcher who roots enemies with long Dark Binding and makes allies immune to crowd control with Black Shield.",
+  "strengths": [
+    "Very long root from Dark Binding",
+    "Black Shield negates enemy crowd control",
+    "Strong pick potential"
+  ],
+  "weaknesses": [
+    "Immobile and squishy",
+    "Low damage if Dark Binding misses",
+    "Weak into long range poke"
+  ],
+  "laning": {
+    "goal": "Land Dark Binding to set up kills and protect her carry with Black Shield.",
+    "tradePattern": "Pokes with Tormented Shadow, roots with Dark Binding, then follows up with W and her carry. Black Shield blocks enemy engage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Dark Binding",
+      "why": "Very long root. Dodge it by moving sideways; she cannot set up kills without it."
+    },
+    {
+      "slot": "E",
+      "name": "Black Shield",
+      "why": "Makes an ally immune to crowd control. Wait for it to pop or switch targets before using your engage."
+    },
+    {
+      "slot": "R",
+      "name": "Soul Shackles",
+      "why": "Tethers to nearby enemies and stuns if they stay close. Walk out of range to break the tether."
+    }
+  ],
+  "tips": [
+    "Use Black Shield on the ally the enemy is about to crowd control.",
+    "Throw Dark Binding from fog or behind allies for better angles.",
+    "Flash into the enemy team with Soul Shackles and use a stasis or Black Shield on yourself to survive the tether.",
+    "Use Tormented Shadow to clear waves and poke."
+  ],
+  "counterTips": [
+    "Dodge Dark Binding by moving sideways; it is her only real threat.",
+    "Wait for Black Shield to pop before using your crowd control.",
+    "Walk out of Soul Shackles range to break the tether before the stun.",
+    "Pick a long range champion to poke her out."
+  ],
+  "teamfight": "Catcher and peeler who roots key targets and protects allies from crowd control with Black Shield.",
+  "vulnerableTo": [
+    "LONG_RANGE",
+    "POKE",
+    "DIVE",
+    "MOBILITY"
+  ],
+  "reviewedPatch": "16.23"
+}

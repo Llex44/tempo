@@ -1,0 +1,36 @@
+{
+  "id": "Ahri",
+  "roles": ["MIDDLE"],
+  "archetypes": ["BURST_MAGE", "ASSASSIN"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 2, "waveclear": 2, "mobility": 3, "hardCC": 2, "engage": 1, "peel": 1, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 2, "roam": 3, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 6 (three dashes)", "First item (one-shot squishies off Charm)"],
+  "playstyle": "Safe, mobile pick mage who pushes the wave, roams, and deletes anyone caught by Charm.",
+  "strengths": ["Very safe with three ultimate dashes", "Charm starts picks from range", "Strong roams after shoving the wave"],
+  "weaknesses": ["Damage depends on landing Charm", "Low kill threat before level 6", "Struggles to kill tanks"],
+  "laning": {
+    "goal": "Shove the wave with Q, poke when safe, then look for roams or a Charm pick once level 6.",
+    "tradePattern": "Pokes with Q through the wave (it returns for true damage). All-ins start with Charm, then W and Q on the charmed target, with ultimate dashes to reposition or finish."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Charm", "why": "Skillshot that stops on the first unit hit and amplifies her damage. Staying behind minions blocks it, and she cannot kill without it." },
+    { "slot": "R", "name": "Spirit Rush", "why": "Three dashes, more on takedowns. With it down she is an immobile mage and easy to gank." }
+  ],
+  "tips": [
+    "Use Q to shove first, then move. Your lead comes from getting to river fights before the enemy mid.",
+    "Do not throw Charm at a full wave. Wait for a clear line or use a dash to find the angle.",
+    "Keep one ultimate dash for getting out unless the kill is certain.",
+    "In fights, play as a pick threat on the edge rather than diving the backline."
+  ],
+  "counterTips": [
+    "Stand behind your minions so Charm cannot reach you. Without it her trade is weak.",
+    "Punish her when Charm is on cooldown (around 12 seconds early).",
+    "Ping when she leaves lane. She shoves and roams, so match her or push hard for plates.",
+    "After level 6, only commit to an all-in or a gank once her ultimate is down."
+  ],
+  "teamfight": "Flank and pick threat who catches one target with Charm, then cleans up with resets on her dashes.",
+  "vulnerableTo": ["TANKS", "HARD_CC", "LONG_RANGE", "WAVECLEAR"],
+  "reviewedPatch": "16.23"
+}

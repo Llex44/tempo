@@ -1,0 +1,37 @@
+{
+  "id": "Kayle",
+  "roles": ["TOP", "MIDDLE"],
+  "archetypes": ["SPECIALIST", "MARKSMAN"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 1, "mid": 3, "late": 5 },
+  "traits": { "burst": 1, "dps": 3, "poke": 1, "waveclear": 3, "mobility": 1, "hardCC": 0, "engage": 0, "peel": 2, "tankiness": 0, "sustain": 1, "splitpush": 2, "allIn": 1, "roam": 0, "antiTank": 2, "objective": 2 },
+  "spikes": ["Level 6 (ranged attacks)", "Level 11 (fire waves)", "Level 16 (Ascended)"],
+  "playstyle": "Hyper-scaling carry who survives a weak melee early game, gains range at 6 and becomes a ranged area damage monster at 16.",
+  "strengths": ["Dominant late game damage", "Divine Judgment makes an ally invulnerable", "Waveclear and splitting late"],
+  "weaknesses": ["Melee and very weak before level 6", "Immobile with no hard crowd control", "Needs time and farm to scale"],
+  "laning": {
+    "goal": "Survive lane, farm every wave, and hit level 6, 11 and 16 power spikes.",
+    "tradePattern": "Short trades with Q slow and E empowered auto. After level 6 she autos from range and uses W for speed and heal to disengage."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Divine Judgment", "why": "Makes her or an ally invulnerable for a few seconds. Wait it out before using your burst." },
+    { "slot": "Q", "name": "Radiant Blast", "why": "Slows and shreds your resistances. Dodge it to avoid taking her full follow-up damage." },
+    { "slot": "P", "name": "Divine Ascent", "why": "Her power jumps at levels 6, 11 and 16. Fight her before those spikes, not after them." }
+  ],
+  "tips": [
+    "Farm safely early; your spikes come from levels, not kills.",
+    "Use your ultimate on yourself or a dived ally to survive burst.",
+    "Use W to heal and speed up to escape bad trades.",
+    "Split push late. Your waveclear and damage scale massively."
+  ],
+  "counterTips": [
+    "Pressure her hard before level 6. She is melee and very weak.",
+    "Freeze the wave and deny farm; her scaling comes from experience.",
+    "Wait out her Divine Judgment before using burst.",
+    "End the game before she reaches level 16."
+  ],
+  "teamfight": "Stays behind her frontline, deals ranged area damage, and protects a key ally with Divine Judgment.",
+  "vulnerableTo": ["EARLY_PRESSURE", "ALL_IN", "DIVE", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

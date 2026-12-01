@@ -1,0 +1,37 @@
+{
+  "id": "Belveth",
+  "roles": ["JUNGLE"],
+  "archetypes": ["SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 3, "poke": 0, "waveclear": 2, "mobility": 3, "hardCC": 1, "engage": 1, "peel": 0, "tankiness": 1, "sustain": 2, "splitpush": 2, "allIn": 3, "roam": 1, "antiTank": 2, "objective": 3 },
+  "spikes": ["Level 6 (Endless Banquet true form)", "First item", "Void epic monster coral"],
+  "playstyle": "Attack-speed jungler who stacks permanent attack speed from kills and large camps and wins drawn-out skirmishes with four-way dashes.",
+  "strengths": ["Scales by stacking permanent attack speed", "Four directional dashes on Q", "Takes objectives quickly with Void remora"],
+  "weaknesses": ["Limited hard CC", "Vulnerable to burst and lockdown", "Weak if invaded before her stacks"],
+  "laning": {
+    "goal": "Farm efficiently, take skirmishes and objectives to stack attack speed and true form.",
+    "tradePattern": "Dashes in with Q, knocks up with W, and auto-attacks with ability-weaving attack speed. Uses E to finish low targets and reduce damage."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Above and Below", "why": "Her only hard CC, a line knock-up. Once used, she cannot stop you from walking away." },
+    { "slot": "E", "name": "Royal Maelstrom", "why": "Channel with lifesteal and damage reduction that targets the lowest-health enemy. Stun or knock her to cancel it." },
+    { "slot": "R", "name": "Endless Banquet", "why": "True form gives health, range and attack speed after a takedown. Void epic monsters add remora, so contest Herald and Baron with her." }
+  ],
+  "tips": [
+    "Use each Q direction once per cycle, each has its own cooldown.",
+    "Weave abilities between autos to keep the bonus attack speed active.",
+    "Pick fights near objectives: an epic monster empowers her true form even more.",
+    "Hold E for low targets or to survive burst, not to start fights."
+  ],
+  "counterTips": [
+    "Invade her early before her stacks start, she is weaker in early skirmishes.",
+    "Save hard CC for her E channel to cancel it.",
+    "Burst her quickly rather than trading slowly, she wins extended fights.",
+    "Contest Void epic monsters, giving them to her empowers her fighting a lot."
+  ],
+  "teamfight": "Skirmisher who flanks in after CC is used and shreds through low targets with attack speed and dashes.",
+  "vulnerableTo": ["HARD_CC", "BURST", "EARLY_PRESSURE", "KITING"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "Mel",
+  "roles": [
+    "MIDDLE",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "BURST_MAGE",
+    "CONTROL_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 3,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 0,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Golden Eclipse)",
+    "First item"
+  ],
+  "playstyle": "Long range mage who stacks Overwhelm with poke, reflects enemy projectiles with Rebuttal and executes targets with Golden Eclipse.",
+  "strengths": [
+    "Long range poke from Radiant Barrage and Solar Snare",
+    "Rebuttal destroys and reflects enemy projectiles",
+    "Overwhelm execute rewards steady poke"
+  ],
+  "weaknesses": [
+    "Immobile and dies to divers",
+    "Rebuttal is her only defense and has a long cooldown",
+    "Damage relies on stacking Overwhelm first"
+  ],
+  "laning": {
+    "goal": "Poke from long range to stack Overwhelm, then threaten execute kills with Golden Eclipse.",
+    "tradePattern": "Lands Radiant Barrage and attacks with extra projectiles to stack Overwhelm. Roots with Solar Snare for a longer combo, and uses Rebuttal to cancel the enemy's projectile trade."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Rebuttal",
+      "why": "Destroys enemy projectiles and reflects damage. Do not throw your skillshots into it; wait for it, around 30 seconds early."
+    },
+    {
+      "slot": "E",
+      "name": "Solar Snare",
+      "why": "Long range root that lasts longer the farther it travels. Sidestep it to deny her combo."
+    },
+    {
+      "slot": "R",
+      "name": "Golden Eclipse",
+      "why": "Hits every enemy with Overwhelm stacks anywhere on the map. Avoid letting stacks pile up when low."
+    }
+  ],
+  "tips": [
+    "Weave attacks after abilities to fire extra projectiles and stack Overwhelm.",
+    "Hold Rebuttal for the enemy's key projectile, like a hook or engage skillshot.",
+    "Use Golden Eclipse once several enemies are stacked to finish them from range.",
+    "Stay behind your team and poke; you are not built to survive dives."
+  ],
+  "counterTips": [
+    "Bait Rebuttal before using your main projectile combo.",
+    "Melee and non-projectile damage go through Rebuttal; dive her when it is down.",
+    "Dodge Solar Snare by moving sideways; her damage drops off without the root.",
+    "Do not stay low with Overwhelm stacks; Golden Eclipse can reach you anywhere."
+  ],
+  "teamfight": "Backline artillery who stacks Overwhelm on the enemy team, protects allies with Rebuttal and executes with Golden Eclipse.",
+  "vulnerableTo": [
+    "DIVE",
+    "ALL_IN",
+    "MOBILITY",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

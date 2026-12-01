@@ -1,0 +1,86 @@
+{
+  "id": "Ziggs",
+  "roles": [
+    "BOTTOM",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "ARTILLERY_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": {
+    "early": 3,
+    "mid": 3,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 3,
+    "waveclear": 3,
+    "mobility": 1,
+    "hardCC": 1,
+    "engage": 0,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 0,
+    "roam": 0,
+    "antiTank": 0,
+    "objective": 3
+  },
+  "spikes": [
+    "Level 3 (Q, W, E)",
+    "Level 6 (Mega Inferno Bomb)",
+    "First item"
+  ],
+  "playstyle": "Siege mage who pokes with Bouncing Bomb, destroys low-health towers with Satchel Charge, and zones with Hexplosive Minefield.",
+  "strengths": [
+    "Satchel Charge executes low-health towers",
+    "Long-range poke with Bouncing Bomb",
+    "Global-range ultimate"
+  ],
+  "weaknesses": [
+    "Low mobility",
+    "Weak to dive",
+    "Low burst on single targets"
+  ],
+  "laning": {
+    "goal": "Poke from range, push waves quickly, and destroy towers with Satchel Charge.",
+    "tradePattern": "Pokes with Bouncing Bomb and his empowered passive auto, uses Satchel Charge to knock back or escape, and Hexplosive Minefield to zone."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Satchel Charge",
+      "why": "Knocks back and executes low towers. Defend towers before they get low."
+    },
+    {
+      "slot": "E",
+      "name": "Hexplosive Minefield",
+      "why": "Mines slow and damage. Walk around them rather than through."
+    }
+  ],
+  "tips": [
+    "Use Satchel Charge to execute low towers.",
+    "Poke with Bouncing Bomb over minions.",
+    "Use Mega Inferno Bomb on fights across the map.",
+    "Keep Satchel Charge to knock yourself away from divers until the wave or tower needs it."
+  ],
+  "counterTips": [
+    "Dive him once Satchel Charge is down.",
+    "Defend towers before they reach execute range.",
+    "Walk around his minefield.",
+    "Hold your engage until Satchel Charge is used, since it is both his escape and his disengage."
+  ],
+  "teamfight": "Backline siege mage who pokes and zones with his bombs and minefield.",
+  "vulnerableTo": [
+    "DIVE",
+    "ALL_IN",
+    "MOBILITY",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

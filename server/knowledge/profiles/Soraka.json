@@ -1,0 +1,37 @@
+{
+  "id": "Soraka",
+  "roles": ["UTILITY"],
+  "archetypes": ["ENCHANTER"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 3, "late": 4 },
+  "traits": { "burst": 0, "dps": 0, "poke": 2, "waveclear": 0, "mobility": 0, "hardCC": 1, "engage": 0, "peel": 2, "tankiness": 0, "sustain": 3, "splitpush": 0, "allIn": 0, "roam": 0, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (Q sustain + W heal)", "Level 6 (Wish)", "First support item"],
+  "playstyle": "Pure healer who pokes with Starcall to sustain herself, trades her own health to heal allies, and saves teammates anywhere with Wish.",
+  "strengths": ["Massive lane and fight sustain", "Global heal with Wish", "Equinox silences and roots to stop engages"],
+  "weaknesses": ["Very squishy with no escape", "Healing is cut hard by anti-heal", "Low damage and kill threat"],
+  "laning": {
+    "goal": "Out-sustain the enemy lane, poke with Q and win long, drawn-out trades with heals.",
+    "tradePattern": "Hits Starcall to slow and heal herself, then uses Astral Infusion (costing her own health) to heal her ADC. Equinox silences, then roots anyone still inside when it ends."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Starcall", "why": "Slows and heals her when it hits a champion, which powers her W. Dodging it starves her healing." },
+    { "slot": "E", "name": "Equinox", "why": "Silences everyone inside and roots them if they stay until it ends. Walk out quickly and do not cast into it." },
+    { "slot": "R", "name": "Wish", "why": "Global heal for her whole team. Burst targets fully instead of chipping them, and expect it when you go for kills." }
+  ],
+  "tips": [
+    "Land Starcall before healing with W. The self-heal pays back the health that W costs.",
+    "Place Equinox on the enemy dive path, not on top of the target, so they are rooted on arrival.",
+    "Use Wish early in fights for sustain or to save a teammate in another lane.",
+    "Position behind your ADC so anyone diving them has to cross you, and you can drop Equinox in their path."
+  ],
+  "counterTips": [
+    "Buy anti-heal early. It cuts most of her value.",
+    "Dodge Starcall. Without it she cannot afford to heal with W.",
+    "All-in or dive her. She has no escape and dies quickly.",
+    "Burst targets fully. Chip damage is undone by her heals and Wish."
+  ],
+  "teamfight": "Backline healer who keeps her team alive with W and Wish, stopping divers with Equinox.",
+  "vulnerableTo": ["ANTI_HEAL", "DIVE", "BURST", "ALL_IN"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "Zyra",
+  "roles": [
+    "UTILITY"
+  ],
+  "archetypes": [
+    "CONTROL_MAGE",
+    "CATCHER"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 2,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 2 (E plant combo)",
+    "Level 6 (Stranglethorns)",
+    "First item"
+  ],
+  "playstyle": "Plant-control mage who seeds the lane with Rampant Growth, roots with Grasping Roots, and knocks up teams with Stranglethorns.",
+  "strengths": [
+    "High lane damage with plants",
+    "Grasping Roots root and plant combo",
+    "Stranglethorns teamfight knockup"
+  ],
+  "weaknesses": [
+    "Immobile",
+    "Weak to dive",
+    "Plants can be killed or dodged"
+  ],
+  "laning": {
+    "goal": "Poke with plants, root with Grasping Roots, and win 2v2 trades.",
+    "tradePattern": "Seeds the lane with Rampant Growth, roots with Grasping Roots, then empowers plants with Deadly Spines for damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Grasping Roots",
+      "why": "Root skillshot that spawns plants. Stand behind minions."
+    },
+    {
+      "slot": "R",
+      "name": "Stranglethorns",
+      "why": "Delayed knockup zone. Move out of it quickly."
+    }
+  ],
+  "tips": [
+    "Place seeds before trading so plants grow when abilities land.",
+    "Root with Grasping Roots, then add Deadly Spines on the rooted target.",
+    "Use Stranglethorns on grouped enemies.",
+    "Seed brushes and the enemy wave path between trades so your next ability always has plants to grow."
+  ],
+  "counterTips": [
+    "Stand behind minions to block Grasping Roots.",
+    "Walk away from plants; they only live briefly.",
+    "Dive her; she has no escape.",
+    "Step out of Stranglethorns before it knocks up."
+  ],
+  "teamfight": "Zone-control mage who knocks up groups with Stranglethorns and peels with roots.",
+  "vulnerableTo": [
+    "DIVE",
+    "ALL_IN",
+    "MOBILITY",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Taliyah",
+  "roles": ["JUNGLE", "MIDDLE"],
+  "archetypes": ["CONTROL_MAGE", "BURST_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 1, "poke": 2, "waveclear": 3, "mobility": 2, "hardCC": 2, "engage": 1, "peel": 2, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 3, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 3 (W + E combo)", "Level 6 (Weaver's Wall roams)", "First item"],
+  "playstyle": "Roaming mage who clears fast with Threaded Volley, knocks enemies into her minefield and rides her map-long wall to gank other lanes.",
+  "strengths": ["Very fast waveclear and jungle clear", "Weaver's Wall enables cross-map ganks and splits fights", "W into E combo deals heavy damage and peels"],
+  "weaknesses": ["No dash or blink, only out-of-combat speed", "Squishy once caught", "Damage drops when Worked Ground limits Threaded Volley"],
+  "laning": {
+    "goal": "Clear waves or camps quickly, then use her speed and ultimate to gank side lanes before the enemy can react.",
+    "tradePattern": "Throws Unraveled Earth, then Seismic Shove knocks the target through the mines for extra damage. Threaded Volley does full damage on fresh ground, but only a single rock on Worked Ground."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Seismic Shove", "why": "Delayed knock-up toward a direction she chooses, often into her minefield. Keep moving when you see the ground crack under you." },
+    { "slot": "E", "name": "Unraveled Earth", "why": "Minefield that slows, and mines explode if you dash or are knocked through them. Walk around it, never dash across." },
+    { "slot": "R", "name": "Weaver's Wall", "why": "Huge wall she can ride across the map, and it cuts off retreat paths. When she leaves mid at 6, warn side lanes immediately." }
+  ],
+  "tips": [
+    "Cast E first, then W to knock the target back through the mines. It is your main damage combo.",
+    "Rotate off Worked Ground before casting Q. On fresh ground the full volley fires.",
+    "After shoving the wave, ride Weaver's Wall to a side lane and arrive before wards can warn them.",
+    "Use the wall to split the enemy team in fights, cutting off the backline from their front line."
+  ],
+  "counterTips": [
+    "Never dash or Flash through her minefield. Walking around it avoids most of the damage.",
+    "Ward your side lanes after she reaches 6. Her wall lets her arrive from far away.",
+    "All-in her when W is down. Without it she has no way to peel you.",
+    "Contest her early clears. She relies on fast tempo, and losing early waves or camps blunts her roams."
+  ],
+  "teamfight": "Splits the enemy team with Weaver's Wall, then peels and bursts with W into E minefield from the backline.",
+  "vulnerableTo": ["DIVE", "ALL_IN", "BURST"],
+  "reviewedPatch": "16.23"
+}

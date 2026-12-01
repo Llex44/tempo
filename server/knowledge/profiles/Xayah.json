@@ -1,0 +1,85 @@
+{
+  "id": "Xayah",
+  "roles": [
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "MARKSMAN"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 2,
+    "engage": 0,
+    "peel": 2,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 2 (feather root)",
+    "Level 6 (Featherstorm)",
+    "Two items"
+  ],
+  "playstyle": "Self-sufficient marksman who drops feathers on the ground and pulls them back with Bladecaller to root, while Featherstorm dodges dives.",
+  "strengths": [
+    "Featherstorm makes her untargetable",
+    "Bladecaller roots several enemies at once",
+    "Strong waveclear and fast objective damage"
+  ],
+  "weaknesses": [
+    "No dash outside her ultimate",
+    "Short-ish range for a marksman",
+    "Needs feathers placed before she can root"
+  ],
+  "laning": {
+    "goal": "Lay feathers in lane with autos and Double Daggers, then punish with a Bladecaller root when the enemy walks into the line.",
+    "tradePattern": "Auto-attacks and Double Daggers lay feathers, Deadly Plumage adds attack speed, then Bladecaller recalls them through the enemy for damage and a root after three hits."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Bladecaller",
+      "why": "Pulls every feather back toward her and roots after enough hits. Never stand between her and her feathers on the ground."
+    },
+    {
+      "slot": "R",
+      "name": "Featherstorm",
+      "why": "Short untargetable jump that also lays feathers. Dive her only once it is down."
+    }
+  ],
+  "tips": [
+    "Place feathers behind the enemy so Bladecaller crosses through them on the way back.",
+    "Hold Featherstorm to dodge a dive or a key ultimate, then root the divers with the feathers it drops.",
+    "Use Deadly Plumage at the start of an all-in for the attack speed and move speed.",
+    "Bladecaller is long cooldown early, so trade with autos and only recall feathers for a kill or root."
+  ],
+  "counterTips": [
+    "Watch the feathers on the ground and step out of the line between them and Xayah.",
+    "Engage after Featherstorm is used. Without it she has no escape.",
+    "Bait the ultimate with a fake engage, then commit your real dive.",
+    "Long-range poke works well because she needs to walk up to set feathers."
+  ],
+  "teamfight": "Self-peeling marksman who roots divers with Bladecaller and dodges burst with Featherstorm.",
+  "vulnerableTo": [
+    "LONG_RANGE",
+    "POKE",
+    "HARD_CC",
+    "BURST"
+  ],
+  "reviewedPatch": "16.23"
+}

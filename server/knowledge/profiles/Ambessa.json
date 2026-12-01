@@ -1,0 +1,37 @@
+{
+  "id": "Ambessa",
+  "roles": ["TOP", "JUNGLE"],
+  "archetypes": ["DIVER", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 3, "hardCC": 2, "engage": 2, "peel": 0, "tankiness": 2, "sustain": 1, "splitpush": 2, "allIn": 3, "roam": 1, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (full rotation)", "Level 6 (Public Execution)", "First item"],
+  "playstyle": "Energy-based diver who weaves a short dash after every ability and suppresses the farthest enemy in a line with her ultimate.",
+  "strengths": ["Many short dashes from her passive", "W shield blocks a burst and punishes it", "Ultimate picks the farthest target in a line"],
+  "weaknesses": ["Needs to be in melee range to deal damage", "Commits hard and can be kited out", "Energy limits long fights before items"],
+  "laning": {
+    "goal": "Win early all-ins with her dash weaving, build a lead and look to dive the backline later.",
+    "tradePattern": "Chains Q sweep, Q slam, E and autos, dashing after each cast. Uses W to block the enemy's reply, which strengthens its slam."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Repudiation", "why": "Shield plus a brief brace. Damage you deal into the brace empowers her slam, so hold your burst for after it ends." },
+    { "slot": "R", "name": "Public Execution", "why": "Blinks to the farthest champion in a line and suppresses them. Backliners should stand so a frontliner is not lined up behind them." },
+    { "slot": "Q", "name": "Cunning Sweep", "why": "Hitting the edge of the sweep empowers the follow-up slam. Step out of the semicircle to deny the second cast." }
+  ],
+  "tips": [
+    "Input a move or attack while casting to dash after every ability. That passive is most of your damage and mobility.",
+    "Bait the enemy burst into W, the empowered slam often wins the trade.",
+    "Aim R so that the carry is the farthest enemy in the line, not the tank in front.",
+    "Track energy: going in empty makes you an easy kill."
+  ],
+  "counterTips": [
+    "Do not dump damage into her W brace. Wait for it to end and then trade.",
+    "Kite back when she has used her dashes. Her damage depends on staying in melee range.",
+    "As a backliner, avoid standing in a straight line behind your team, her ultimate jumps to the farthest target.",
+    "Hold CC for after her ultimate lands, she has no escape left once committed."
+  ],
+  "teamfight": "Diver who uses her ultimate to reach and lock down the farthest backliner, then fights there with dashes and shields.",
+  "vulnerableTo": ["KITING", "HARD_CC", "DISENGAGE", "SUSTAINED_DPS"],
+  "reviewedPatch": "16.23"
+}

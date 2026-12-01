@@ -1,0 +1,37 @@
+{
+  "id": "Gragas",
+  "roles": ["JUNGLE", "TOP", "MIDDLE"],
+  "archetypes": ["VANGUARD", "BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 4, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 2, "waveclear": 2, "mobility": 2, "hardCC": 3, "engage": 2, "peel": 2, "tankiness": 2, "sustain": 1, "splitpush": 0, "allIn": 2, "roam": 1, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (Q+W+E)", "Level 6 (Explosive Cask)", "First item"],
+  "playstyle": "Tanky disruptor who body slams through minions, pokes with barrels and uses Explosive Cask to knock targets into his team.",
+  "strengths": ["Strong early burst and ganks", "Ultimate can isolate or peel a carry", "Flexible tank or AP build"],
+  "weaknesses": ["Body Slam is his only engage and is blocked by units", "Ultimate angles are hard to land", "Little sustained damage late"],
+  "laning": {
+    "goal": "Win short trades with Q and W, and threaten a Body Slam plus ultimate kill once level 6.",
+    "tradePattern": "Q barrel poke, W empowered auto when the enemy steps close, and Body Slam into the target for a stun and full combo."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Body Slam", "why": "Short dash and stun that stops on the first unit. Keep a minion between you and him." },
+    { "slot": "R", "name": "Explosive Cask", "why": "Knockback that can throw you into his team or under his tower. Do not stand between him and his allies." },
+    { "slot": "Q", "name": "Barrel Roll", "why": "Grows in damage for a few seconds after landing. Walk out of it before it detonates." }
+  ],
+  "tips": [
+    "Flash right after Body Slam starts to catch targets who think they are safe.",
+    "Ult behind the target to push them into your team, not away from it.",
+    "Drink W before trading for damage reduction and an empowered auto.",
+    "In the jungle, your strong early clear and E stun make level 3 ganks reliable."
+  ],
+  "counterTips": [
+    "Stay behind minions. Body Slam stops on the first unit it hits.",
+    "Do not stand between Gragas and his team or tower while his ultimate is up.",
+    "Walk out of barrels early, they hit harder the longer they sit.",
+    "Once E is on cooldown he has no engage, so that is your window to trade."
+  ],
+  "teamfight": "Engages or disengages with Body Slam and Explosive Cask, isolating an enemy carry or knocking divers off his own.",
+  "vulnerableTo": ["SUSTAINED_DPS", "LONG_RANGE", "SCALING"],
+  "reviewedPatch": "16.23"
+}

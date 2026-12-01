@@ -1,0 +1,37 @@
+{
+  "id": "LeeSin",
+  "roles": ["JUNGLE"],
+  "archetypes": ["DIVER", "SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 5, "mid": 4, "late": 2 },
+  "traits": { "burst": 2, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 3, "hardCC": 2, "engage": 3, "peel": 2, "tankiness": 1, "sustain": 1, "splitpush": 0, "allIn": 3, "roam": 3, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 3 (full kit)", "Level 6 (Dragon's Rage)", "First item"],
+  "playstyle": "Early-game playmaking jungler who ganks and invades, landing Sonic Wave to dive and kicking carries into his team with Dragon's Rage.",
+  "strengths": ["Dominant early ganks and invades", "Dragon's Rage kicks can win fights", "Very mobile with ward hops"],
+  "weaknesses": ["Falls off late", "Energy-limited in long fights", "Skill-dependent: misses ruin his gank"],
+  "laning": {
+    "goal": "Invade early, gank lanes with Sonic Wave, and use his lead to dominate objectives.",
+    "tradePattern": "Q to hit, Resonating Strike to follow, E slow, then W to shield and reposition. Dragon's Rage kicks the target into his team."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Sonic Wave / Resonating Strike", "why": "Skillshot that marks you so he can dash in. Stand behind minions to block it; once it misses, his gank has little follow-up." },
+    { "slot": "R", "name": "Dragon's Rage", "why": "Kick that knocks you into his team or away from yours. Do not stand between him and his team." },
+    { "slot": "W", "name": "Safeguard / Iron Will", "why": "Dash to allies or wards. He can ward hop behind you to kick you toward his team, so watch for a ward landing near you." }
+  ],
+  "tips": [
+    "Use Safeguard on wards to get behind a target, then Dragon's Rage to kick them into your team.",
+    "Invade or counter-gank early. You are one of the strongest early duelists.",
+    "Weave autos between abilities so Flurry restores energy before your next spell.",
+    "Hold the Resonating Strike recast until the target uses their dash or Flash."
+  ],
+  "counterTips": [
+    "Stand behind minions so Sonic Wave cannot land. If it hits, he can dash to you.",
+    "Never stand between Lee Sin and his team while Dragon's Rage is up.",
+    "Ward deep early to track his invades and ganks. He plays for early tempo.",
+    "Scale and play slow. He loses impact as the game goes on."
+  ],
+  "teamfight": "Dives the backline with Q and W, then kicks a carry into his team with Dragon's Rage.",
+  "vulnerableTo": ["SCALING", "TANKS", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

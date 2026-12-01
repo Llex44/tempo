@@ -1,0 +1,37 @@
+{
+  "id": "Rell",
+  "roles": ["UTILITY"],
+  "archetypes": ["VANGUARD", "CATCHER"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 1, "dps": 0, "poke": 0, "waveclear": 0, "mobility": 2, "hardCC": 3, "engage": 3, "peel": 2, "tankiness": 3, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 1, "objective": 0 },
+  "spikes": ["Level 2 (W + E)", "Level 6 (Magnet Storm)", "First support item"],
+  "playstyle": "Heavy engage tank who crashes down on enemies from her mount, pulls the whole team together with her ultimate and steals their resistances.",
+  "strengths": ["Huge multi-target engage", "Steals armor and magic resist from targets", "Fast roams with Full Tilt"],
+  "weaknesses": ["Melee, easily poked and kited in lane", "Slowed while dismounted, so she can be kited after engaging", "Weak when the enemy can disengage"],
+  "laning": {
+    "goal": "Survive the poke, reach level 2 or 6 before the enemy, and force all-ins with W.",
+    "tradePattern": "All-in only: E speed toward the target, mounted W for the knock-up, then Q to stun and break shields. After 6, R pulls everyone back into the fight."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Ferromancy: Crash Down", "why": "Her main engage, a jump with a knock-up. It has a visible wind-up, so sidestep or Flash it, and kite her afterwards since she is slow while dismounted." },
+    { "slot": "R", "name": "Magnet Storm", "why": "Pulls nearby enemies toward her and keeps dragging them. Use dashes after the pull, not before, and avoid clumping when she has Flash." },
+    { "slot": "E", "name": "Full Tilt", "why": "Big speed boost for her and an ally, doubled when moving toward enemies. When she is running at you, back off early." }
+  ],
+  "tips": [
+    "Use E before W to close the gap. The speed is doubled toward enemies.",
+    "Flash after starting W, or use R after Flash, for engages the enemy cannot react to.",
+    "Q breaks shields, so cast it after an enchanter shields their target.",
+    "In lane, stay out of range until you have level 2 or 6. Getting poked down for free is how Rell loses lane."
+  ],
+  "counterTips": [
+    "Poke her in lane. She has no sustain and no ranged trade.",
+    "Kite back after her W. She is slowed while dismounted and has little follow-up.",
+    "Do not group tightly when she has R and Flash. Spread out so one engage does not catch three people.",
+    "Champions with disengage or knock-backs can push her away right after she lands."
+  ],
+  "teamfight": "Front-line engage who dives into the middle of the enemy team, pulls them together and holds them for her damage dealers.",
+  "vulnerableTo": ["KITING", "POKE", "DISENGAGE", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "Milio",
+  "roles": [
+    "UTILITY"
+  ],
+  "archetypes": [
+    "ENCHANTER"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 0,
+    "dps": 0,
+    "poke": 1,
+    "waveclear": 0,
+    "mobility": 0,
+    "hardCC": 1,
+    "engage": 0,
+    "peel": 3,
+    "tankiness": 0,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 0,
+    "roam": 0,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Breath of Life)",
+    "First item"
+  ],
+  "playstyle": "Enchanter who shields and heals his carry, extends their range with Cozy Campfire and cleanses crowd control with Breath of Life.",
+  "strengths": [
+    "Breath of Life cleanses crowd control on allies",
+    "Cozy Campfire extends ally attack range",
+    "Strong team sustain"
+  ],
+  "weaknesses": [
+    "Weak in early lane",
+    "Squishy and immobile",
+    "Low damage of his own"
+  ],
+  "laning": {
+    "goal": "Keep his marksman healthy, disrupt all-ins with the knockback and scale into teamfights.",
+    "tradePattern": "Shields his carry with Warm Hugs and gives them range with Cozy Campfire. Uses Ultra Mega Fire Kick to knock back divers or poke."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Breath of Life",
+      "why": "Heals and removes crowd control from allies in range. Bait it out before using your main crowd control."
+    },
+    {
+      "slot": "Q",
+      "name": "Ultra Mega Fire Kick",
+      "why": "Knockback that can stop your engage. Track it before you dash onto his carry."
+    }
+  ],
+  "tips": [
+    "Save Breath of Life for the enemy's key crowd control.",
+    "Use Cozy Campfire to let your carry outrange the enemy in trades.",
+    "Use Ultra Mega Fire Kick to knock back divers rather than for poke.",
+    "Stay close to your carry; your kit protects one target best."
+  ],
+  "counterTips": [
+    "Bait Breath of Life before using your main crowd control.",
+    "Pressure him early; he is weak before his first item.",
+    "Dive him or his carry when his knockback is down.",
+    "Use anti-heal against his team sustain."
+  ],
+  "teamfight": "Protects the main carry with shields, range and Breath of Life, cleansing crowd control at the key moment.",
+  "vulnerableTo": [
+    "DIVE",
+    "ALL_IN",
+    "EARLY_PRESSURE",
+    "ANTI_HEAL"
+  ],
+  "reviewedPatch": "16.23"
+}

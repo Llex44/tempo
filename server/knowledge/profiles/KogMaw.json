@@ -1,0 +1,37 @@
+{
+  "id": "KogMaw",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN", "ARTILLERY_MAGE"],
+  "damageType": "MIXED",
+  "range": "LONG",
+  "power": { "early": 1, "mid": 3, "late": 5 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 2, "mobility": 0, "hardCC": 0, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 0, "antiTank": 3, "objective": 2 },
+  "spikes": ["First item", "Two items", "Three items (hypercarry)"],
+  "playstyle": "Immobile late-game hypercarry who melts frontlines with Bio-Arcane Barrage while his team protects him.",
+  "strengths": ["Shreds tanks with percent health damage", "Very long attack range during W", "Living Artillery pokes and finishes"],
+  "weaknesses": ["No mobility and very squishy", "Weak early", "Requires peel to survive"],
+  "laning": {
+    "goal": "Survive early, farm safely, and scale into a hypercarry with team protection.",
+    "tradePattern": "Pokes with Q and E in lane. Bio-Arcane Barrage boosts his range and percent health damage for extended trades."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Bio-Arcane Barrage", "why": "Huge range and percent health damage for a few seconds on a long cooldown. Disengage while it is up and dive him once it ends." },
+    { "slot": "R", "name": "Living Artillery", "why": "Long-range artillery that deals more damage to low-health targets. Stay healthy and keep moving." },
+    { "slot": "P", "name": "Icathian Surprise", "why": "He explodes for true damage after dying. Walk away from his body." }
+  ],
+  "tips": [
+    "Turn on Bio-Arcane Barrage only when you can attack for its full duration; it is most of your damage.",
+    "Open fights with Caustic Spittle on the frontline to shred their resistances.",
+    "Stand behind your frontline and support; you have no dash, so positioning is your only defence.",
+    "Use Living Artillery to finish fleeing targets, but watch its stacking mana cost."
+  ],
+  "counterTips": [
+    "Pressure him in lane before his first items; he is one of the weakest early marksmen.",
+    "Dive him through his peel; he has no dash.",
+    "Walk away from his body after killing him. It explodes for true damage.",
+    "Bait out Bio-Arcane Barrage, then re-engage while it is on cooldown."
+  ],
+  "teamfight": "Stays behind his frontline, deals sustained damage and shreds tanks with W.",
+  "vulnerableTo": ["DIVE", "EARLY_PRESSURE", "ALL_IN", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

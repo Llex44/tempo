@@ -1,0 +1,37 @@
+{
+  "id": "Taric",
+  "roles": ["UTILITY"],
+  "archetypes": ["WARDEN", "ENCHANTER"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 0, "dps": 1, "poke": 0, "waveclear": 0, "mobility": 0, "hardCC": 2, "engage": 1, "peel": 3, "tankiness": 3, "sustain": 2, "splitpush": 0, "allIn": 2, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (W + E)", "Level 6 (Cosmic Radiance)", "First support item"],
+  "playstyle": "Tanky warden who links to an ally with Bastion, stuns from their position with Dazzle and makes the team invulnerable with Cosmic Radiance.",
+  "strengths": ["Team-wide invulnerability ultimate", "Dazzle stuns from his or his Bastion ally's position", "Heals and armor buffs keep the ADC alive"],
+  "weaknesses": ["No mobility and short range", "Ultimate is delayed and can be played around", "Weak against heavy poke"],
+  "laning": {
+    "goal": "Survive poke, link to his ADC and look for Dazzle stuns at level 2 or 3.",
+    "tradePattern": "Casts spells to empower his next autos with Bravado, reducing cooldowns. Dazzle stuns after a short delay, often cast from his ADC through Bastion."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Dazzle", "why": "Delayed beam stun that can also come from his Bastion ally. Watch both his and the ally's position and step out of the line." },
+    { "slot": "R", "name": "Cosmic Radiance", "why": "Invulnerability for nearby allies after a delay. Disengage before it lands instead of wasting damage." },
+    { "slot": "W", "name": "Bastion", "why": "Links him to an ally, shielding them and letting his spells cast from them. Stay away from the linked ally to avoid surprise stuns." }
+  ],
+  "tips": [
+    "Weave autos after each spell to cut your cooldowns with Bravado.",
+    "Cast Dazzle from your Bastion ally for unexpected angles.",
+    "Time Cosmic Radiance so it lands right as the enemy commits their burst.",
+    "Stay close to your ADC. Your heals and ultimate need short range."
+  ],
+  "counterTips": [
+    "Watch his position and his Bastion ally. Dazzle can come from either.",
+    "Back off when his ultimate starts. Wait out the invulnerability.",
+    "Poke him from range. He has short range and no mobility.",
+    "Trade when Dazzle is on cooldown, around 15 seconds early. He has no other way to start a fight."
+  ],
+  "teamfight": "Front-line warden who stuns with Dazzle, heals his team and makes them invulnerable with Cosmic Radiance at the key moment.",
+  "vulnerableTo": ["POKE", "KITING", "LONG_RANGE", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

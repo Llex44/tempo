@@ -1,0 +1,36 @@
+{
+  "id": "Ezreal",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN", "ARTILLERY_MAGE"],
+  "damageType": "AD",
+  "range": "LONG",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 2, "poke": 3, "waveclear": 2, "mobility": 3, "hardCC": 0, "engage": 0, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 0, "antiTank": 1, "objective": 1 },
+  "spikes": ["First item", "Two items", "Level 6 (Trueshot Barrage)"],
+  "playstyle": "Safe, skillshot-based marksman who pokes from long range with Mystic Shot and blinks out of danger with Arcane Shift.",
+  "strengths": ["Long-range poke with Q", "Arcane Shift blink makes him safe", "Global ultimate for picks and waveclear"],
+  "weaknesses": ["Low sustained damage compared to other marksmen", "No crowd control to peel divers", "Damage relies on hitting skillshots"],
+  "laning": {
+    "goal": "Poke and farm safely with Q, avoid all-ins and scale into items.",
+    "tradePattern": "Lands Q for poke and to reduce cooldowns, W into Q or auto for burst, and keeps E to escape all-ins."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Arcane Shift", "why": "Short-range blink with a long cooldown early. All in on him when it is down." },
+    { "slot": "Q", "name": "Mystic Shot", "why": "His main poke, blocked by minions. Stand behind the wave to deny it." }
+  ],
+  "tips": [
+    "Land Q on champions and minions to reduce all cooldowns.",
+    "Keep E to escape engages instead of using it to deal damage.",
+    "Use R to snipe low enemies or to clear waves from far away.",
+    "Poke before objectives so your team can take fights with an advantage."
+  ],
+  "counterTips": [
+    "Stand behind minions to block his Q; without it his lane damage and cooldowns fall apart.",
+    "All in on him when E is on cooldown (over 20 seconds early). He has no CC to stop you.",
+    "Hard engage lanes beat him; drag him into extended fights where his damage is low.",
+    "Do not chase him through walls with Arcane Shift up unless your team can follow."
+  ],
+  "teamfight": "Poke marksman who chips the enemy team before fights and kites safely from range.",
+  "vulnerableTo": ["ALL_IN", "HARD_CC", "SUSTAINED_DPS", "DIVE"],
+  "reviewedPatch": "16.23"
+}

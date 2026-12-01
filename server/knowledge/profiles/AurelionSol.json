@@ -1,0 +1,37 @@
+{
+  "id": "AurelionSol",
+  "roles": ["MIDDLE"],
+  "archetypes": ["BATTLE_MAGE", "SPECIALIST"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 3, "late": 5 },
+  "traits": { "burst": 2, "dps": 3, "poke": 1, "waveclear": 3, "mobility": 2, "hardCC": 2, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 2, "objective": 1 },
+  "spikes": ["Level 6 (Falling Star)", "First item", "Late Stardust (The Skies Descend)"],
+  "playstyle": "Scaling stacking mage who farms Stardust to grow every ability, then melts teams with breath and black holes late.",
+  "strengths": ["Infinite scaling from Stardust", "Strong waveclear and black hole execute", "W lets him fly over walls"],
+  "weaknesses": ["Weak early and easy to bully", "Short range on Q", "Immobile once W is used"],
+  "laning": {
+    "goal": "Farm safely and collect Stardust from champions and minions in E, then scale into teamfights.",
+    "tradePattern": "Channels Q into the enemy for growing damage, places E to slow and pull. Avoids long trades until he has items and stacks."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Singularity", "why": "Black hole that pulls and executes low enemies in the center. Walk out of it immediately when low." },
+    { "slot": "R", "name": "Falling Star", "why": "Stun area, later empowered into a bigger knock-up when he has enough Stardust. Spread out and watch for him flying in with W." },
+    { "slot": "W", "name": "Astral Flight", "why": "Flight over terrain with uncapped Q while flying. Once it is down he is immobile and easy to catch." }
+  ],
+  "tips": [
+    "Prioritize stacking Stardust safely: farm with E and hit champions with Q when trades are even.",
+    "Use W to fly into fights from an angle while breathing Q, but keep it if you are the target.",
+    "Place E so enemies are dragged toward the center, the execute grows with stacks.",
+    "Avoid early fights you cannot win, your power arrives late."
+  ],
+  "counterTips": [
+    "Bully him early with all-ins and ganks, he has little defense before items.",
+    "Deny Stardust by not standing in E and not taking long Q channels.",
+    "Wait for W to be used, then dive him with CC.",
+    "End the game before he gets too many stacks; he outscales almost everyone."
+  ],
+  "teamfight": "Backline damage dealer who flies in at an angle, lands R and E on groups and breathes through the frontline.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DIVE", "BURST", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

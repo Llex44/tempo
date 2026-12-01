@@ -1,0 +1,37 @@
+{
+  "id": "Chogath",
+  "roles": ["TOP", "MIDDLE"],
+  "archetypes": ["VANGUARD", "SPECIALIST"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 2, "dps": 1, "poke": 1, "waveclear": 2, "mobility": 0, "hardCC": 2, "engage": 1, "peel": 2, "tankiness": 3, "sustain": 2, "splitpush": 1, "allIn": 2, "roam": 0, "antiTank": 2, "objective": 3 },
+  "spikes": ["Level 6 (Feast)", "First item", "Feast stacks on champions"],
+  "playstyle": "Scaling tank who grows larger with each Feast, knocks up with Rupture and silences with Feral Scream.",
+  "strengths": ["True damage Feast executes and steals objectives", "Knock-up into silence locks targets down", "Passive sustain from killing minions"],
+  "weaknesses": ["No dash or mobility", "Rupture is slow and telegraphed", "Kited easily by ranged champions"],
+  "laning": {
+    "goal": "Farm and sustain with passive, land Rupture for trades and scale with Feast stacks.",
+    "tradePattern": "Lands Q knock-up, follows with W silence and E empowered autos. Saves R to finish low targets or secure objectives."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Rupture", "why": "Delayed area knock-up. Move sideways as soon as the marker appears; if he misses, he has little threat for several seconds." },
+    { "slot": "R", "name": "Feast", "why": "True damage execute that grows him. Stay above its threshold near him and keep dragon and baron health away from smite plus Feast range." },
+    { "slot": "W", "name": "Feral Scream", "why": "Cone silence after Q lands. Getting knocked up usually means you cannot use spells for the follow-up." }
+  ],
+  "tips": [
+    "Aim Q where the enemy is going, then W right after so they cannot respond.",
+    "Stack Feast on champions and large monsters whenever it will not cost you a fight.",
+    "Hover objectives late: R plus smite lets you contest dragon and baron from the pit edge.",
+    "In fights, stand in front of your carries and save Q and W for divers."
+  ],
+  "counterTips": [
+    "Sidestep Rupture by moving perpendicular to the marker, never straight back.",
+    "Kite him with range, he has no dash to reach you.",
+    "Stay above Feast execute range when fighting near him, it is true damage.",
+    "Build %health or true damage, he stacks health from Feast and is otherwise hard to kill."
+  ],
+  "teamfight": "Frontliner who catches targets with Rupture into silence, protects his carries and executes with Feast.",
+  "vulnerableTo": ["KITING", "PERCENT_HP", "LONG_RANGE", "POKE"],
+  "reviewedPatch": "16.23"
+}

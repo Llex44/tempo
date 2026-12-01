@@ -1,0 +1,92 @@
+{
+  "id": "Lillia",
+  "roles": [
+    "JUNGLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "SKIRMISHER",
+    "BATTLE_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 3,
+    "mobility": 3,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 1,
+    "sustain": 2,
+    "splitpush": 1,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 2,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 3 (fast full clear)",
+    "Level 6 (Lilting Lullaby)",
+    "Two items"
+  ],
+  "playstyle": "Fast clearing skirmisher who weaves around fights at high speed, stacking burn and true damage, then puts the whole enemy team to sleep.",
+  "strengths": [
+    "Very fast and healthy jungle clear",
+    "Huge sustained damage in drawn out fights",
+    "Team-wide sleep with Lilting Lullaby"
+  ],
+  "weaknesses": [
+    "Squishy and dies quickly to hard crowd control",
+    "Weak in early duels against strong invaders",
+    "Needs to hit spells to keep her speed and damage up"
+  ],
+  "laning": {
+    "goal": "Farm efficiently, look for skirmishes after level 6 and keep her speed stacked while kiting around fights.",
+    "tradePattern": "Hits champions with Blooming Blows on the outer edge for true damage, uses Swirlseed to slow and Watch Out! Eep! for center damage, keeping her passive burn on everything. She wins by staying in motion rather than standing and trading."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Blooming Blows",
+      "why": "The outer edge deals true damage. Standing right on top of her or well outside the ring avoids the strongest part, and every hit makes her faster."
+    },
+    {
+      "slot": "R",
+      "name": "Lilting Lullaby",
+      "why": "Puts to sleep everyone she has already hit with Dream Dust. If you are marked, get out before the drowsy phase ends or have a cleanse ready."
+    },
+    {
+      "slot": "W",
+      "name": "Watch Out! Eep!",
+      "why": "Small zone that deals heavy damage in the center after a short delay. Move out of the circle as soon as you see it."
+    }
+  ],
+  "tips": [
+    "Keep hitting Q on everything to stack your speed; you are hard to catch while moving fast.",
+    "Tag as many enemies as possible with spells before casting Lilting Lullaby.",
+    "Follow the sleep with W on a sleeping target for its bonus wake-up damage.",
+    "Fight long, spread-out skirmishes rather than walking straight into point-click crowd control."
+  ],
+  "counterTips": [
+    "Invade her early with a strong duelist; she has little to fight back with before her first item.",
+    "Hold point-and-click crowd control for her. Once stopped she is fragile and dies fast.",
+    "Stand close to her or far away so her Q edge misses, and leave the W center circle immediately.",
+    "If you have Dream Dust on you, reposition away from her team before the sleep lands."
+  ],
+  "teamfight": "Kites around the edge of fights stacking burn on everyone, then uses Lilting Lullaby to sleep the enemy team for a follow-up.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "BURST",
+    "EARLY_PRESSURE",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "Volibear",
+  "roles": [
+    "TOP",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "JUGGERNAUT",
+    "DIVER"
+  ],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 2,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 2 (Q stun)",
+    "Level 6 (Stormbringer)",
+    "First item"
+  ],
+  "playstyle": "Early juggernaut who runs in with Thundering Smash, wins brawls with Frenzied Maul healing, and disables towers with Stormbringer.",
+  "strengths": [
+    "Strong early duel and dives",
+    "Thundering Smash gives speed and a stun",
+    "Ultimate disables towers for dives"
+  ],
+  "weaknesses": [
+    "Falls off late",
+    "Kited by ranged champions",
+    "Limited escape after committing"
+  ],
+  "laning": {
+    "goal": "Win early trades, dive with Stormbringer, and snowball side lanes.",
+    "tradePattern": "Runs at the enemy with Thundering Smash for a stun, bites twice with Frenzied Maul for healing, and drops Sky Splitter to shield himself and slow."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Thundering Smash",
+      "why": "Speeds him up and stuns. Keep your distance and use slows to kite him."
+    },
+    {
+      "slot": "R",
+      "name": "Stormbringer",
+      "why": "Disables towers and dives. Your tower will not protect you after six."
+    }
+  ],
+  "tips": [
+    "Stand in your own Sky Splitter to gain its shield in a trade.",
+    "Hit Frenzied Maul twice on the same target to heal.",
+    "Use Stormbringer to disable the tower and dive.",
+    "After six, look for tower dives with your laner or jungler; Stormbringer makes them far safer."
+  ],
+  "counterTips": [
+    "Kite him and slow him. He needs to reach you with Thundering Smash.",
+    "Do not count on your tower once he hits level 6.",
+    "Drag the game out. He falls off in late fights.",
+    "Use range to poke him early and deny healing with anti-heal."
+  ],
+  "teamfight": "Frontline diver who disables towers and stuns priority targets.",
+  "vulnerableTo": [
+    "KITING",
+    "SCALING",
+    "LONG_RANGE",
+    "ANTI_HEAL"
+  ],
+  "reviewedPatch": "16.23"
+}

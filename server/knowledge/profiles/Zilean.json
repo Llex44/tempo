@@ -1,0 +1,87 @@
+{
+  "id": "Zilean",
+  "roles": [
+    "UTILITY",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "ENCHANTER",
+    "CONTROL_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 3,
+    "late": 4
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 0,
+    "poke": 2,
+    "waveclear": 1,
+    "mobility": 1,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 3,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (double bomb stun)",
+    "Level 6 (Chronoshift)",
+    "Two items"
+  ],
+  "playstyle": "Time mage who stuns with double Time Bomb, speeds or slows with Time Warp, and revives allies with Chronoshift.",
+  "strengths": [
+    "Chronoshift revives an ally",
+    "Double bomb stun",
+    "Time Warp speeds allies and slows enemies"
+  ],
+  "weaknesses": [
+    "Squishy and immobile",
+    "Low damage outside bombs",
+    "Weak if bombs are dodged"
+  ],
+  "laning": {
+    "goal": "Poke with Time Bomb, set up double bomb stuns, and protect the carry with Chronoshift.",
+    "tradePattern": "Places Time Bomb, uses Rewind to refresh it, and lands a second bomb for a stun."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Time Bomb",
+      "why": "Double bombs stun. Move away when a bomb attaches to you or a nearby ally."
+    },
+    {
+      "slot": "R",
+      "name": "Chronoshift",
+      "why": "Revives the target ally. Use burst to kill them again after the revive."
+    }
+  ],
+  "tips": [
+    "Rewind immediately after a bomb lands to stack the second one for a stun.",
+    "Use Chronoshift on the ally most likely to die, often the carry.",
+    "Time Warp allies into fights or away from danger.",
+    "Throw Time Bomb onto a minion next to the enemy so the explosion still hits them."
+  ],
+  "counterTips": [
+    "Spread out from allies who have a bomb attached.",
+    "Bait Chronoshift before committing your burst.",
+    "Dive him; he has no dash.",
+    "Kill or burst his carry before he can use Chronoshift, or force it out with damage over time first."
+  ],
+  "teamfight": "Backline enabler who revives the carry with Chronoshift and stuns with double bombs.",
+  "vulnerableTo": [
+    "DIVE",
+    "BURST",
+    "ALL_IN",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

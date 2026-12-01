@@ -1,0 +1,91 @@
+{
+  "id": "MasterYi",
+  "roles": [
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "SKIRMISHER",
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 2,
+    "mid": 4,
+    "late": 5
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 3,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 2,
+    "splitpush": 3,
+    "allIn": 3,
+    "roam": 0,
+    "antiTank": 2,
+    "objective": 3
+  },
+  "spikes": [
+    "Level 6 (Highlander)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Hyper-scaling jungler who farms to his item spikes and then resets through teamfights with Alpha Strike and Highlander.",
+  "strengths": [
+    "Huge sustained damage late with true damage from Wuju Style",
+    "Highlander resets on takedowns",
+    "Very fast objectives and split push"
+  ],
+  "weaknesses": [
+    "Weak early, invades punish him",
+    "Point-click crowd control stops his resets",
+    "No crowd control of his own"
+  ],
+  "laning": {
+    "goal": "Farm to item spikes, clean up fights when enemies are low and take objectives quickly.",
+    "tradePattern": "Uses Alpha Strike to dodge abilities and reposition, activates Wuju Style for true damage, and Meditate to tank burst. He looks for resets in fights instead of going first."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Alpha Strike",
+      "why": "Makes him untargetable and dodges skillshots and abilities. Hold your crowd control until he lands."
+    },
+    {
+      "slot": "R",
+      "name": "Highlander",
+      "why": "Movement and attack speed with slow immunity, reset on takedowns. Hard crowd control is the answer, slows do not work."
+    },
+    {
+      "slot": "W",
+      "name": "Meditate",
+      "why": "Heals and reduces damage. Do not throw your burst into it; wait for him to stop channeling."
+    }
+  ],
+  "tips": [
+    "Farm efficiently early and avoid fights before your first items.",
+    "Enter fights late, after the enemy has used crowd control.",
+    "Use Alpha Strike to dodge key spells, not just to gap close.",
+    "Split push and take objectives when the enemy team groups."
+  ],
+  "counterTips": [
+    "Invade him early; he struggles in duels before his first item.",
+    "Hold point-click stuns or knock-ups for after his Alpha Strike.",
+    "Slows do nothing while Highlander is active; use hard crowd control.",
+    "Group up and fight as five; he wants messy skirmishes he can reset in."
+  ],
+  "teamfight": "Late cleanup carry who waits for crowd control to be used, then chains Highlander and Alpha Strike resets through low health targets.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "EARLY_PRESSURE",
+    "BURST",
+    "DISENGAGE"
+  ],
+  "reviewedPatch": "16.23"
+}

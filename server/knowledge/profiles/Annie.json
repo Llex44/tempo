@@ -1,0 +1,36 @@
+{
+  "id": "Annie",
+  "roles": ["MIDDLE", "UTILITY"],
+  "archetypes": ["BURST_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 1, "waveclear": 2, "mobility": 0, "hardCC": 3, "engage": 2, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 3, "roam": 1, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 6 (Summon: Tibbers)", "First item", "Flash plus stun ready"],
+  "playstyle": "Simple point-and-click burst mage who threatens a Flash stun into Tibbers on anyone who walks too close.",
+  "strengths": ["Huge burst with stun", "Flash plus R area stun engage", "Last hits safely with Q mana refund"],
+  "weaknesses": ["Short range for a mage", "No mobility", "Stun is visible, so opponents play around it"],
+  "laning": {
+    "goal": "Farm with Q, build stun stacks, and look for a stun all-in or Flash R once level 6.",
+    "tradePattern": "Short trades with Q when the stun is not ready. With a stun charged, starts with Q or W to stun, then dumps the rest of her combo."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Pyromania", "why": "Every fourth spell stuns. When the stun is charged (visible around her), stay out of range or let her waste it on minions." },
+    { "slot": "R", "name": "Summon: Tibbers", "why": "Area burst plus stun when charged, then a bear that keeps fighting. Respect Flash range when her stun and R are up." }
+  ],
+  "tips": [
+    "Stack stun with E and Q on minions so you always enter a fight with stun ready.",
+    "Flash plus R onto multiple targets is your teamfight. Wait for them to group.",
+    "Use E on yourself or allies to absorb poke and return damage to auto-attackers.",
+    "Play around Flash timing: without it, your engage range is very short."
+  ],
+  "counterTips": [
+    "Watch the stun indicator. When it is charged, keep your distance, especially if she has Flash.",
+    "Outrange her: most mages and marksmen can poke her before she gets in range.",
+    "Do not group tightly when she has Flash and R, she can stun three or more players.",
+    "She has no escape, so ganks with any CC are very effective."
+  ],
+  "teamfight": "Flank engager who Flashes in to stun several targets with Tibbers, then bursts a carry.",
+  "vulnerableTo": ["LONG_RANGE", "POKE", "DIVE", "TANKS"],
+  "reviewedPatch": "16.23"
+}

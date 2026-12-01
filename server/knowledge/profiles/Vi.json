@@ -1,0 +1,85 @@
+{
+  "id": "Vi",
+  "roles": [
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "DIVER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 0,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 2,
+    "antiTank": 2,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 3 (full clear and gank)",
+    "Level 6 (Cease and Desist)",
+    "First item"
+  ],
+  "playstyle": "Point-and-click diver who locks down the priority target with Cease and Desist and shreds armor with Denting Blows.",
+  "strengths": [
+    "Unstoppable targeted ultimate",
+    "Strong early ganks with Vault Breaker",
+    "Armor shred lets her fight tanks"
+  ],
+  "weaknesses": [
+    "Few tools once Q and R are spent",
+    "Kited when her engage is down",
+    "Can get stuck deep after diving"
+  ],
+  "laning": {
+    "goal": "Gank early and often, then dive priority targets in skirmishes for objectives.",
+    "tradePattern": "Charges Vault Breaker in for a knockback, weaves Relentless Force auto resets, and stacks Denting Blows. Ultimate guarantees a lockdown on one target."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Vault Breaker",
+      "why": "Charge-up dash and knockback. You see her charging it, so move sideways or put a minion in her path."
+    },
+    {
+      "slot": "R",
+      "name": "Cease and Desist",
+      "why": "Unstoppable, targeted knockup on one champion. Hold your flash or shield until after it lands."
+    }
+  ],
+  "tips": [
+    "Start charging Vault Breaker from fog so the target cannot react in time.",
+    "Ult the enemy carry, not the closest target. It cannot be stopped.",
+    "Use Blast Shield on the way in so you survive the first burst of damage.",
+    "Gank lanes where your laner has CC to chain after your knockup."
+  ],
+  "counterTips": [
+    "Ward the side lanes and river so you see her Vault Breaker charge-up.",
+    "Do not flash before her ultimate. Save it for after the knockup ends.",
+    "Once Q and R are down she has no reach, so kite her or turn on her.",
+    "Stay grouped with your carry so her dive lands next to your team."
+  ],
+  "teamfight": "Diver who locks down the enemy carry with Cease and Desist and shreds tanks with Denting Blows.",
+  "vulnerableTo": [
+    "KITING",
+    "DISENGAGE",
+    "HARD_CC",
+    "SCALING"
+  ],
+  "reviewedPatch": "16.23"
+}

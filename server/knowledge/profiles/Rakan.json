@@ -1,0 +1,37 @@
+{
+  "id": "Rakan",
+  "roles": ["UTILITY"],
+  "archetypes": ["CATCHER", "ENCHANTER"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 1, "dps": 0, "poke": 1, "waveclear": 0, "mobility": 3, "hardCC": 3, "engage": 3, "peel": 2, "tankiness": 1, "sustain": 1, "splitpush": 0, "allIn": 2, "roam": 3, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (W + E engage)", "Level 6 (charm on a run)", "First support item"],
+  "playstyle": "Hyper-mobile playmaker who dashes in with Grand Entrance, charms multiple targets with his ultimate, then dashes back out to an ally.",
+  "strengths": ["Fast, hard-to-predict engage from long range", "Can save allies with a shield dash", "Strong roams and multi-man engages after 6"],
+  "weaknesses": ["Squishy for an engage support", "Gets stopped cold by CC during his dash", "Little damage or sustain in a pure poke lane"],
+  "laning": {
+    "goal": "Hit level 2 first, threaten W + E all-ins, and roam to mid once the wave state allows.",
+    "tradePattern": "Short trades: W in for the knock-up, follow-up from his ADC, then E back to the ADC to escape. Q pokes and heals when it lands on a champion."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Grand Entrance", "why": "His main engage, a dash with a knock-up on landing. It has a short wind-up, so dodge it with spacing or interrupt it with point-and-click CC." },
+    { "slot": "R", "name": "The Quickness", "why": "Speed boost that charms everyone he runs through. When he is 6 and close, stay spread out so one pass cannot charm your whole team." },
+    { "slot": "E", "name": "Battle Dance", "why": "Dash to an ally, which extends his engage range from wherever his teammates stand. Respect his reach from his ADC and jungler, not just from him." }
+  ],
+  "tips": [
+    "Level 2 on the third wave with W + E is a common kill window. Use it if you will reach level 2 first.",
+    "Use E toward your ADC and then back toward the enemy to reposition before your W, which makes the engage hard to read.",
+    "Combine R and W: activate ultimate, run in, then W to land the knock-up on charmed targets.",
+    "Keep E for escaping when you engage. Diving without a way back is how Rakan dies."
+  ],
+  "counterTips": [
+    "Hold point-and-click or instant CC for when he dashes in. Stopping W wastes his entire engage.",
+    "Poke him early. He is squishy and his heal depends on hitting Q, so a poke lane makes him play passively.",
+    "Do not stand next to his ADC near level 2. Track his W cooldown (around 14 seconds early) and trade when it is down.",
+    "Spread out in fights so his ultimate cannot charm several of you at once."
+  ],
+  "teamfight": "Primary engage who charms and knocks up several targets, then dashes out to peel or shield his carry.",
+  "vulnerableTo": ["HARD_CC", "POKE", "BURST", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

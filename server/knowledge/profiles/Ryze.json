@@ -1,0 +1,37 @@
+{
+  "id": "Ryze",
+  "roles": ["MIDDLE", "TOP"],
+  "archetypes": ["BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 3, "mobility": 1, "hardCC": 1, "engage": 1, "peel": 1, "tankiness": 1, "sustain": 0, "splitpush": 1, "allIn": 1, "roam": 2, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (E-W root combo)", "First item (mana scaling)", "Two items"],
+  "playstyle": "Scaling battle mage who chains spells for sustained damage, roots single targets and repositions teams with Realm Warp.",
+  "strengths": ["High sustained damage in extended fights", "Strong waveclear and map control", "Realm Warp enables roams and team engages"],
+  "weaknesses": ["Weak early before items", "No real escape if caught", "Mana-hungry and relies on cooldowns"],
+  "laning": {
+    "goal": "Farm safely early, scale into mid game and look for Realm Warp plays.",
+    "tradePattern": "Uses E to flux, then W root and Q bursts. Combos reset Q cooldown for constant damage."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Rune Prison", "why": "Roots if you are fluxed by his E, otherwise slows. Avoid standing near fluxed targets when he has W." },
+    { "slot": "R", "name": "Realm Warp", "why": "Teleports his team to a new location. Watch the portal and be ready for an engage or a flank." },
+    { "slot": "Q", "name": "Overload", "why": "Main damage source, resets with other spells. Stay behind minions to block it." }
+  ],
+  "tips": [
+    "Use E to flux targets, then W to root and Q to burst.",
+    "Keep E and W up when the enemy jungler could gank. With no dash, the E into W root is your escape.",
+    "Use Realm Warp to set up engages or quick flanks with your team.",
+    "Stand behind your front line and focus the nearest target. Ryze damage is sustained, not burst."
+  ],
+  "counterTips": [
+    "Pressure him early. He is weak before his first item.",
+    "Stay behind minions to block his Q damage.",
+    "His root needs Spell Flux first. When he fluxes you or a minion next to you, step away before W lands.",
+    "When he Realm Warps, prepare for an engage or flank at the destination."
+  ],
+  "teamfight": "Sustained damage mage who stays behind his front line, chaining spells on whoever is closest and relocating the team with Realm Warp.",
+  "vulnerableTo": ["EARLY_PRESSURE", "DIVE", "BURST", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

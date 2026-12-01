@@ -1,0 +1,37 @@
+{
+  "id": "Kaisa",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN", "ASSASSIN"],
+  "damageType": "MIXED",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 3, "dps": 3, "poke": 2, "waveclear": 2, "mobility": 2, "hardCC": 0, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 2, "roam": 1, "antiTank": 1, "objective": 2 },
+  "spikes": ["First item (first evolve)", "Two items", "Level 6 (Killer Instinct)"],
+  "playstyle": "Hybrid marksman who stacks Plasma for burst, evolves her spells with items and dives with Killer Instinct onto targets her team marks.",
+  "strengths": ["Big burst from Plasma and isolated Icathian Rain", "Killer Instinct dives far onto marked targets", "Evolved E grants invisibility to reposition"],
+  "weaknesses": ["Weak early before her evolves", "Short range for a marksman", "Diving with R is risky without follow-up"],
+  "laning": {
+    "goal": "Farm safely to her first evolve, poke with Void Seeker, and use Killer Instinct when her team lands crowd control.",
+    "tradePattern": "Q on an isolated champion for full missile damage, autos to stack Plasma, and W to detonate stacks. All-ins follow ally crowd control, which also stacks Plasma."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Second Skin", "why": "Plasma stacks detonate for burst based on your missing health. Avoid letting her and her team stack you to full." },
+    { "slot": "R", "name": "Killer Instinct", "why": "Long dash onto a target hit by her Plasma. Stay healthy and grouped when she is marked onto you." },
+    { "slot": "W", "name": "Void Seeker", "why": "Long-range poke that marks you. Dodge it or stay behind minions." }
+  ],
+  "tips": [
+    "Use Q when the target is isolated so every missile hits them.",
+    "Hold Killer Instinct until your team lands crowd control or the target is low.",
+    "Use W to poke and scout from fog.",
+    "Track your evolves. Each one changes how strong your all-in is."
+  ],
+  "counterTips": [
+    "Pressure her early before her first evolve.",
+    "Stand near your minions so her Q missiles spread out.",
+    "Group near your team when she has R up; her dive is a one-way trip without follow-up.",
+    "Dodge Void Seeker to deny her stacks and poke."
+  ],
+  "teamfight": "Waits for a target to be locked down, then dives onto them with Killer Instinct and bursts them with Plasma.",
+  "vulnerableTo": ["HARD_CC", "BURST", "EARLY_PRESSURE", "POKE"],
+  "reviewedPatch": "16.23"
+}

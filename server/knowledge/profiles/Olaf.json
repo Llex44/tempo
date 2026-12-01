@@ -1,0 +1,92 @@
+{
+  "id": "Olaf",
+  "roles": [
+    "TOP",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "JUGGERNAUT",
+    "DIVER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 0,
+    "engage": 2,
+    "peel": 0,
+    "tankiness": 2,
+    "sustain": 3,
+    "splitpush": 2,
+    "allIn": 3,
+    "roam": 0,
+    "antiTank": 2,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 3 (fast clear, axe slows)",
+    "Level 6 (Ragnarok)",
+    "First item"
+  ],
+  "playstyle": "Berserker who chases targets with Undertow slows, gets stronger as he loses health and ignores crowd control with Ragnarok.",
+  "strengths": [
+    "Ragnarok makes him immune to disables while he keeps attacking",
+    "Huge early dueling and life steal at low health",
+    "True damage from Reckless Swing"
+  ],
+  "weaknesses": [
+    "No dash, relies on landing Undertow",
+    "Falls off late",
+    "Kited easily if axes miss"
+  ],
+  "laning": {
+    "goal": "Win early duels, snowball through invades or lane kills before the game goes long.",
+    "tradePattern": "Throws Undertow to slow and shred armor, picks up the axe to reset it, and uses Reckless Swing for true damage. Tough It Out adds attack speed and a shield in extended trades."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Undertow",
+      "why": "Slows and shreds armor; picking up the axe resets it. Dodge it and stand between him and the axe."
+    },
+    {
+      "slot": "R",
+      "name": "Ragnarok",
+      "why": "Immune to disables while he keeps attacking. Use slows before he activates it or kite him."
+    },
+    {
+      "slot": "E",
+      "name": "Reckless Swing",
+      "why": "True damage that costs him health. Do not trade when he is low; his passive makes him stronger."
+    }
+  ],
+  "tips": [
+    "Throw Undertow just past the target so you walk through the axe while chasing.",
+    "Fight when you are low; your passive gives attack speed and life steal.",
+    "Activate Ragnarok before the enemy uses crowd control, not after.",
+    "Take early fights and objectives before you fall off."
+  ],
+  "counterTips": [
+    "Dodge Undertow and stand between him and his axe so he cannot pick it up.",
+    "Kite him; he has no dash.",
+    "Do not trade when he is low; he gets stronger the less health he has.",
+    "Avoid the early game duel and scale; he falls off late."
+  ],
+  "teamfight": "Dives onto the enemy carry with Ragnarok, immune to crowd control while he keeps attacking.",
+  "vulnerableTo": [
+    "KITING",
+    "SCALING",
+    "DISENGAGE",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

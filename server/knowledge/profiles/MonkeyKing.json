@@ -1,0 +1,92 @@
+{
+  "id": "MonkeyKing",
+  "roles": [
+    "TOP",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "DIVER",
+    "SKIRMISHER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 2,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 1,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 1,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (full combo)",
+    "Level 6 (Cyclone)",
+    "First item"
+  ],
+  "playstyle": "Diver who dashes in with Nimbus Strike, shreds armor with Crushing Blow and knocks up the enemy team with Cyclone.",
+  "strengths": [
+    "Cyclone can knock up the enemy team twice",
+    "Warrior Trickster decoy for outplays",
+    "Strong engage and burst"
+  ],
+  "weaknesses": [
+    "Weak into ranged poke in lane",
+    "Falls off against tanks late",
+    "Can be kited when cooldowns are down"
+  ],
+  "laning": {
+    "goal": "Trade with short bursts and build toward a kill threat after level 6.",
+    "tradePattern": "Dashes in with Nimbus Strike, uses Crushing Blow to shred armor and backs out. Warrior Trickster lets him dodge or bait."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Warrior Trickster",
+      "why": "He turns invisible and leaves a decoy. Do not throw your skillshot at the decoy; look for the real one."
+    },
+    {
+      "slot": "R",
+      "name": "Cyclone",
+      "why": "Knocks up nearby enemies and can be recast. Spread out and save your escape until after the first knock-up."
+    },
+    {
+      "slot": "E",
+      "name": "Nimbus Strike",
+      "why": "His dash. Its long range lets him engage from far; track its cooldown."
+    }
+  ],
+  "tips": [
+    "Use Nimbus Strike on minions to close distance and engage.",
+    "Use Warrior Trickster to dodge key skillshots and bait enemies.",
+    "Engage with Cyclone on as many enemies as possible.",
+    "In side lanes, dash in, shred armor and back out with short trades."
+  ],
+  "counterTips": [
+    "Pick a ranged champion and poke him in lane.",
+    "Do not use your skillshot on his decoy; wait for him to reappear.",
+    "Spread out in fights so Cyclone cannot hit several of you.",
+    "Kite him when Nimbus Strike is down; he has little reach without it."
+  ],
+  "teamfight": "Engages with Cyclone on the enemy team, knocking them up twice for his team to follow.",
+  "vulnerableTo": [
+    "KITING",
+    "POKE",
+    "DISENGAGE",
+    "SCALING"
+  ],
+  "reviewedPatch": "16.23"
+}

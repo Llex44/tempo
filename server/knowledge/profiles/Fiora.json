@@ -1,0 +1,37 @@
+{
+  "id": "Fiora",
+  "roles": ["TOP"],
+  "archetypes": ["SKIRMISHER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 5 },
+  "traits": { "burst": 2, "dps": 3, "poke": 1, "waveclear": 2, "mobility": 2, "hardCC": 1, "engage": 0, "peel": 0, "tankiness": 1, "sustain": 2, "splitpush": 3, "allIn": 3, "roam": 0, "antiTank": 3, "objective": 2 },
+  "spikes": ["Level 6 (Grand Challenge)", "First item", "Two items"],
+  "playstyle": "Duelist who hits vitals for true damage, parries key abilities with Riposte and split pushes to win any side lane.",
+  "strengths": ["True %health damage from vitals", "Riposte blocks and counters CC", "Best-in-class split pusher"],
+  "weaknesses": ["Little teamfight presence", "Vulnerable when Riposte is down", "Short range, can be kited"],
+  "laning": {
+    "goal": "Win trades by hitting vitals, parry key spells and take over the side lane after items.",
+    "tradePattern": "Q onto vitals for true damage and a reset, E for attack speed. Riposte the enemy's key ability to stun them."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Riposte", "why": "Parries damage and stuns if she blocks CC. Bait it out with a weaker ability before using your important one." },
+    { "slot": "R", "name": "Grand Challenge", "why": "Reveals four vitals; hitting all heals her and allies. Protect your vitals by moving and do not fight inside the healing zone." },
+    { "slot": "P", "name": "Duelist's Dance", "why": "Vitals appear on one side of you. Turn your body so she must walk around you to hit them." }
+  ],
+  "tips": [
+    "Use Q to hit vitals and dodge skillshots at the same time.",
+    "Riposte the enemy's key CC or damage ability for a stun.",
+    "Split push and force the enemy to send more than one player.",
+    "Use R on a target your team can help kill to heal everyone."
+  ],
+  "counterTips": [
+    "Bait W with minor abilities before using your CC.",
+    "Move so she has to walk around you to hit vitals.",
+    "Pick ranged poke or early pressure to stop her early lane.",
+    "Group and force fights, her teamfighting is weaker than her split push."
+  ],
+  "teamfight": "Side-lane threat who splits and only joins fights to duel one target or clean up.",
+  "vulnerableTo": ["HARD_CC", "KITING", "EARLY_PRESSURE", "POKE"],
+  "reviewedPatch": "16.23"
+}

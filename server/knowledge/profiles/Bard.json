@@ -1,0 +1,36 @@
+{
+  "id": "Bard",
+  "roles": ["UTILITY"],
+  "archetypes": ["CATCHER", "ENCHANTER"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 1, "dps": 0, "poke": 2, "waveclear": 0, "mobility": 2, "hardCC": 3, "engage": 2, "peel": 2, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 1, "roam": 3, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (Q stun near walls)", "Level 6 (Tempered Fate)", "Chime and meep stacks"],
+  "playstyle": "Roaming support who collects chimes across the map, stuns enemies into walls and uses portals and stasis to make plays.",
+  "strengths": ["Long-range stun against walls", "Massive roaming pressure with E portals", "R can save allies or set up engages"],
+  "weaknesses": ["Leaves his ADC alone while roaming", "Squishy and easy to dive", "Stasis can hurt his own team if misused"],
+  "laning": {
+    "goal": "Poke and stun when the enemy stands near a wall or minion, then roam for chimes and picks.",
+    "tradePattern": "Pokes with meep-empowered autos and lands Q through a target into a wall or second unit for a stun."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Cosmic Binding", "why": "Stuns if it hits a wall or a second target after you. Do not stand near walls or in line with a teammate or minion behind you." },
+    { "slot": "R", "name": "Tempered Fate", "why": "Places everyone in an area into stasis. Use the time to reposition, and avoid wasting abilities on stasised enemies." }
+  ],
+  "tips": [
+    "Roam for chimes when your laner can hold the wave, but come back before the enemy all-in level.",
+    "Look for Q angles off walls and through minions to the champion behind.",
+    "Use E portals to open surprise flanks or to escape through walls.",
+    "Aim R on enemies that are about to escape or on objectives to stall a steal."
+  ],
+  "counterTips": [
+    "Stay away from walls when he has Q up, a single stun can turn into a kill.",
+    "Punish his ADC when he leaves to collect chimes, the lane becomes a 2v1.",
+    "Ward his portal routes and track him after he leaves, he often appears from fog in side lanes.",
+    "Do not chase through his portals unless your team can follow."
+  ],
+  "teamfight": "Playmaker who stuns targets into walls, opens flanks with portals and uses stasis to split or save fights.",
+  "vulnerableTo": ["DIVE", "ALL_IN", "EARLY_PRESSURE", "BURST"],
+  "reviewedPatch": "16.23"
+}

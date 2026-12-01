@@ -1,0 +1,37 @@
+{
+  "id": "Akali",
+  "roles": ["MIDDLE", "TOP"],
+  "archetypes": ["ASSASSIN"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 5, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 1, "waveclear": 2, "mobility": 3, "hardCC": 0, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 1, "splitpush": 2, "allIn": 3, "roam": 2, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 6 (two-dash execute)", "First item", "Two items"],
+  "playstyle": "Energy-based assassin who uses her shroud and dashes to dive in, burst one target and slip out untouchable.",
+  "strengths": ["Extreme mobility with E and R", "Shroud makes her untargetable to most single-target spells", "Huge mid-game burst on squishies"],
+  "weaknesses": ["Weak if Q harass is punished early", "Point-and-click and area CC break her combos", "Struggles into tanks and grouped teams late"],
+  "laning": {
+    "goal": "Poke with Q and passive ring, survive to 6, then all in on low targets with two ultimate dashes.",
+    "tradePattern": "Q, step out of the passive ring and auto for the empowered hit, then back off. All-ins start with E or R, use W shroud to dodge the enemy reply and finish with the second R."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Twilight Shroud", "why": "Makes her invisible inside a large smoke zone with a cooldown near 20 seconds. Area spells and control wards or sweepers reveal her, so save your AoE for the shroud." },
+    { "slot": "E", "name": "Shuriken Flip", "why": "Marks the first unit hit so she can dash to it. Stand behind minions to block it, and punish when it is on cooldown." },
+    { "slot": "R", "name": "Perfect Execution", "why": "First dash stuns briefly and the second deals more damage the lower you are. Stay healthy and save CC for after the second cast." }
+  ],
+  "tips": [
+    "Do not spam Q early: energy is your only resource and running dry before an all-in loses the trade.",
+    "Use shroud to break enemy focus or to stay invisible near the tower, not just to escape.",
+    "Hold the second R until the target is low enough for the execute or you need it to escape.",
+    "In fights, flank and wait for key cooldowns before going in, you cannot survive a fresh team."
+  ],
+  "counterTips": [
+    "Stay behind minions so her E cannot land. Without it she has no reliable way to reach you before 6.",
+    "Fight her when W is down. Shroud is her defensive tool, and once used she is easy to lock down.",
+    "Save area damage or a control ward for her shroud. Point-and-click spells cannot target her inside it.",
+    "Stay above execute range after level 6 and back early, the second ultimate cast is her finisher."
+  ],
+  "teamfight": "Flanking assassin who waits for CC to be used, then dives the backline and uses shroud to survive the reply.",
+  "vulnerableTo": ["HARD_CC", "TANKS", "EARLY_PRESSURE", "BURST"],
+  "reviewedPatch": "16.23"
+}

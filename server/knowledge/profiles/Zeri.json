@@ -1,0 +1,90 @@
+{
+  "id": "Zeri",
+  "roles": [
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "MARKSMAN"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 2,
+    "mid": 3,
+    "late": 5
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 3,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Lightning Crash)",
+    "Two items",
+    "Three items"
+  ],
+  "playstyle": "Mobile hypercarry who fires Burst Fire as her main attack, vaults walls with Spark Surge, and overcharges in fights with Lightning Crash.",
+  "strengths": [
+    "Spark Surge vaults walls for huge mobility",
+    "Lightning Crash stacks movement speed for kiting",
+    "Strong late-game sustained damage"
+  ],
+  "weaknesses": [
+    "Low early damage and weak lane",
+    "Short auto range on her basic attacks",
+    "Needs items before she matters"
+  ],
+  "laning": {
+    "goal": "Farm safely with Burst Fire, give up trades when needed, and scale into a late-game kiting threat.",
+    "tradePattern": "Trades with Burst Fire and Ultrashock Laser poke, then uses Spark Surge to dodge engages. Her charged basic attack executes low-health targets."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Spark Surge",
+      "why": "Dash that vaults walls and empowers her Burst Fire. She is easy to catch once it is on cooldown."
+    },
+    {
+      "slot": "R",
+      "name": "Lightning Crash",
+      "why": "Overcharges her with attack and movement speed that stacks with hits. Disengage until it ends."
+    },
+    {
+      "slot": "W",
+      "name": "Ultrashock Laser",
+      "why": "Slowing laser that extends through walls. Do not stand behind terrain thinking you are safe."
+    }
+  ],
+  "tips": [
+    "Use Spark Surge to cross walls when you escape or kite in fights.",
+    "Fire Ultrashock Laser through walls at enemies hiding behind terrain.",
+    "Keep hitting targets during Lightning Crash; the speed and damage grow with hits.",
+    "Use your charged basic attack to execute low minions and champions; check its charge before trading."
+  ],
+  "counterTips": [
+    "Bully her early. Her lane damage is low and her range is short.",
+    "Engage when Spark Surge is down; she cannot escape without it.",
+    "Disengage during Lightning Crash, then re-engage when it ends.",
+    "Use hard CC; her mobility comes from dashes she must cast."
+  ],
+  "teamfight": "Hypercarry who kites around the edge of fights with Lightning Crash speed and dashes over walls to stay safe.",
+  "vulnerableTo": [
+    "EARLY_PRESSURE",
+    "HARD_CC",
+    "BURST",
+    "LONG_RANGE"
+  ],
+  "reviewedPatch": "16.23"
+}

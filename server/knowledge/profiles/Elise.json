@@ -1,0 +1,36 @@
+{
+  "id": "Elise",
+  "roles": ["JUNGLE"],
+  "archetypes": ["ASSASSIN", "BURST_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 5, "mid": 3, "late": 2 },
+  "traits": { "burst": 3, "dps": 1, "poke": 1, "waveclear": 1, "mobility": 2, "hardCC": 2, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (Cocoon ganks)", "First item", "Level 6 (Spider Form rank up)"],
+  "playstyle": "Early-game jungler who swaps between human and spider forms, stuns with Cocoon and dives under towers by dropping aggro with Rappel.",
+  "strengths": ["Among the strongest early gankers", "Cocoon stun into %health burst", "Rappel makes her untargetable and drops tower aggro"],
+  "weaknesses": ["Falls off as the game goes long", "Cocoon is a narrow, minion-blocked skillshot", "Few tools to come back when behind"],
+  "laning": {
+    "goal": "Gank early and often, snowball lanes and convert the lead into objectives before she falls off.",
+    "tradePattern": "Human E Cocoon, Q Neurotoxin and W spiderling, then swap to spider form for Venomous Bite and attack speed from Skittering Frenzy. Rappel to dodge a key spell or tower shot."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Cocoon", "why": "Narrow stun skillshot in human form, blocked by minions. Stay behind your wave when she is nearby, without it her ganks rarely kill." },
+    { "slot": "R", "name": "Spider Form", "why": "Swapping forms gives her a second set of spells. In spider form E is Rappel, which makes her untargetable, so save your CC until she lands." }
+  ],
+  "tips": [
+    "Gank lanes pushed toward the enemy tower: targets near their tower have less room to dodge Cocoon.",
+    "Use Rappel during tower dives to drop aggro, then descend on the target.",
+    "Cast all human spells before swapping to spider form so nothing is left on cooldown unused.",
+    "Turn early kills into dragons, heralds and towers; your power fades if the game slows down."
+  ],
+  "counterTips": [
+    "Stay behind minions to block Cocoon, especially when she is not visible on the map.",
+    "Track her early pathing and ward river; most of her impact comes from ganks before 15 minutes.",
+    "Save CC for after Rappel, she is untargetable while it lasts.",
+    "Play for scaling: once your team has a couple of items, she struggles to kill anyone."
+  ],
+  "teamfight": "Pick threat who Cocoons an exposed carry from fog and bursts them before the main fight starts.",
+  "vulnerableTo": ["SCALING", "TANKS", "HARD_CC", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "Nunu",
+  "roles": [
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "VANGUARD"
+  ],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 0,
+    "poke": 1,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 1,
+    "tankiness": 3,
+    "sustain": 2,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 3,
+    "antiTank": 1,
+    "objective": 3
+  },
+  "spikes": [
+    "Level 2 (snowball gank)",
+    "Level 6 (Absolute Zero)",
+    "First tank item"
+  ],
+  "playstyle": "Roaming tank jungler who ganks with Biggest Snowball Ever! and controls objectives with Consume and Absolute Zero.",
+  "strengths": [
+    "Very strong objective control with Consume",
+    "Long range ganks with snowball",
+    "Absolute Zero zones fights"
+  ],
+  "weaknesses": [
+    "Low damage outside of his ultimate",
+    "Snowball is easy to dodge with vision",
+    "Absolute Zero can be interrupted"
+  ],
+  "laning": {
+    "goal": "Gank lanes with snowball early, secure objectives and roam the map.",
+    "tradePattern": "Rolls a snowball to engage, then roots with Snowball Barrage. Consume heals him and deals heavy damage to monsters and minions."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Biggest Snowball Ever!",
+      "why": "Rolls toward you from long range. Ward river and dodge sideways; it is his main engage."
+    },
+    {
+      "slot": "R",
+      "name": "Absolute Zero",
+      "why": "Channeled zone that deals huge damage at the end. Leave it or interrupt him with crowd control."
+    },
+    {
+      "slot": "Q",
+      "name": "Consume",
+      "why": "Huge damage to monsters. Do not contest objectives against him without a big lead."
+    }
+  ],
+  "tips": [
+    "Use Consume to secure objectives and heal.",
+    "Gank lanes with snowball from fog or unexpected angles.",
+    "Cast Absolute Zero where enemies cannot escape or when they are crowd controlled.",
+    "Roam early; your ganks are some of the strongest early."
+  ],
+  "counterTips": [
+    "Ward river to see his snowball coming.",
+    "Leave Absolute Zero or interrupt it with crowd control.",
+    "Do not contest objectives against him without a big lead.",
+    "Walk out of Snowball Barrage range while he throws; champions hit by the snowballs are rooted at the end."
+  ],
+  "teamfight": "Engages with snowball and zones with Absolute Zero, controlling objectives.",
+  "vulnerableTo": [
+    "KITING",
+    "DISENGAGE",
+    "SPLIT_PUSH"
+  ],
+  "reviewedPatch": "16.23"
+}

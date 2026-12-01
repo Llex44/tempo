@@ -1,0 +1,86 @@
+{
+  "id": "Yorick",
+  "roles": [
+    "TOP"
+  ],
+  "archetypes": [
+    "SPECIALIST",
+    "JUGGERNAUT"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 3,
+    "mobility": 0,
+    "hardCC": 1,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 2,
+    "sustain": 1,
+    "splitpush": 3,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 1,
+    "objective": 3
+  },
+  "spikes": [
+    "Level 6 (Eulogy of the Isles)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Side-lane split pusher who summons ghouls from graves and the Maiden of the Mist to take towers alone.",
+  "strengths": [
+    "Elite split push and tower damage",
+    "Dark Procession traps enemies",
+    "Strong duel with ghouls around"
+  ],
+  "weaknesses": [
+    "No mobility",
+    "Weak when ghouls are killed",
+    "Low teamfight impact"
+  ],
+  "laning": {
+    "goal": "Push side lanes with ghouls and the Maiden, take towers, and force the enemy to answer him.",
+    "tradePattern": "Mourning Mist marks the enemy so ghouls jump on them, Last Rites empowers his auto, and Dark Procession traps the target inside a wall."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Dark Procession",
+      "why": "Wall that traps you. Break it by attacking it or prepare an escape."
+    },
+    {
+      "slot": "R",
+      "name": "Eulogy of the Isles",
+      "why": "Summons the Maiden. Kill her quickly to remove his tower pressure."
+    }
+  ],
+  "tips": [
+    "Mark enemies with Mourning Mist so ghouls jump on them.",
+    "Use Dark Procession behind the enemy to block escape.",
+    "Send the Maiden to push towers while you farm.",
+    "Split push and avoid 5v5 fights."
+  ],
+  "counterTips": [
+    "Kill the ghouls and Maiden first. His damage drops a lot without them.",
+    "Use AoE waveclear to clear his summons.",
+    "Break Dark Procession with autos to escape.",
+    "Send a strong duelist or two players to stop his split push."
+  ],
+  "teamfight": "Side-lane pressure who avoids fights and splits towers with his ghouls.",
+  "vulnerableTo": [
+    "WAVECLEAR",
+    "KITING",
+    "POKE",
+    "TANKS"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Senna",
+  "roles": ["UTILITY", "BOTTOM"],
+  "archetypes": ["MARKSMAN", "ENCHANTER"],
+  "damageType": "AD",
+  "range": "LONG",
+  "power": { "early": 2, "mid": 3, "late": 5 },
+  "traits": { "burst": 1, "dps": 2, "poke": 3, "waveclear": 1, "mobility": 0, "hardCC": 1, "engage": 0, "peel": 2, "tankiness": 0, "sustain": 2, "splitpush": 0, "allIn": 1, "roam": 0, "antiTank": 1, "objective": 0 },
+  "spikes": ["Level 6 (Dawning Shadow)", "First item", "Mist stacks (range grows over the game)"],
+  "playstyle": "Long-range support marksman who pokes and heals with Piercing Darkness, collects Mist to scale, and supports fights globally with her ultimate.",
+  "strengths": ["Outranges most lanes as she collects Mist", "Heals allies while damaging enemies", "Global ultimate shields allies and hits enemies"],
+  "weaknesses": ["Very slow and fragile", "No dash, easily dived", "Weak early before collecting Mist"],
+  "laning": {
+    "goal": "Collect Mist, poke from long range and avoid all-ins until she has enough range and damage.",
+    "tradePattern": "Pokes with autos and Piercing Darkness, which can be cast through allies or minions for extra range. Last Embrace roots the first enemy hit and those near them."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Piercing Darkness", "why": "Long-range poke that hits enemies in a line and heals allies. It can be cast through minions and allies, so its reach is longer than her auto range." },
+    { "slot": "W", "name": "Last Embrace", "why": "Roots the first enemy hit and those near them after a delay. Step away from teammates if it hits you." },
+    { "slot": "R", "name": "Dawning Shadow", "why": "Global beam that damages enemies and shields allies. Track it before committing to fights or dives." }
+  ],
+  "tips": [
+    "Collect Mist from fallen minions and champions. Each one increases your range and damage.",
+    "Cast Piercing Darkness through allies or minions for unexpected extra range.",
+    "Hold Last Embrace to stop a dive on you or your ADC rather than to start trades.",
+    "Use Dawning Shadow globally to shield allies or finish enemies in other lanes."
+  ],
+  "counterTips": [
+    "All-in her early. She has no escape and loses fights before collecting Mist.",
+    "Dive her in fights. She is very squishy and slow to reposition.",
+    "Spread out when her W is cast so you do not get rooted together.",
+    "Track her ultimate before diving. It can save allies from anywhere on the map."
+  ],
+  "teamfight": "Backline sniper who pokes, heals and roots divers, using her ultimate to shield allies or finish low enemies.",
+  "vulnerableTo": ["DIVE", "EARLY_PRESSURE", "ALL_IN", "BURST"],
+  "reviewedPatch": "16.23"
+}

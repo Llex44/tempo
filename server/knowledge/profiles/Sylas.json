@@ -1,0 +1,37 @@
+{
+  "id": "Sylas",
+  "roles": ["MIDDLE", "JUNGLE", "TOP"],
+  "archetypes": ["SKIRMISHER", "BURST_MAGE"],
+  "damageType": "AP",
+  "range": "SHORT",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 2, "poke": 0, "waveclear": 2, "mobility": 2, "hardCC": 2, "engage": 2, "peel": 0, "tankiness": 1, "sustain": 2, "splitpush": 1, "allIn": 3, "roam": 2, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 3 (E-Q-W combo)", "Level 6 (Hijack)", "First item"],
+  "playstyle": "Dive mage who chains onto targets, bursts them with empowered autos and steals the enemy's best ultimate.",
+  "strengths": ["Strong burst and healing in fights", "Steals and reuses enemy ultimates", "Flexible across several roles"],
+  "weaknesses": ["Short range, kited in lane", "Hard CC stops his dive", "Relies on landing the E chain"],
+  "laning": {
+    "goal": "Trade with short-range combos, survive with W healing and look for Hijack plays after 6.",
+    "tradePattern": "Dashes with E, lands the chain to pull in and stun, then Q explosion and W heal. Petricite Burst autos after each spell add area damage."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Abscond / Abduct", "why": "Dash, then a chain that stuns and pulls him in. Dodge the chain to stop his whole combo, it has a long cooldown early." },
+    { "slot": "W", "name": "Kingslayer", "why": "Point-and-click dash that heals more when he is low. Do not trade when he is low and W is up; burst him or back off." },
+    { "slot": "R", "name": "Hijack", "why": "Steals your ultimate. Know what he gains from your team's ultimates before fights and play around his cooldowns." }
+  ],
+  "tips": [
+    "Weave an auto between each spell for Petricite Burst damage.",
+    "Save Kingslayer for when you are low to maximize its healing.",
+    "Use Hijack on the enemy's best teamfight ultimate, such as a big area CC or damage spell.",
+    "Kingslayer is a point-and-click dash. Use it to finish fleeing targets or reposition after the chain."
+  ],
+  "counterTips": [
+    "Dodge his E chain. Without it, he has no way to reach you.",
+    "Poke him from range in lane. He is short-ranged and weak before items.",
+    "Track his Hijack and know what your team's ultimates give him.",
+    "Hold CC for after he dashes in. Stopping his combo ends his threat."
+  ],
+  "teamfight": "Dives with his E chain and Hijack, using the stolen ultimate to swing fights and healing with W.",
+  "vulnerableTo": ["HARD_CC", "POKE", "LONG_RANGE", "ANTI_HEAL"],
+  "reviewedPatch": "16.23"
+}

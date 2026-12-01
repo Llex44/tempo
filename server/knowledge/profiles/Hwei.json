@@ -1,0 +1,37 @@
+{
+  "id": "Hwei",
+  "roles": ["MIDDLE", "UTILITY"],
+  "archetypes": ["CONTROL_MAGE", "ARTILLERY_MAGE"],
+  "damageType": "AP",
+  "range": "LONG",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 3, "dps": 1, "poke": 3, "waveclear": 3, "mobility": 0, "hardCC": 2, "engage": 1, "peel": 2, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 6 (Spiraling Despair)", "First item"],
+  "playstyle": "Long-range control mage with ten spells who pokes from a distance, sets up fears and roots, and executes with Severing Bolt.",
+  "strengths": ["Huge range and versatile spell kit", "Strong waveclear and poke", "Reliable fear and root to set up picks"],
+  "weaknesses": ["Immobile, relies on spacing", "Long cast times on many spells", "Complex to play well under pressure"],
+  "laning": {
+    "goal": "Push and poke from range, land crowd control on targets who step forward, and use Severing Bolt to finish low-health enemies.",
+    "tradePattern": "Pokes with Devastating Fire (QQ) and Molten Fissure (QE). If the enemy walks up, Grim Visage (EQ) fears or Gaze of the Abyss (EW) roots them, followed by Disaster spells."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Subject: Torment", "why": "Holds his fear, root and pull spells. Dodging these is the difference between a trade and a death." },
+    { "slot": "Q", "name": "Subject: Disaster", "why": "Long-range damage, including Severing Bolt, which executes low-health targets from very far away." },
+    { "slot": "R", "name": "Spiraling Despair", "why": "Expanding area slow centered on the first champion hit. Spread out and walk out early." }
+  ],
+  "tips": [
+    "Pick the spell for the moment: QE to clear and poke, EQ to fear, EW to zone, WQ for speed.",
+    "Hold your crowd control until the enemy commits, then follow with Q spells on the stunned target.",
+    "Use Severing Bolt to finish fleeing targets from long range.",
+    "Stay behind your frontline. You have no dash, so spacing is your only defence."
+  ],
+  "counterTips": [
+    "Dodge his crowd control by side-stepping, then all-in while it is on cooldown.",
+    "Dive him with mobile champions; he has no escape.",
+    "Stay spread so Spiraling Despair cannot hit several allies.",
+    "Do not stand still at low health in his range, Severing Bolt is a long-range execute."
+  ],
+  "teamfight": "Backline control mage who zones with fears and roots, pokes at range and executes low-health targets.",
+  "vulnerableTo": ["DIVE", "BURST", "MOBILITY", "ALL_IN"],
+  "reviewedPatch": "16.23"
+}

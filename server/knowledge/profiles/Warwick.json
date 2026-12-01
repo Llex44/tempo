@@ -1,0 +1,92 @@
+{
+  "id": "Warwick",
+  "roles": [
+    "JUNGLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "JUGGERNAUT",
+    "DIVER"
+  ],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 3,
+    "late": 2
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 1,
+    "tankiness": 2,
+    "sustain": 3,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 2,
+    "antiTank": 1,
+    "objective": 2
+  },
+  "spikes": [
+    "Level 3 (full clear)",
+    "Level 6 (Infinite Duress)",
+    "First item"
+  ],
+  "playstyle": "Sustain bruiser who sniffs out low-health enemies with Blood Hunt and pins them with Infinite Duress.",
+  "strengths": [
+    "Strong healing in extended fights",
+    "Blood Hunt tracks low targets across the map",
+    "Infinite Duress suppresses"
+  ],
+  "weaknesses": [
+    "Falls off late",
+    "Kited by ranged champions",
+    "Low burst against tanks"
+  ],
+  "laning": {
+    "goal": "Clear camps quickly, gank low targets, and snowball early skirmishes.",
+    "tradePattern": "Jaws of the Beast heals and follows dashes, Primal Howl reduces damage and fears, and Infinite Duress pins a target."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Infinite Duress",
+      "why": "Leap that suppresses you. Its range scales with his movement speed, so watch Blood Hunt speed."
+    },
+    {
+      "slot": "W",
+      "name": "Blood Hunt",
+      "why": "Shows him low-health enemies and speeds him toward them. Back off when you are low."
+    },
+    {
+      "slot": "E",
+      "name": "Primal Howl",
+      "why": "Reduces his damage taken, then fears nearby enemies. Do not stand next to him when it ends."
+    }
+  ],
+  "tips": [
+    "Gank low-health targets with Blood Hunt speed for a longer ultimate range.",
+    "Use Primal Howl before you take burst, then fear enemies when it ends.",
+    "Hold Jaws of the Beast to follow enemy dashes.",
+    "Path toward lanes where an enemy is low; Blood Hunt reveals them and makes your gank far easier."
+  ],
+  "counterTips": [
+    "Kite him; he has no dash outside his ultimate.",
+    "Do not stay low near him. Blood Hunt reveals and speeds him toward you.",
+    "Build anti-heal to cut his sustain.",
+    "Drag fights late. He falls off against scaling champions."
+  ],
+  "teamfight": "Frontline diver who suppresses carries with Infinite Duress and heals through the fight.",
+  "vulnerableTo": [
+    "KITING",
+    "ANTI_HEAL",
+    "SCALING",
+    "POKE"
+  ],
+  "reviewedPatch": "16.23"
+}

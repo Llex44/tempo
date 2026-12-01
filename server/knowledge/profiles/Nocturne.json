@@ -1,0 +1,90 @@
+{
+  "id": "Nocturne",
+  "roles": [
+    "JUNGLE",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "ASSASSIN",
+    "DIVER"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 0,
+    "waveclear": 2,
+    "mobility": 3,
+    "hardCC": 1,
+    "engage": 3,
+    "peel": 0,
+    "tankiness": 1,
+    "sustain": 1,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 3,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Paranoia)",
+    "First item"
+  ],
+  "playstyle": "Diving jungler who uses Paranoia to blind the enemy team and fly onto a carry from long range.",
+  "strengths": [
+    "Global vision denial with Paranoia",
+    "Spell shield blocks key crowd control",
+    "Strong dives on carries"
+  ],
+  "weaknesses": [
+    "Weak into peel and crowd control",
+    "Falls off against tanky teams",
+    "Needs his ultimate to engage"
+  ],
+  "laning": {
+    "goal": "Farm to level 6, then gank lanes with Paranoia.",
+    "tradePattern": "Throws Duskbringer for speed and damage, then Unspeakable Horror to fear if the target stays close. Shroud of Darkness blocks the next spell."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Paranoia",
+      "why": "Removes vision and lets him fly onto a champion. Group up and stay near allies when he is level 6."
+    },
+    {
+      "slot": "W",
+      "name": "Shroud of Darkness",
+      "why": "Blocks the next spell. Bait it with a lesser spell before using your crowd control."
+    },
+    {
+      "slot": "E",
+      "name": "Unspeakable Horror",
+      "why": "Fears you if you stay in range. Walk away or cleanse it."
+    }
+  ],
+  "tips": [
+    "Use Paranoia on isolated carries to start ganks.",
+    "Time Shroud of Darkness to block the enemy's crowd control.",
+    "Use Duskbringer for speed when chasing or escaping.",
+    "Gank lanes repeatedly once Paranoia is up."
+  ],
+  "counterTips": [
+    "Stay near your team when he is level 6.",
+    "Bait Shroud of Darkness before using your main crowd control.",
+    "Walk out of Unspeakable Horror range before it fears you.",
+    "Pick peel or tanky champions to absorb his dive."
+  ],
+  "teamfight": "Dives onto the enemy carry with Paranoia and fears them while his team follows.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "TANKS",
+    "DISENGAGE"
+  ],
+  "reviewedPatch": "16.23"
+}

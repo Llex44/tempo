@@ -1,0 +1,36 @@
+{
+  "id": "Fizz",
+  "roles": ["MIDDLE"],
+  "archetypes": ["ASSASSIN"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 2, "mid": 5, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 0, "waveclear": 1, "mobility": 3, "hardCC": 1, "engage": 1, "peel": 0, "tankiness": 1, "sustain": 0, "splitpush": 1, "allIn": 3, "roam": 2, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 3 (Q, W, E)", "Level 6 (Chum the Waters)", "First item"],
+  "playstyle": "Slippery assassin who dodges spells with Playful, dashes through targets with Urchin Strike and bursts them after a shark knock-up.",
+  "strengths": ["Untargetable E dodges almost any spell", "Huge burst once level 6", "Passive cuts damage from autos and minions"],
+  "weaknesses": ["Weak early into ranged poke mages", "Melee range, must commit to deal damage", "Dies to CC held for after his E"],
+  "laning": {
+    "goal": "Survive the early lane with E as an escape, then all in or roam with R from level 6.",
+    "tradePattern": "W empowered auto, Q through the target, then E to dodge the reply and land the slam. After 6, he throws R first and dumps the full combo when the shark knocks up."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Playful / Trickster", "why": "Hop that makes him untargetable, his only escape. Hold your key skillshot or CC until he lands, then punish the cooldown." },
+    { "slot": "R", "name": "Chum the Waters", "why": "Fish attaches and a shark knocks up after a delay, larger the farther it flew. Sidestep it, and walk away from teammates once it hits you." }
+  ],
+  "tips": [
+    "Use E to dodge the enemy's key spell or CC, not just to deal damage.",
+    "Throw R from as far away as you can land it, a long-range fish summons a bigger shark.",
+    "Shove with W and roam once level 6, your burst kills side-lane carries quickly.",
+    "Before 6 against ranged mages, trade only when their main spell is on cooldown."
+  ],
+  "counterTips": [
+    "Pressure him with range before level 6; his trades are weak until his ultimate.",
+    "Hold your CC until after his E. Once it is down, he cannot escape.",
+    "When the fish hits you, walk away from your teammates so the shark does not hit them too.",
+    "Build magic resist or a stasis item early; denying his one-combo burst neutralizes him."
+  ],
+  "teamfight": "Flanking assassin who lands R on a carry, bursts them and uses E to dodge the response.",
+  "vulnerableTo": ["EARLY_PRESSURE", "HARD_CC", "POKE", "TANKS"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "Nautilus",
+  "roles": [
+    "UTILITY",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "VANGUARD"
+  ],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 0,
+    "poke": 0,
+    "waveclear": 1,
+    "mobility": 1,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 2,
+    "tankiness": 3,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 3,
+    "roam": 2,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 2 (Q into passive root)",
+    "Level 6 (Depth Charge)",
+    "First tank item"
+  ],
+  "playstyle": "Hook tank who pulls targets with Dredge Line and chains roots, knock-ups and slows onto them.",
+  "strengths": [
+    "Several sources of crowd control",
+    "Point-click Depth Charge engage",
+    "Tanky and hard to kill"
+  ],
+  "weaknesses": [
+    "Low damage",
+    "Dredge Line is predictable",
+    "Struggles against disengage"
+  ],
+  "laning": {
+    "goal": "Land Dredge Line or walk up to root with Staggering Blow, then chain crowd control for his marksman.",
+    "tradePattern": "Hooks with Dredge Line and roots with Staggering Blow on the first attack. Riptide slows and Titan's Wrath shields him while dealing area damage."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Dredge Line",
+      "why": "Long hook. Stay behind minions; hitting a wall pulls him toward it instead."
+    },
+    {
+      "slot": "R",
+      "name": "Depth Charge",
+      "why": "Point-click knock-up that also hits anyone in its path. Spread out when it is coming."
+    },
+    {
+      "slot": "P",
+      "name": "Staggering Blow",
+      "why": "His first attack on each target roots. Do not walk into his melee range."
+    }
+  ],
+  "tips": [
+    "Use Dredge Line on walls to dash forward when there is no target.",
+    "Chain your crowd control in order rather than using it all at once.",
+    "Use Depth Charge on the enemy carry to start fights.",
+    "Walk up for Staggering Blow when the enemy is in melee range."
+  ],
+  "counterTips": [
+    "Stay behind minions to block Dredge Line.",
+    "Spread out against Depth Charge so it hits fewer people.",
+    "Do not walk into melee range; Staggering Blow roots on his first hit.",
+    "Pick disengage or poke to deny his engage."
+  ],
+  "teamfight": "Engages with Depth Charge and Dredge Line, then peels with his remaining crowd control.",
+  "vulnerableTo": [
+    "POKE",
+    "DISENGAGE",
+    "KITING",
+    "LONG_RANGE"
+  ],
+  "reviewedPatch": "16.23"
+}

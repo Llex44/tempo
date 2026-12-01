@@ -1,0 +1,36 @@
+{
+  "id": "Ashe",
+  "roles": ["BOTTOM", "UTILITY"],
+  "archetypes": ["MARKSMAN", "CATCHER"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 3, "late": 4 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 2, "mobility": 0, "hardCC": 2, "engage": 3, "peel": 2, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 0, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 6 (Enchanted Crystal Arrow)", "First item", "Three items"],
+  "playstyle": "Utility marksman who slows everything she hits, pokes with Volley and starts fights from across the map with her arrow.",
+  "strengths": ["Constant slows make her great at kiting", "Global stun engage with R", "Hawkshot gives free vision"],
+  "weaknesses": ["No dash or escape", "Vulnerable to dives and assassins", "Lower burst than other carries"],
+  "laning": {
+    "goal": "Poke and slow with W and autos, set up kills for her support and look for long-range arrow picks.",
+    "tradePattern": "Pokes with W and slowing autos, then uses Q at full stacks to win extended trades. Kites melee enemies with slows."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Enchanted Crystal Arrow", "why": "Global stun that lasts longer the farther it travels. Watch for it after a ward or Hawkshot spots you, and sidestep perpendicular to its path." },
+    { "slot": "W", "name": "Volley", "why": "Cone of slowing arrows blocked by minions. Stay behind the wave to avoid poke that sets up her support." }
+  ],
+  "tips": [
+    "Use R to start fights or to catch a target walking alone. It stuns longer from farther away.",
+    "Stack Q before trades and keep autoing to kite: every attack slows.",
+    "Use Hawkshot to check dragon, baron and brush before committing.",
+    "In fights, peel your own frontline divers with slows before switching to the backline."
+  ],
+  "counterTips": [
+    "Dive her with hard CC, she has no escape.",
+    "Stay behind minions to block Volley and track her R timer when walking alone.",
+    "Sidestep her arrow, it is slow and visible from far away.",
+    "Trade into her when Q is not stacked, her damage is much lower without it."
+  ],
+  "teamfight": "Backline carry who opens with her arrow or catches flankers, then kites and slows the frontline.",
+  "vulnerableTo": ["DIVE", "BURST", "HARD_CC", "ALL_IN"],
+  "reviewedPatch": "16.23"
+}

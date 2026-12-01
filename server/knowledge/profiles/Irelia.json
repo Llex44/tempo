@@ -1,0 +1,37 @@
+{
+  "id": "Irelia",
+  "roles": ["TOP", "MIDDLE"],
+  "archetypes": ["SKIRMISHER", "DIVER"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 3, "poke": 0, "waveclear": 2, "mobility": 3, "hardCC": 2, "engage": 2, "peel": 0, "tankiness": 1, "sustain": 2, "splitpush": 2, "allIn": 3, "roam": 1, "antiTank": 2, "objective": 1 },
+  "spikes": ["Full passive stacks", "Level 6 (Vanguard's Edge)", "First item"],
+  "playstyle": "Dash-reset skirmisher who chains Bladesurge through low minions and marked targets, then all-ins with full passive stacks.",
+  "strengths": ["Extreme mobility through low-health waves", "Huge damage with four passive stacks", "Stun and ultimate mark set up resets"],
+  "weaknesses": ["Needs a low wave or a mark to reset Q", "Stun is a dodgeable skillshot", "Hard crowd control stops her chains"],
+  "laning": {
+    "goal": "Stack passive on the wave, then all-in when the enemy is next to low minions or marked by her stun.",
+    "tradePattern": "Q onto low minions to stack passive, land Flawless Duet to stun and mark, then Q the champion for a reset and fight with full stacks."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Flawless Duet", "why": "Two blades converge to stun and mark. Walk out of the line between them; if it lands, she can Q you twice." },
+    { "slot": "Q", "name": "Bladesurge", "why": "Resets on marked or dying targets. Near a low-health wave she can chain dashes into you." },
+    { "slot": "P", "name": "Ionian Fervor", "why": "At four stacks she gains big attack speed and on-hit damage. Back off when her stacks are full." }
+  ],
+  "tips": [
+    "Stack passive on minions before engaging the champion.",
+    "Mark the target with E or R, then Q to reset and close the gap.",
+    "Charge W to cut physical damage when the enemy bursts you, then release it on them.",
+    "Use your ultimate to mark several targets and slow them with the blade wall."
+  ],
+  "counterTips": [
+    "Keep minion health high around her. Without low minions she cannot chain resets.",
+    "Side-step her E. Without the mark her damage and gap close are limited.",
+    "Trade when her passive stacks have run out, not when they are full.",
+    "Point-and-click crowd control stops her mid-chain and is your best tool."
+  ],
+  "teamfight": "Dives through the enemy team using marks and resets, finishing low targets and chasing carries.",
+  "vulnerableTo": ["HARD_CC", "KITING", "BURST", "POKE"],
+  "reviewedPatch": "16.23"
+}

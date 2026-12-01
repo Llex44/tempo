@@ -1,0 +1,92 @@
+{
+  "id": "Pantheon",
+  "roles": [
+    "TOP",
+    "MIDDLE",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "DIVER",
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": {
+    "early": 5,
+    "mid": 4,
+    "late": 2
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 1,
+    "poke": 2,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 1,
+    "tankiness": 1,
+    "sustain": 0,
+    "splitpush": 1,
+    "allIn": 3,
+    "roam": 3,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 2 (W into empowered Q)",
+    "Level 6 (Grand Starfall)",
+    "First item"
+  ],
+  "playstyle": "Early lane bully who stuns with Shield Vault, bursts with Comet Spear and roams with Grand Starfall.",
+  "strengths": [
+    "Very strong early trades",
+    "Point-click stun with Shield Vault",
+    "Global roams with Grand Starfall"
+  ],
+  "weaknesses": [
+    "Falls off late",
+    "Short range",
+    "Vulnerable once his stun is used"
+  ],
+  "laning": {
+    "goal": "Bully the lane, take plates and roam with Grand Starfall.",
+    "tradePattern": "Pokes with Comet Spear and stuns with Shield Vault. Mortal Will empowers his next spell after several attacks or spells."
+  },
+  "keyAbilities": [
+    {
+      "slot": "W",
+      "name": "Shield Vault",
+      "why": "Point-click stun dash. Stay out of its range when he walks up."
+    },
+    {
+      "slot": "E",
+      "name": "Aegis Assault",
+      "why": "Blocks damage from the front. Go around him or wait for it to end."
+    },
+    {
+      "slot": "R",
+      "name": "Grand Starfall",
+      "why": "Long range leap. Watch for the circle on the ground and get out."
+    }
+  ],
+  "tips": [
+    "Count your Mortal Will stacks and trade when your next spell is empowered.",
+    "Shield Vault into an empowered Comet Spear thrust is your kill combo; walk up only when W is ready.",
+    "Shove the wave before using Grand Starfall so you do not lose much while roaming.",
+    "Aegis Assault faces one direction, so turn it toward the burst or the turret while diving."
+  ],
+  "counterTips": [
+    "Respect Shield Vault range and trade when it is on cooldown, around 13 seconds early.",
+    "Walk behind him during Aegis Assault; it only blocks damage from the front.",
+    "Ping when he leaves lane, and move out of the Grand Starfall circle on the ground.",
+    "Give up a few early plates rather than dying; his damage falls off as the game goes on."
+  ],
+  "teamfight": "Dives onto a squishy carry with Shield Vault and bursts them with empowered spells.",
+  "vulnerableTo": [
+    "SCALING",
+    "KITING",
+    "TANKS"
+  ],
+  "reviewedPatch": "16.23"
+}

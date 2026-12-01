@@ -1,0 +1,37 @@
+{
+  "id": "Sejuani",
+  "roles": ["JUNGLE"],
+  "archetypes": ["VANGUARD"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 3, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 1, "poke": 0, "waveclear": 2, "mobility": 1, "hardCC": 3, "engage": 3, "peel": 2, "tankiness": 3, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 2, "antiTank": 1, "objective": 1 },
+  "spikes": ["Level 3 (Q + E stun ganks)", "Level 6 (Glacial Prison)", "First tank item"],
+  "playstyle": "Front-line tank who ganks with Arctic Assault, stuns targets with Permafrost and starts fights from range with Glacial Prison.",
+  "strengths": ["Multiple hard CC tools", "Strong ganks on melee lanes", "Ultimate starts fights from long range"],
+  "weaknesses": ["Slow clear and low damage early", "Kited after Q is used", "Relies on allies to follow up"],
+  "laning": {
+    "goal": "Clear and gank lanes with melee allies, using Q and E to stun and set up kills.",
+    "tradePattern": "Q knocks up and dashes in, E stuns after four Frost stacks from her and nearby melee allies, then R stuns from long range."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Arctic Assault", "why": "Dash that stops on the first champion and knocks up. Do not stand in a line with your allies when she is close." },
+    { "slot": "R", "name": "Glacial Prison", "why": "Long-range stun with a bigger stun in the middle. Dodge the bola and spread out to avoid the area stun." },
+    { "slot": "E", "name": "Permafrost", "why": "Stuns after four Frost stacks. Melee allies stack it faster, so stay away from her melee teammates." }
+  ],
+  "tips": [
+    "Prioritise ganks for melee laners. Their attacks apply Frost, so Permafrost stuns almost immediately.",
+    "Arctic Assault stops on the first champion hit. Path around the front line or use Flash to reach the carry.",
+    "Throw Glacial Prison at a target in the middle of the enemy team. The shatter stuns everyone around them.",
+    "Your early clear is slow, so plan ganks around lane priority instead of forcing early skirmishes."
+  ],
+  "counterTips": [
+    "Her clear is slow. Invade or contest her camps when she shows on the other side of the map.",
+    "Kite back once Arctic Assault is used. Without it she cannot reach a ranged champion.",
+    "Stay away from her melee allies, since their attacks stack Frost on you toward a stun.",
+    "Spread out in fights so one Glacial Prison cannot stun several of you."
+  ],
+  "teamfight": "Engages with Glacial Prison or Arctic Assault, then locks down the front line with Permafrost stuns.",
+  "vulnerableTo": ["KITING", "PERCENT_HP", "POKE", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

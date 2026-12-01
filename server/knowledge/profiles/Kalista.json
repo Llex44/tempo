@@ -1,0 +1,37 @@
+{
+  "id": "Kalista",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 4, "mid": 3, "late": 2 },
+  "traits": { "burst": 1, "dps": 3, "poke": 2, "waveclear": 3, "mobility": 3, "hardCC": 1, "engage": 2, "peel": 2, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 2, "roam": 0, "antiTank": 1, "objective": 3 },
+  "spikes": ["Level 2 (Rend trades)", "Level 6 (Fate's Call)", "First item"],
+  "playstyle": "Early-game marksman who hops between autos, stacks spears with Rend, and secures objectives with its execute.",
+  "strengths": ["Dominant early lane bully", "Rend secures dragons and Baron", "Mobility from hops makes her hard to catch"],
+  "weaknesses": ["Falls off late", "Bound to her Oathsworn support", "Attack speed slows punish her hops"],
+  "laning": {
+    "goal": "Win the lane with her support, trade with Rend spears, and turn early leads into objectives.",
+    "tradePattern": "Autos and hops to stack spears, then Rend for burst and slow. Pierce through low minions to reset and poke."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Rend", "why": "Rips spears out for damage and slow; resets on kill. Back off when you have many spears in you." },
+    { "slot": "R", "name": "Fate's Call", "why": "Throws her Oathsworn into you for a knock-up. Watch her support's position." },
+    { "slot": "P", "name": "Martial Poise", "why": "Hops after each attack. Slows and crowd control stop her kiting." }
+  ],
+  "tips": [
+    "Hop between every auto with a movement command. Spacing is how you trade without taking damage back.",
+    "Cast Rend when its slow secures a kill or when it kills minions, which refunds it for another cast.",
+    "Stay close to dragon and Baron fights. Rend is one of the strongest objective secures in the game.",
+    "Use Fate's Call to throw your support into the enemy or to pull them out of a bad fight."
+  ],
+  "counterTips": [
+    "Do not stay in long trades. Every auto adds a spear, so step back once several are stacked.",
+    "Slows and crowd control stop her hops, which are her only defence.",
+    "Watch her support's position. Fate's Call can throw them into you from her side.",
+    "Play for the late game. She falls off once both teams have items."
+  ],
+  "teamfight": "Kites front to back with hops and uses Fate's Call to engage or save her support.",
+  "vulnerableTo": ["SCALING", "HARD_CC", "BURST"],
+  "reviewedPatch": "16.23"
+}

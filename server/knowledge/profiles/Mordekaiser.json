@@ -1,0 +1,91 @@
+{
+  "id": "Mordekaiser",
+  "roles": [
+    "TOP",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "JUGGERNAUT"
+  ],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 3,
+    "poke": 1,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 1,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 3,
+    "sustain": 2,
+    "splitpush": 3,
+    "allIn": 3,
+    "roam": 0,
+    "antiTank": 2,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Realm of Death)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Slow juggernaut who wins extended fights with his damage aura and isolates one enemy in Realm of Death.",
+  "strengths": [
+    "Realm of Death takes a carry out of the fight",
+    "Huge sustained damage once his passive is active",
+    "Indestructible shield and heal"
+  ],
+  "weaknesses": [
+    "No dash, easy to kite",
+    "Anti-heal cuts his Indestructible heal",
+    "Weak to poke in lane"
+  ],
+  "laning": {
+    "goal": "Win extended trades with his passive active and threaten kills with Realm of Death after level 6.",
+    "tradePattern": "Pulls with Death's Grasp, hits Obliterate on a single target for bonus damage and activates his passive with three hits. Indestructible stores damage as a shield and heals."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Death's Grasp",
+      "why": "Pulls you into him. Stay out of its range or dodge sideways; without it he cannot reach you."
+    },
+    {
+      "slot": "R",
+      "name": "Realm of Death",
+      "why": "Takes you into a 1v1 and steals your stats. Do not fight him low or without your cooldowns."
+    },
+    {
+      "slot": "Q",
+      "name": "Obliterate",
+      "why": "Bonus damage when it hits only one enemy. Stand near minions to reduce its damage."
+    }
+  ],
+  "tips": [
+    "Activate your passive with three hits before committing to an extended trade.",
+    "Use Death's Grasp to pull a target into Obliterate.",
+    "Realm of Death the enemy carry to take them out of the fight.",
+    "Split push and threaten Realm of Death on anyone who answers."
+  ],
+  "counterTips": [
+    "Kite him; he has no dash and relies on Death's Grasp to reach you.",
+    "Build anti-heal to cut his Indestructible heal.",
+    "Poke him in lane and avoid extended trades when his passive is active.",
+    "Do not fight him low when he has Realm of Death up."
+  ],
+  "teamfight": "Front-to-back brawler who isolates the enemy carry with Realm of Death and drains the team with his passive aura.",
+  "vulnerableTo": [
+    "KITING",
+    "POKE",
+    "ANTI_HEAL",
+    "LONG_RANGE"
+  ],
+  "reviewedPatch": "16.23"
+}

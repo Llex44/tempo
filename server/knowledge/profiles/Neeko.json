@@ -1,0 +1,92 @@
+{
+  "id": "Neeko",
+  "roles": [
+    "MIDDLE",
+    "UTILITY"
+  ],
+  "archetypes": [
+    "BURST_MAGE",
+    "CATCHER"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 0,
+    "poke": 2,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 3,
+    "engage": 2,
+    "peel": 1,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 2,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 3 (root into Q)",
+    "Level 6 (Pop Blossom)",
+    "First item"
+  ],
+  "playstyle": "Burst mage who disguises herself, roots with Tangle-Barbs and leaps into Pop Blossom to stun the enemy team.",
+  "strengths": [
+    "Disguise lets her hide engage",
+    "Tangle-Barbs root grows through enemies",
+    "Pop Blossom can stun several targets"
+  ],
+  "weaknesses": [
+    "Squishy if her disguise is seen through",
+    "Pop Blossom has a visible wind-up when not disguised",
+    "Low damage if her root misses"
+  ],
+  "laning": {
+    "goal": "Poke with Blooming Burst, land Tangle-Barbs and look for roams or Pop Blossom engages.",
+    "tradePattern": "Roots with Tangle-Barbs, then hits Blooming Burst for multiple blooms. Shapesplitter clones bait or provide escape."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Tangle-Barbs",
+      "why": "Root that gets bigger and longer after passing through a unit. Sidestep it or stay out of its line."
+    },
+    {
+      "slot": "R",
+      "name": "Pop Blossom",
+      "why": "Leaps up and stuns everyone nearby on landing. Get out of range during the wind-up."
+    },
+    {
+      "slot": "P",
+      "name": "Inherent Glamour",
+      "why": "She can disguise as an ally or minion. Watch for out-of-place champions and check health bars."
+    }
+  ],
+  "tips": [
+    "Disguise as an ally to approach the enemy before casting Pop Blossom.",
+    "Throw Tangle-Barbs through minions to make it larger.",
+    "Use Shapesplitter to bait skillshots or escape.",
+    "Combine your stun with a team follow-up to burst a target."
+  ],
+  "counterTips": [
+    "Watch for an extra ally or minion moving strangely; it may be her.",
+    "Move out of Pop Blossom range during the wind-up.",
+    "Dodge Tangle-Barbs by moving sideways.",
+    "Punish her when her root is on cooldown."
+  ],
+  "teamfight": "Disguised engage threat who stuns several enemies with Pop Blossom and bursts them.",
+  "vulnerableTo": [
+    "DIVE",
+    "BURST",
+    "POKE",
+    "MOBILITY"
+  ],
+  "reviewedPatch": "16.23"
+}

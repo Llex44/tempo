@@ -1,0 +1,90 @@
+{
+  "id": "Locke",
+  "roles": [
+    "JUNGLE",
+    "TOP"
+  ],
+  "archetypes": [
+    "ASSASSIN",
+    "SKIRMISHER"
+  ],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 1,
+    "waveclear": 1,
+    "mobility": 2,
+    "hardCC": 0,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 1,
+    "sustain": 1,
+    "splitpush": 1,
+    "allIn": 2,
+    "roam": 1,
+    "antiTank": 2,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 6 (Purgatory)",
+    "First item"
+  ],
+  "playstyle": "Melee exorcist who tags targets with Ritual Nails, teleports in with Ashen Pursuit and finishes them with the Purgatory execute.",
+  "strengths": [
+    "On-hit damage grows against low health targets",
+    "Ashen Pursuit resets on takedowns",
+    "Purgatory execute grows each time it seals a champion"
+  ],
+  "weaknesses": [
+    "No hard crowd control in his kit",
+    "Soul Ignition drains his own health while active",
+    "Melee range once his engage is used"
+  ],
+  "laning": {
+    "goal": "Land Ritual Nails, then commit with Ashen Pursuit when the target is slowed and in range of an execute.",
+    "tradePattern": "Throws Ritual Nails to mark and slow, then attacks to consume the nails for bonus damage. Uses Ashen Pursuit to teleport in and dash with his next attack, and Soul Ignition for speed in extended fights."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Ritual Nails",
+      "why": "Long range nails that slow and mark you. His attacks consume the marks for bonus damage, so being hit is the signal he will follow up."
+    },
+    {
+      "slot": "E",
+      "name": "Ashen Pursuit",
+      "why": "His gap closer: a teleport followed by a dash on his next attack. It resets on takedowns, so do not let him clean up low health allies."
+    },
+    {
+      "slot": "R",
+      "name": "Purgatory",
+      "why": "Area that slows and marks, then seals away marked champions below a health threshold. Get out of the zone and do not drop low while marked."
+    }
+  ],
+  "tips": [
+    "Land Ritual Nails before going in; consuming several nails with attacks is most of your damage.",
+    "Hold Ashen Pursuit for targets you can finish so the reset lets you chain to the next one.",
+    "Cast Purgatory when several enemies are already damaged to stack its permanent threshold.",
+    "End Soul Ignition early if the fight goes wrong so you do not keep paying health."
+  ],
+  "counterTips": [
+    "Dodge Ritual Nails. Without the marks and slow his engage is much weaker.",
+    "Keep crowd control for after his Ashen Pursuit teleport; he has no other escape.",
+    "Burst him while Soul Ignition is active, since it drains his own health.",
+    "Back off when low health and marked by Purgatory instead of trying to fight through it."
+  ],
+  "teamfight": "Flanks for wounded targets, uses Purgatory on a damaged group and chains Ashen Pursuit resets through takedowns.",
+  "vulnerableTo": [
+    "HARD_CC",
+    "BURST",
+    "DISENGAGE"
+  ],
+  "reviewedPatch": "16.23"
+}

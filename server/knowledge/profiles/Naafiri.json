@@ -1,0 +1,91 @@
+{
+  "id": "Naafiri",
+  "roles": [
+    "MIDDLE",
+    "JUNGLE"
+  ],
+  "archetypes": [
+    "ASSASSIN"
+  ],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 3,
+    "dps": 1,
+    "poke": 2,
+    "waveclear": 2,
+    "mobility": 3,
+    "hardCC": 0,
+    "engage": 1,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 1,
+    "splitpush": 1,
+    "allIn": 2,
+    "roam": 3,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 3 (full combo)",
+    "Level 6 (Hounds' Pursuit)",
+    "First item"
+  ],
+  "playstyle": "Pack assassin who pokes with Darkin Daggers, then dashes in with Hounds' Pursuit and her packmates to burst a single target.",
+  "strengths": [
+    "High burst on squishy targets",
+    "Untargetable moment from The Call of the Pack",
+    "Strong roams after level 6"
+  ],
+  "weaknesses": [
+    "Weak into tanks",
+    "Low damage when packmates are killed",
+    "Struggles against hard crowd control"
+  ],
+  "laning": {
+    "goal": "Poke with Darkin Daggers, push the wave and roam after level 6.",
+    "tradePattern": "Hits Darkin Daggers so her packmates leap onto the target, then follows with Eviscerate. All-ins use Hounds' Pursuit to dash in and The Call of the Pack to become untargetable and spawn more packmates."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Darkin Daggers",
+      "why": "Two daggers that bleed and send packmates onto you. Dodge them or stand behind minions."
+    },
+    {
+      "slot": "R",
+      "name": "Hounds' Pursuit",
+      "why": "Her dash onto a champion, recast on takedown. Track its cooldown; she cannot reach you without it."
+    },
+    {
+      "slot": "W",
+      "name": "The Call of the Pack",
+      "why": "Makes her untargetable and spawns more packmates. Hold your crowd control until it ends."
+    }
+  ],
+  "tips": [
+    "Land Darkin Daggers to send your pack onto the target before committing.",
+    "Use The Call of the Pack to dodge key spells and empower your pack.",
+    "Roam after pushing the wave; your burst is strongest on isolated targets.",
+    "Use Eviscerate to recall and heal packmates during long fights."
+  ],
+  "counterTips": [
+    "Stand behind minions to block Darkin Daggers.",
+    "Kill her packmates with area damage to cut her damage.",
+    "Hold crowd control until after The Call of the Pack ends.",
+    "Pick a tanky champion; she struggles to kill tanks."
+  ],
+  "teamfight": "Flanking assassin who dives onto a squishy carry with Hounds' Pursuit and resets on takedowns.",
+  "vulnerableTo": [
+    "TANKS",
+    "HARD_CC",
+    "WAVECLEAR",
+    "DISENGAGE"
+  ],
+  "reviewedPatch": "16.23"
+}

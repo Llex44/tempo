@@ -1,0 +1,90 @@
+{
+  "id": "Leona",
+  "roles": [
+    "UTILITY"
+  ],
+  "archetypes": [
+    "VANGUARD"
+  ],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 1,
+    "dps": 0,
+    "poke": 0,
+    "waveclear": 0,
+    "mobility": 1,
+    "hardCC": 3,
+    "engage": 3,
+    "peel": 2,
+    "tankiness": 3,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 3,
+    "roam": 2,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 2 (E into Q)",
+    "Level 6 (Solar Flare)",
+    "First tank item"
+  ],
+  "playstyle": "All-in engage support who dashes in with Zenith Blade, stuns with her shield and chains crowd control until her carry finishes the target.",
+  "strengths": [
+    "Level 2 all-in is among the strongest bot lane threats",
+    "Long chain of hard crowd control",
+    "Very tanky while engaging"
+  ],
+  "weaknesses": [
+    "Almost no way to trade if Zenith Blade misses",
+    "Poke and disengage make her lane miserable",
+    "No way out after committing"
+  ],
+  "laning": {
+    "goal": "Hit level 2 first, force all-ins when the enemy steps up and set up kills for her marksman.",
+    "tradePattern": "Zenith Blade onto a target, Shield of Daybreak stun on arrival, then Eclipse for resistances and damage. Her passive mark lets allies deal bonus damage, so she wants her carry attacking right behind her."
+  },
+  "keyAbilities": [
+    {
+      "slot": "E",
+      "name": "Zenith Blade",
+      "why": "Her engage. It is a narrow line skillshot that roots her target and pulls her in; step sideways out of it or stand behind minions. When it is on cooldown she cannot start a fight."
+    },
+    {
+      "slot": "Q",
+      "name": "Shield of Daybreak",
+      "why": "Her next attack stuns. If she reaches you, expect a stun, so do not walk into melee range when it is up."
+    },
+    {
+      "slot": "R",
+      "name": "Solar Flare",
+      "why": "Long range area stun in the center and slow on the edge. Spread out in fights and move away from the edge when you see the beam falling."
+    }
+  ],
+  "tips": [
+    "Race to level 2 by helping push the first waves, then engage the moment you have E and Q.",
+    "Only throw Zenith Blade when your marksman is in range to follow up.",
+    "Use Eclipse before you go in so its resistances are up while you take the enemy burst.",
+    "In fights, Solar Flare the backline or the largest group and then walk in behind it."
+  ],
+  "counterTips": [
+    "Stay behind your caster minions so Zenith Blade has no clean line to you.",
+    "Punish her right after Zenith Blade misses. It is on a long cooldown early, around 12 seconds.",
+    "Pick poke or disengage: if she cannot walk up to you she has nothing to do in lane.",
+    "Do not fight her level 2 spike at level 1. Back off when her wave crashes first."
+  ],
+  "teamfight": "Frontline initiator who dives the most valuable target with Zenith Blade and Solar Flare and soaks damage while her team follows.",
+  "vulnerableTo": [
+    "POKE",
+    "DISENGAGE",
+    "KITING",
+    "LONG_RANGE"
+  ],
+  "reviewedPatch": "16.23"
+}

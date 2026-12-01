@@ -1,0 +1,37 @@
+{
+  "id": "Akshan",
+  "roles": ["MIDDLE", "TOP"],
+  "archetypes": ["MARKSMAN", "ASSASSIN"],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": { "early": 4, "mid": 4, "late": 2 },
+  "traits": { "burst": 2, "dps": 2, "poke": 1, "waveclear": 1, "mobility": 3, "hardCC": 0, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 0, "splitpush": 1, "allIn": 2, "roam": 3, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 2 (Q plus passive)", "Level 6 (Comeuppance)", "First item"],
+  "playstyle": "Short-range skirmisher who bullies melee lanes with his double-shot passive, roams with camouflage and revives allies by killing their killers.",
+  "strengths": ["Strong early trades off passive and Q", "Swing makes him slippery and hard to gank", "Revives allies by killing Scoundrels"],
+  "weaknesses": ["Short range for a marksman", "Falls off against tanks and late teamfights", "Fragile if caught without E"],
+  "laning": {
+    "goal": "Bully melee opponents with passive procs, shove and roam with W to find kills and reset Scoundrel marks.",
+    "tradePattern": "Short trades of Q through minions plus autos to proc the three-hit passive, which also shields him. Cancels the second shot for move speed when kiting out."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Heroic Swing", "why": "His main mobility and damage tool. Colliding with a champion or terrain knocks him off, so body block or CC him mid-swing." },
+    { "slot": "R", "name": "Comeuppance", "why": "Channel that locks on and fires bullets scaling with missing health. Break line of sight or put a minion or ally in the way to block it." },
+    { "slot": "W", "name": "Going Rogue", "why": "Camouflage roam tool and Scoundrel revive. If you killed one of his allies, he gets bonus value killing you, so do not stay alone near terrain." }
+  ],
+  "tips": [
+    "Trade in bursts of three hits: the passive proc and shield win short trades against melee champions.",
+    "Shove and roam with W after killing a wave, camouflage lets you reach side lanes unseen.",
+    "Swing only with an escape angle in mind, colliding with a champion ends the swing early.",
+    "In fights, hunt Scoundrels to revive allies, a single kill can flip a lost fight."
+  ],
+  "counterTips": [
+    "Pick or play a lane that can absorb his early trades with range or sustain, he falls off as the game goes on.",
+    "Stay near minions when he channels R. The bullets hit the first unit in the way.",
+    "Walk into his E path to knock him off the swing, then punish with CC.",
+    "Track him on the map after he shoves. His W lets him roam quickly through terrain and brush."
+  ],
+  "teamfight": "Flanker who swings in to pick off low targets and revives teammates by finishing their killers.",
+  "vulnerableTo": ["HARD_CC", "TANKS", "SCALING", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "Varus",
+  "roles": [
+    "BOTTOM",
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "MARKSMAN",
+    "ARTILLERY_MAGE"
+  ],
+  "damageType": "AD",
+  "range": "LONG",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 3,
+    "waveclear": 2,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 1,
+    "peel": 1,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 0,
+    "antiTank": 2,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 2 (Q poke)",
+    "Level 6 (Chain of Corruption)",
+    "First item"
+  ],
+  "playstyle": "Long-range poke marksman who charges Piercing Arrow and roots with Chain of Corruption.",
+  "strengths": [
+    "Long-range poke with Piercing Arrow",
+    "Chain of Corruption roots and spreads",
+    "Can build lethality or on-hit"
+  ],
+  "weaknesses": [
+    "No dash",
+    "Weak when caught",
+    "Relies on landing skillshots"
+  ],
+  "laning": {
+    "goal": "Poke the enemy with Piercing Arrow, push with Hail of Arrows, and pick off targets with his ultimate.",
+    "tradePattern": "Pokes with charged Piercing Arrow. Stacks Blight with auto-attacks, then pops it with Q or E for burst."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Piercing Arrow",
+      "why": "Long-range poke. Watch his charge and move side to side when he holds it."
+    },
+    {
+      "slot": "R",
+      "name": "Chain of Corruption",
+      "why": "Roots the first champion hit and spreads to nearby allies. Spread out when he has it."
+    }
+  ],
+  "tips": [
+    "Use charged Piercing Arrow on enemies who are farming or out of position.",
+    "Stack Blight with auto-attacks before using Q or E in a real fight.",
+    "Throw Chain of Corruption on the front enemy so it spreads into the backline.",
+    "Hail of Arrows reduces healing. Use it on sustain-heavy enemies."
+  ],
+  "counterTips": [
+    "Walk side to side when he holds Piercing Arrow.",
+    "Spread out against Chain of Corruption so it does not spread.",
+    "Dive him. He has no escape.",
+    "Use hard engage or dashes. He struggles to escape."
+  ],
+  "teamfight": "Long-range damage dealer who pokes before the fight and opens with Chain of Corruption.",
+  "vulnerableTo": [
+    "DIVE",
+    "HARD_CC",
+    "ALL_IN",
+    "MOBILITY"
+  ],
+  "reviewedPatch": "16.23"
+}

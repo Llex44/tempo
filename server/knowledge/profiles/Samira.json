@@ -1,0 +1,37 @@
+{
+  "id": "Samira",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN", "ASSASSIN"],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 2, "poke": 0, "waveclear": 1, "mobility": 2, "hardCC": 0, "engage": 1, "peel": 0, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 3, "roam": 0, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 2 with an engage support", "Level 6 (Inferno Trigger)", "First item"],
+  "playstyle": "Short-range all-in marksman who dashes into fights, builds style rank by mixing attacks and abilities, and wipes groups with her ultimate.",
+  "strengths": ["Explosive all-ins with an engage support", "Blade Whirl blocks projectiles", "Ultimate resets snowball messy teamfights"],
+  "weaknesses": ["Short range, easy to poke out", "Needs to dive to deal damage", "Hard CC stops her ultimate"],
+  "laning": {
+    "goal": "Survive poke, then all-in with her support once the enemy uses key CC or she reaches level 6.",
+    "tradePattern": "Short trades with Flair, all-ins with Wild Rush and Blade Whirl. She weaves different attacks and abilities to reach S rank, then channels Inferno Trigger in the middle of the enemy."
+  },
+  "keyAbilities": [
+    { "slot": "W", "name": "Blade Whirl", "why": "Destroys enemy projectiles for a short time. Hold your key skillshots until it ends, around 30 seconds cooldown early." },
+    { "slot": "E", "name": "Wild Rush", "why": "Dash through a unit, and it resets on takedowns. Once used, she cannot escape, so punish her for diving." },
+    { "slot": "R", "name": "Inferno Trigger", "why": "Requires her S rank. Interrupt it with hard CC or walk out of range; staying inside it is lethal." }
+  ],
+  "tips": [
+    "Count your style rank before diving. Without S rank you cannot use your ultimate.",
+    "Use Blade Whirl to block the key projectile, such as a hook or a poke spell, not just for damage.",
+    "Dive after the enemy uses their best CC. Hard CC during your ultimate wastes it.",
+    "Play with an engage support. Your burst is strongest when they start the fight."
+  ],
+  "counterTips": [
+    "Poke her early. She has short range and no sustain without items.",
+    "Hold point-and-click CC for when she dives. Stopping her ultimate ends her damage.",
+    "Do not throw key skillshots while her Blade Whirl is active.",
+    "Kite back after she dashes in. Without E or W she has no escape."
+  ],
+  "teamfight": "Dives into the enemy after the first CC is used, building style and channeling Inferno Trigger for resets.",
+  "vulnerableTo": ["HARD_CC", "POKE", "LONG_RANGE", "DISENGAGE"],
+  "reviewedPatch": "16.23"
+}

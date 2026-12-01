@@ -1,0 +1,37 @@
+{
+  "id": "Jhin",
+  "roles": ["BOTTOM"],
+  "archetypes": ["MARKSMAN", "CATCHER"],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 2, "waveclear": 2, "mobility": 0, "hardCC": 2, "engage": 1, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 1, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 2 (fourth shot plus Q)", "Level 6 (Curtain Call)", "First item"],
+  "playstyle": "Methodical marksman who trades with his empowered fourth shot, roots marked targets from across the screen and executes with Curtain Call.",
+  "strengths": ["Huge burst from the fourth shot", "Long-range root with Deadly Flourish", "Curtain Call picks off and finishes from very far"],
+  "weaknesses": ["Fixed attack speed, low sustained damage", "No dash, easy to dive", "Reload windows leave him exposed"],
+  "laning": {
+    "goal": "Trade with the fourth shot and Dancing Grenade, set traps in brushes, and use W and R to pick off targets.",
+    "tradePattern": "Times his fourth shot for a crit, bounces Dancing Grenade off a dying minion, and roots anyone he or his allies have damaged with Deadly Flourish."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Whisper", "why": "His fourth shot always crits and executes. Count his shots and step back when the fourth is loaded; trade during his reload." },
+    { "slot": "W", "name": "Deadly Flourish", "why": "Very long-range root on anyone he or his team has recently hit. Stay out of its line after taking damage." },
+    { "slot": "R", "name": "Curtain Call", "why": "Four long-range shots that slow and execute. Move unpredictably or break line through walls while he channels." }
+  ],
+  "tips": [
+    "Count your shots and trade only with the fourth shot loaded.",
+    "Bounce Dancing Grenade off a minion that is about to die so it gains damage before hitting the champion.",
+    "Place Captive Audience traps in brushes and on escape paths before fights.",
+    "Use Curtain Call from safety to finish fleeing targets or start fights with slows."
+  ],
+  "counterTips": [
+    "Trade right after his fourth shot or while he reloads.",
+    "Dive him; he has no dash and low attack speed.",
+    "Do not stand still after being hit; his W root follows any damage from his team.",
+    "Walk sideways or behind walls when he channels Curtain Call."
+  ],
+  "teamfight": "Picks targets off with W and Curtain Call before the fight, then bursts low enemies with crits.",
+  "vulnerableTo": ["DIVE", "ALL_IN", "SUSTAINED_DPS"],
+  "reviewedPatch": "16.23"
+}

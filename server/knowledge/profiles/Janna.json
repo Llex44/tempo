@@ -1,0 +1,37 @@
+{
+  "id": "Janna",
+  "roles": ["UTILITY"],
+  "archetypes": ["ENCHANTER"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 3, "late": 4 },
+  "traits": { "burst": 0, "dps": 0, "poke": 2, "waveclear": 1, "mobility": 2, "hardCC": 2, "engage": 0, "peel": 3, "tankiness": 0, "sustain": 2, "splitpush": 0, "allIn": 0, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 2 (Zephyr poke plus shield)", "Level 6 (Monsoon)", "First item"],
+  "playstyle": "Disengage enchanter who pokes with autos and Zephyr, shields her carry, and blows away any engage with Howling Gale and Monsoon.",
+  "strengths": ["Best-in-class disengage and peel", "Shield boosts her carry's trades", "Fast and slippery with Zephyr's passive speed"],
+  "weaknesses": ["Very little kill pressure of her own", "Squishy against poke and burst", "Cannot start fights for her team"],
+  "laning": {
+    "goal": "Poke the enemy support, shield her carry's trades, and make every enemy engage fail.",
+    "tradePattern": "Autos and Zephyr pokes on whoever steps up, Eye Of The Storm on her carry when they trade. Howling Gale and Monsoon answer any all-in."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Howling Gale", "why": "Knock-up tornado that grows while she charges it. Its path is visible, so side-step it or force it early." },
+    { "slot": "R", "name": "Monsoon", "why": "Pushes everyone away from her and heals her team. Engage after she uses it or from a different angle." },
+    { "slot": "E", "name": "Eye Of The Storm", "why": "Shield plus bonus AD on her ally. Do not trade into a shielded carry; wait for it to break or expire." }
+  ],
+  "tips": [
+    "Shield your carry right as they auto the enemy, the bonus damage wins the trade.",
+    "Hold Howling Gale for the enemy engage instead of using it to poke.",
+    "Monsoon can push divers away from your carry or knock a target into your team, aim it by positioning behind them.",
+    "Shield your tower when it is being dived, it absorbs damage and boosts its shots."
+  ],
+  "counterTips": [
+    "Bait out Howling Gale and Monsoon before going all in.",
+    "Poke her down early; she is squishy and has little damage.",
+    "Engage from multiple angles so one Monsoon cannot stop everyone.",
+    "Pick long-range poke supports that chip her without walking into her knock-ups."
+  ],
+  "teamfight": "Peels for her carry with shields, a knock-up tornado and Monsoon to disengage any dive.",
+  "vulnerableTo": ["POKE", "BURST", "LONG_RANGE"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Shaco",
+  "roles": ["JUNGLE", "UTILITY"],
+  "archetypes": ["ASSASSIN", "SPECIALIST"],
+  "damageType": "MIXED",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 3, "late": 2 },
+  "traits": { "burst": 3, "dps": 1, "poke": 0, "waveclear": 1, "mobility": 2, "hardCC": 1, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 2, "allIn": 2, "roam": 2, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 2 or 3 (box clear and early ganks)", "Level 6 (Hallucinate)", "First item"],
+  "playstyle": "Trickster who invades and ganks through invisibility, fears with Jack In The Box and bursts isolated targets with Backstab.",
+  "strengths": ["Hard to track early with invisibility", "Boxes create safe zones and surprise fears", "Excellent at picking off isolated targets"],
+  "weaknesses": ["Low impact against grouped teams", "Falls off if he does not snowball", "Squishy once revealed"],
+  "laning": {
+    "goal": "Invade and gank early, steal camps and snowball through picks before teams group.",
+    "tradePattern": "Deceive in for a crit Backstab, Two-Shiv Poison to slow, and fights near pre-placed boxes that fear and damage targets."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Deceive", "why": "Short blink into invisibility. A control ward or sweeper reveals him, and he cannot reposition again for around 13 seconds early." },
+    { "slot": "W", "name": "Jack In The Box", "why": "Invisible after a delay and fears anyone nearby. Avoid fighting near brush or camps he could have trapped." },
+    { "slot": "R", "name": "Hallucinate", "why": "Creates a clone that explodes into boxes when it dies. Kill the clone away from your team, or target the real Shaco." }
+  ],
+  "tips": [
+    "Place boxes before you gank or at enemy camps you plan to invade.",
+    "Use Deceive to reach a target from behind for the Backstab crit.",
+    "Track the enemy jungler and steal camps when they are on the other side.",
+    "Focus isolated targets. Grouped teams shut you down."
+  ],
+  "counterTips": [
+    "Carry a control ward or sweeper when he is near. Revealing him ruins his plan.",
+    "Clear boxes by attacking them, preferably with ranged champions or abilities.",
+    "Stay close to allies early, especially as a jungler. He hunts players who are alone in fog.",
+    "Do not chase him into fog or brush where boxes are likely."
+  ],
+  "teamfight": "Flank threat who waits for an isolated target or a split, then bursts and escapes with Deceive and clones.",
+  "vulnerableTo": ["TANKS", "SCALING", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Gnar",
+  "roles": ["TOP"],
+  "archetypes": ["SPECIALIST", "VANGUARD"],
+  "damageType": "AD",
+  "range": "SHORT",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 2, "dps": 2, "poke": 2, "waveclear": 2, "mobility": 2, "hardCC": 3, "engage": 2, "peel": 2, "tankiness": 2, "sustain": 0, "splitpush": 1, "allIn": 2, "roam": 0, "antiTank": 2, "objective": 1 },
+  "spikes": ["Level 6 (Mega Gnar ultimate)", "First item"],
+  "playstyle": "Ranged kiter in Mini form who transforms into a tanky Mega Gnar with area stuns once his Rage bar fills.",
+  "strengths": ["Ranged harass in Mini form", "Mega Gnar ultimate into a wall wins teamfights", "Hop makes Mini Gnar slippery"],
+  "weaknesses": ["Mini Gnar is fragile when caught", "Transformation timing is hard to control", "Weak if forced to fight at the wrong Rage"],
+  "laning": {
+    "goal": "Kite and poke in Mini form, avoid all-ins, and fight when he is about to transform.",
+    "tradePattern": "Mini Gnar pokes with autos and Boomerang Throw, stacking Hyper for bonus damage. Near full Rage he walks in so he transforms mid-fight and uses Wallop and GNAR! into walls."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Rage Gene", "why": "Watch his Rage bar. Fight Mini Gnar when it is low, and back off when it is nearly full or he is already Mega." },
+    { "slot": "R", "name": "GNAR!", "why": "Mega Gnar throws you in a direction and stuns if you hit a wall. Do not fight him near walls while he is Mega." },
+    { "slot": "E", "name": "Hop / Crunch", "why": "Mini Gnar's escape bounces further off units. Once it is down, he is easy to all-in." }
+  ],
+  "tips": [
+    "Build Rage on the wave before a fight so you transform at the moment you want.",
+    "Catch your boomerang to cut its cooldown. It is your main poke and slow.",
+    "In Mega form, position so your ultimate throws enemies into terrain.",
+    "Hop off minions or enemies to escape; it travels much further after a bounce."
+  ],
+  "counterTips": [
+    "All-in Mini Gnar when his Rage is low and Hop is down. He is squishy and cannot transform in time.",
+    "When his Rage bar is full or flashing, back off and wait out the Mega form.",
+    "Avoid fighting next to walls while he is Mega Gnar, his ultimate stuns on wall impact.",
+    "Pick sustain or gap closers that punish his short auto range."
+  ],
+  "teamfight": "Kites in Mini form, then transforms to stun several enemies into walls with GNAR! and peel or dive from there.",
+  "vulnerableTo": ["ALL_IN", "HARD_CC", "BURST"],
+  "reviewedPatch": "16.23"
+}

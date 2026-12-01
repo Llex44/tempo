@@ -1,0 +1,37 @@
+{
+  "id": "DrMundo",
+  "roles": ["TOP", "JUNGLE"],
+  "archetypes": ["JUGGERNAUT", "VANGUARD"],
+  "damageType": "AD",
+  "range": "MELEE",
+  "power": { "early": 2, "mid": 4, "late": 4 },
+  "traits": { "burst": 1, "dps": 2, "poke": 2, "waveclear": 2, "mobility": 1, "hardCC": 0, "engage": 1, "peel": 0, "tankiness": 3, "sustain": 3, "splitpush": 2, "allIn": 1, "roam": 0, "antiTank": 2, "objective": 2 },
+  "spikes": ["Level 6 (Maximum Dosage)", "First tank item", "Two tank items"],
+  "playstyle": "Health-stacking tank who pokes with %health cleavers, shrugs off one CC with his passive and out-regenerates anyone without anti-heal.",
+  "strengths": ["Huge regeneration, especially during his ultimate", "Cleaver poke deals %current health damage", "Passive blocks the first CC on a cooldown"],
+  "weaknesses": ["Weak and easy to bully early", "No hard CC to stop enemies leaving", "Shut down by anti-heal and %health damage"],
+  "laning": {
+    "goal": "Survive the early lane, sustain with cleaver heals and scale into an unkillable split pusher or frontline.",
+    "tradePattern": "Pokes with Q for %health damage and a heal, trades back with E (stronger the lower his health) and W to store and recover damage. Avoids long early all-ins."
+  },
+  "keyAbilities": [
+    { "slot": "R", "name": "Maximum Dosage", "why": "Big max health, regeneration and speed for several seconds. Apply anti-heal and kite away until it ends rather than fighting into it." },
+    { "slot": "P", "name": "Goes Where He Pleases", "why": "Blocks the first immobilizing effect and drops a canister he can pick up. Pop it with a cheap CC first, then land your important one." },
+    { "slot": "Q", "name": "Infected Bonesaw", "why": "Cleaver deals %current health damage and slows. Stay behind minions to block it, it is his main lane damage." }
+  ],
+  "tips": [
+    "Pick up your passive canister when safe: it heals you and brings the CC block back sooner.",
+    "Use R at the start of a fight, not at low health, so the regeneration is worth the most.",
+    "Recast W to turn stored damage back into health after the enemy combo ends.",
+    "Split push mid game: one player alone usually cannot kill you."
+  ],
+  "counterTips": [
+    "Bully him in the first levels, he is weak before his items and level 6.",
+    "Build anti-heal and %health damage before fighting him in the mid game.",
+    "Pop his passive with a minor CC before using your main CC.",
+    "Stand behind your minions to block cleavers and walk out of his ultimate; he has no hard CC to keep you."
+  ],
+  "teamfight": "Frontliner who walks at the enemy team, absorbs damage and chases carries with ultimate speed.",
+  "vulnerableTo": ["ANTI_HEAL", "PERCENT_HP", "EARLY_PRESSURE", "KITING"],
+  "reviewedPatch": "16.23"
+}

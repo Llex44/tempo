@@ -1,0 +1,84 @@
+{
+  "id": "MissFortune",
+  "roles": [
+    "BOTTOM"
+  ],
+  "archetypes": [
+    "MARKSMAN"
+  ],
+  "damageType": "AD",
+  "range": "MEDIUM",
+  "power": {
+    "early": 4,
+    "mid": 4,
+    "late": 3
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 2,
+    "poke": 2,
+    "waveclear": 2,
+    "mobility": 1,
+    "hardCC": 0,
+    "engage": 0,
+    "peel": 0,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 2,
+    "roam": 0,
+    "antiTank": 0,
+    "objective": 1
+  },
+  "spikes": [
+    "Level 2 (bouncing Q)",
+    "Level 6 (Bullet Time)",
+    "First item"
+  ],
+  "playstyle": "Lane bully marksman who pokes with Double Up bounces and wins teamfights with a channeled Bullet Time.",
+  "strengths": [
+    "Strong early poke with Double Up",
+    "Bullet Time shreds grouped teams",
+    "Simple, consistent damage"
+  ],
+  "weaknesses": [
+    "No dash or escape",
+    "Bullet Time is easily interrupted",
+    "Weak into dive"
+  ],
+  "laning": {
+    "goal": "Poke with Double Up bounces, take plates and look for all-ins with her support.",
+    "tradePattern": "Uses Double Up off a low health minion to bounce onto the champion behind it. Love Tap rewards switching targets, and Make It Rain slows for follow-up."
+  },
+  "keyAbilities": [
+    {
+      "slot": "Q",
+      "name": "Double Up",
+      "why": "Bounces off a unit to hit the one behind it, and crits if the first unit dies. Do not stand behind a low health minion near her."
+    },
+    {
+      "slot": "R",
+      "name": "Bullet Time",
+      "why": "Channeled cone of bullets. Interrupt it with crowd control or step out of the cone sideways."
+    }
+  ],
+  "tips": [
+    "Line up Double Up off low health minions to crit the champion behind.",
+    "Switch targets to trigger Love Tap on each new target.",
+    "Cast Bullet Time from a safe angle when enemies are grouped or locked down.",
+    "Pair with a support that has crowd control to set up Bullet Time."
+  ],
+  "counterTips": [
+    "Do not stand behind low health minions near her.",
+    "Dive her; she has no dash or escape.",
+    "Interrupt Bullet Time with crowd control or step out of the cone.",
+    "Pick a strong engage support to punish her immobility."
+  ],
+  "teamfight": "Backline damage dealer who channels Bullet Time on grouped enemies from a safe angle.",
+  "vulnerableTo": [
+    "DIVE",
+    "HARD_CC",
+    "ALL_IN"
+  ],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "Orianna",
+  "roles": [
+    "MIDDLE"
+  ],
+  "archetypes": [
+    "CONTROL_MAGE"
+  ],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": {
+    "early": 3,
+    "mid": 4,
+    "late": 4
+  },
+  "traits": {
+    "burst": 2,
+    "dps": 1,
+    "poke": 3,
+    "waveclear": 3,
+    "mobility": 0,
+    "hardCC": 2,
+    "engage": 2,
+    "peel": 3,
+    "tankiness": 0,
+    "sustain": 0,
+    "splitpush": 0,
+    "allIn": 1,
+    "roam": 1,
+    "antiTank": 0,
+    "objective": 0
+  },
+  "spikes": [
+    "Level 6 (Command: Shockwave)",
+    "First item",
+    "Two items"
+  ],
+  "playstyle": "Control mage who pokes with her Ball in lane and wins teamfights with Command: Shockwave delivered by an ally.",
+  "strengths": [
+    "Safe lane with strong poke",
+    "Command: Shockwave can pull and knock up several enemies",
+    "Protects allies with Command: Protect"
+  ],
+  "weaknesses": [
+    "Immobile and squishy",
+    "Needs to manage Ball position",
+    "Weak into dive"
+  ],
+  "laning": {
+    "goal": "Poke with Command: Attack and Dissonance, push waves and scale into teamfights.",
+    "tradePattern": "Places her Ball with Command: Attack, then uses Command: Dissonance for damage and speed. Command: Protect shields allies and moves the Ball through enemies."
+  },
+  "keyAbilities": [
+    {
+      "slot": "R",
+      "name": "Command: Shockwave",
+      "why": "Pulls and knocks up everyone around her Ball. Watch where the Ball is, especially on divers."
+    },
+    {
+      "slot": "Q",
+      "name": "Command: Attack",
+      "why": "Moves her Ball to deal damage. Stay away from the Ball to avoid her follow-up."
+    }
+  ],
+  "tips": [
+    "Keep your Ball near the enemy to threaten Dissonance and Shockwave.",
+    "Attach the Ball to a diving ally with Command: Protect, then cast Shockwave.",
+    "Poke with Command: Attack and back off before they trade back.",
+    "In fights, keep the Ball on your frontline to protect allies."
+  ],
+  "counterTips": [
+    "Track her Ball; it shows where Shockwave will land.",
+    "Dive her; she has no escape.",
+    "Spread out against Shockwave so it hits fewer of you.",
+    "Punish her when her Ball is far away."
+  ],
+  "teamfight": "Delivers Command: Shockwave through an ally to knock up the enemy team, then shields and pokes.",
+  "vulnerableTo": [
+    "DIVE",
+    "ALL_IN",
+    "BURST",
+    "HARD_CC"
+  ],
+  "reviewedPatch": "16.23"
+}

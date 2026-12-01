@@ -1,0 +1,37 @@
+{
+  "id": "TahmKench",
+  "roles": ["TOP", "UTILITY"],
+  "archetypes": ["WARDEN", "VANGUARD"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 4, "mid": 3, "late": 3 },
+  "traits": { "burst": 1, "dps": 1, "poke": 1, "waveclear": 1, "mobility": 1, "hardCC": 2, "engage": 2, "peel": 3, "tankiness": 3, "sustain": 2, "splitpush": 1, "allIn": 2, "roam": 2, "antiTank": 1, "objective": 0 },
+  "spikes": ["Level 2 (Q + passive stacks)", "Level 6 (Devour)", "First tank item"],
+  "playstyle": "Tanky warden who stacks An Acquired Taste on enemies, devours them or saves allies by swallowing them.",
+  "strengths": ["Strong early trades with health-scaling attacks", "Can save allies with Devour", "Very tanky with Thick Skin shield"],
+  "weaknesses": ["Kited by long-range champions", "Low mobility outside W", "Damage falls off against tanky targets"],
+  "laning": {
+    "goal": "Win short trades with Q and autos, build passive stacks and threaten Devour.",
+    "tradePattern": "Uses Tongue Lash to slow and stack his passive, autos for health-scaling damage, and Devour after three stacks. Thick Skin turns stored damage into a shield."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "An Acquired Taste", "why": "At three stacks, his Q stuns and his Devour can swallow you. Back off before he reaches three stacks." },
+    { "slot": "R", "name": "Devour", "why": "Swallows an ally to save them or an enemy to damage and drag. Kite him and avoid giving three stacks." },
+    { "slot": "W", "name": "Abyssal Dive", "why": "Long-range dive and knock-up. Watch for it to engage or gank." }
+  ],
+  "tips": [
+    "Build three stacks with autos and Tongue Lash quickly, then Q again for the stun.",
+    "Keep Devour to save an ally from burst or a key CC spell when you are not threatening a kill.",
+    "Activate Thick Skin while damage is coming in, before the stored grey health is lost.",
+    "Abyssal Dive has long range. Use it from fog to start fights or follow up your jungler's gank."
+  ],
+  "counterTips": [
+    "Never let him reach three stacks on you. Back off after two hits, since at three his Q stuns and his Devour can swallow you.",
+    "Avoid long trades at levels 1 to 3. His health-scaling attacks hurt early, so trade short and step away.",
+    "Do not commit to a kill on an ally he can reach with Devour. Wait until it is used, or kill them before he arrives.",
+    "Poke him from range. He only threatens what he can reach with Tongue Lash and Abyssal Dive."
+  ],
+  "teamfight": "Front-line warden who protects carries with Devour and absorbs damage with Thick Skin.",
+  "vulnerableTo": ["PERCENT_HP", "KITING", "LONG_RANGE", "ANTI_HEAL"],
+  "reviewedPatch": "16.23"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "Evelynn",
+  "roles": ["JUNGLE"],
+  "archetypes": ["ASSASSIN"],
+  "damageType": "AP",
+  "range": "MELEE",
+  "power": { "early": 2, "mid": 5, "late": 3 },
+  "traits": { "burst": 3, "dps": 1, "poke": 0, "waveclear": 1, "mobility": 2, "hardCC": 1, "engage": 0, "peel": 0, "tankiness": 0, "sustain": 1, "splitpush": 0, "allIn": 3, "roam": 3, "antiTank": 0, "objective": 1 },
+  "spikes": ["Level 6 (camouflage)", "First item", "Two items"],
+  "playstyle": "Camouflaged assassin who stalks isolated targets after level 6, charms them with Allure and executes them with Last Caress.",
+  "strengths": ["Invisible ganks after level 6", "Huge burst on squishies", "Last Caress executes and teleports her away"],
+  "weaknesses": ["Very weak before level 6", "Revealed by control wards and sweepers", "Struggles into tanks and grouped teams"],
+  "laning": {
+    "goal": "Farm safely to level 6, then pick off lanes from camouflage and snowball.",
+    "tradePattern": "Opens with W Allure, waits for the charm to charge, then Q and E, finishing with R when the target is low."
+  },
+  "keyAbilities": [
+    { "slot": "P", "name": "Demon Shade", "why": "Camouflage after level 6 when out of combat. Control wards and sweepers reveal her; ward your side of the map." },
+    { "slot": "W", "name": "Allure", "why": "Long-range mark that charms after a short delay. When marked, get away or stand next to allies before the charm triggers." },
+    { "slot": "R", "name": "Last Caress", "why": "Area burst that executes low targets and blinks her back. Stay above execute range when she is near." }
+  ],
+  "tips": [
+    "Do not force fights before level 6: farm, track the enemy jungler and plan your first camouflage gank.",
+    "Let Allure charge fully before going in for the long charm and magic resist shred.",
+    "Use R for the execute and to blink away, not to start the fight.",
+    "Target isolated carries; walking into a grouped team is dangerous."
+  ],
+  "counterTips": [
+    "Buy control wards and sweepers after she reaches 6.",
+    "Invade or punish her before 6, she is weak early.",
+    "Group with teammates and stay near your tower when she is missing.",
+    "When she marks you with Allure, step back toward allies before the charm fires."
+  ],
+  "teamfight": "Flanking assassin who waits for an isolated target and deletes them with a camouflaged engage.",
+  "vulnerableTo": ["EARLY_PRESSURE", "TANKS", "HARD_CC", "BURST"],
+  "reviewedPatch": "16.23"
+}

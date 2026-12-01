@@ -1,0 +1,37 @@
+{
+  "id": "Karthus",
+  "roles": ["JUNGLE", "MIDDLE", "BOTTOM"],
+  "archetypes": ["BATTLE_MAGE", "ARTILLERY_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 2, "mid": 4, "late": 5 },
+  "traits": { "burst": 2, "dps": 3, "poke": 2, "waveclear": 3, "mobility": 0, "hardCC": 0, "engage": 0, "peel": 1, "tankiness": 0, "sustain": 0, "splitpush": 0, "allIn": 1, "roam": 1, "antiTank": 1, "objective": 2 },
+  "spikes": ["Level 6 (Requiem)", "First item", "Two items"],
+  "playstyle": "Scaling area mage who spams Lay Waste for huge damage, keeps casting after death, and finishes low enemies anywhere with Requiem.",
+  "strengths": ["Map-wide ultimate secures kills in every lane", "Massive sustained area damage", "Keeps fighting for seconds after he dies"],
+  "weaknesses": ["Immobile, no escape at all", "Weak early skirmishes and duels", "Needs time to farm and scale"],
+  "laning": {
+    "goal": "Farm efficiently, avoid early fights, and use Requiem to convert low-health enemies across the map.",
+    "tradePattern": "Spams Lay Waste on isolated targets for bonus damage, slows and shreds resists with Wall of Pain, and holds Defile on in extended fights."
+  },
+  "keyAbilities": [
+    { "slot": "Q", "name": "Lay Waste", "why": "Delayed blast that deals extra damage to isolated targets. Keep moving and stand near minions so it hits them too." },
+    { "slot": "R", "name": "Requiem", "why": "Map-wide damage after a three-second channel. Interrupt it if close, or recall or shield before it lands when you are low." },
+    { "slot": "P", "name": "Death Defied", "why": "He keeps casting for a few seconds after dying. Walk away from his body, do not stay in Lay Waste range." }
+  ],
+  "tips": [
+    "Cast Requiem when several enemies are low, or right after your team fights to finish fleeing targets.",
+    "Hit enemies with Lay Waste when they are alone for maximum damage.",
+    "Use Wall of Pain to slow divers and reduce their magic resist.",
+    "In fights, step forward late. Your passive means even dying can still win the fight."
+  ],
+  "counterTips": [
+    "Pressure him early; he has no escape and weak duels.",
+    "Dive him with hard crowd control. He cannot move out once caught.",
+    "Watch your health from level 6. Recall or play safe when Requiem can kill you.",
+    "Run away from his spirit after he dies instead of standing in his Lay Waste."
+  ],
+  "teamfight": "Stands behind his frontline spamming Lay Waste, then finishes the fight with Requiem and his passive.",
+  "vulnerableTo": ["DIVE", "EARLY_PRESSURE", "BURST", "HARD_CC"],
+  "reviewedPatch": "16.23"
+}

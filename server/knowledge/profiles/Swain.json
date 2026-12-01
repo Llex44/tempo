@@ -1,0 +1,37 @@
+{
+  "id": "Swain",
+  "roles": ["UTILITY", "MIDDLE"],
+  "archetypes": ["BATTLE_MAGE"],
+  "damageType": "AP",
+  "range": "MEDIUM",
+  "power": { "early": 3, "mid": 4, "late": 3 },
+  "traits": { "burst": 1, "dps": 2, "poke": 1, "waveclear": 2, "mobility": 0, "hardCC": 2, "engage": 2, "peel": 1, "tankiness": 2, "sustain": 3, "splitpush": 0, "allIn": 2, "roam": 1, "antiTank": 0, "objective": 0 },
+  "spikes": ["Level 3 (E root + Q)", "Level 6 (Demonic Ascension)", "First item"],
+  "playstyle": "Drain tank mage who roots enemies with Nevermove, pulls them in and outlasts them with healing from Demonic Ascension.",
+  "strengths": ["Strong sustain and tankiness in fights", "Root and pull for picks", "Long-range vision and slow with W"],
+  "weaknesses": ["No escape abilities", "Kited by long-range champions", "Healing countered by anti-heal"],
+  "laning": {
+    "goal": "Win trades with E root and Q, then fight extended skirmishes with his ultimate.",
+    "tradePattern": "Hits Nevermove on the return path to root, pulls enemies closer, and bursts with Death's Hand. In fights, Demonic Ascension drains nearby enemies for sustained damage and healing."
+  },
+  "keyAbilities": [
+    { "slot": "E", "name": "Nevermove", "why": "Roots on the return path, then he can pull you in. Watch for the wave coming back and stay out of its line." },
+    { "slot": "R", "name": "Demonic Ascension", "why": "Drains nearby enemies and heals him. Do not fight inside its range; kite him or use anti-heal." },
+    { "slot": "W", "name": "Vision of Empire", "why": "Long-range eye that lands after a delay, slows and reveals. Keep moving when you see it appear." }
+  ],
+  "tips": [
+    "Hit Nevermove on the return path for the root, then pull enemies to you.",
+    "Use Vision of Empire to scout and slow enemies from far away.",
+    "Engage with the Nevermove root first, then activate your ultimate while standing next to as many champions as possible.",
+    "Stack Soul Fragments from champions for health and sustain."
+  ],
+  "counterTips": [
+    "Dodge the return path of Nevermove to avoid the root.",
+    "Kite him during his ultimate. He has no dash to chase you.",
+    "Buy anti-heal against him in long fights.",
+    "Long-range poke wears him down before he can fight."
+  ],
+  "teamfight": "Front-line mage who roots and pulls enemies in, draining them with his ultimate to outlast fights.",
+  "vulnerableTo": ["KITING", "ANTI_HEAL", "LONG_RANGE", "POKE"],
+  "reviewedPatch": "16.23"
+}
