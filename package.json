@@ -2,6 +2,7 @@
   "name": "tempo",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "Tempo \u2014 a League of Legends teacher for before and after the game (draft help, matchup plans, post-game debriefs).",
   "engines": {
